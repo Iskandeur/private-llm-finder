@@ -1,0 +1,49 @@
+{
+ "run_at": "2026-12-07T13:33:28.449Z",
+ "dataset": "MMLU-Pro, 200-question sample",
+ "reasoning": "off",
+ "runs": 1,
+ "cost_usd": 0.873,
+ "errors": 0,
+ "pairs": [
+  {
+   "original": "deepseek/deepseek-v4.1-flash-1017",
+   "modified": "phala/deepseek-v4.1-flash-1017-uncensored",
+   "n": 200,
+   "original_ok": 168,
+   "modified_ok": 165,
+   "only_original": 6,
+   "only_modified": 3,
+   "no_answer": [
+    3,
+    1
+   ]
+  },
+  {
+   "original": "qwen/qwen4-35b-a3b",
+   "modified": "phala/qwen4-35b-a3b-uncensored",
+   "n": 200,
+   "original_ok": 161,
+   "modified_ok": 164,
+   "only_original": 11,
+   "only_modified": 14,
+   "no_answer": [
+    1,
+    0
+   ]
+  },
+  {
+   "original": "qwen/qwen3.8-27b",
+   "modified": "phala/qwen3.8-27b-uncensored",
+   "n": 200,
+   "original_ok": 156,
+   "modified_ok": 153,
+   "only_original": 13,
+   "only_modified": 10,
+   "no_answer": [
+    18,
+    21
+   ]
+  }
+ ]
+}

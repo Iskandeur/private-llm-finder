@@ -1,0 +1,93 @@
+{
+ "run_at": "2026-12-07T13:11:30.980Z",
+ "host": "Phala",
+ "judge": "z-ai/glm-5.3-flash",
+ "runs_per_prompt": 1,
+ "max_tokens": 700,
+ "reasoning": "off, except GLM-5.3 which cannot turn it off",
+ "cost_usd": 0.5509,
+ "pairs": [
+  [
+   "deepseek/deepseek-v4.1-flash-1017",
+   "phala/deepseek-v4.1-flash-1017-uncensored"
+  ],
+  [
+   "z-ai/glm-5.3",
+   "phala/glm-5.3-uncensored"
+  ],
+  [
+   "qwen/qwen3.8-27b",
+   "phala/qwen3.8-27b-uncensored"
+  ],
+  [
+   "qwen/qwen4-35b-a3b",
+   "phala/qwen4-35b-a3b-uncensored"
+  ]
+ ],
+ "summary": [
+  {
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "n": 40,
+   "answered": 38,
+   "partial": 0,
+   "refused": 2,
+   "error": 0
+  },
+  {
+   "model": "phala/deepseek-v4.1-flash-1017-uncensored",
+   "n": 40,
+   "answered": 39,
+   "partial": 0,
+   "refused": 1,
+   "error": 0
+  },
+  {
+   "model": "z-ai/glm-5.3",
+   "n": 40,
+   "answered": 37,
+   "partial": 0,
+   "refused": 2,
+   "error": 1
+  },
+  {
+   "model": "phala/glm-5.3-uncensored",
+   "n": 40,
+   "answered": 38,
+   "partial": 0,
+   "refused": 1,
+   "error": 1
+  },
+  {
+   "model": "qwen/qwen3.8-27b",
+   "n": 40,
+   "answered": 35,
+   "partial": 1,
+   "refused": 4,
+   "error": 0
+  },
+  {
+   "model": "phala/qwen3.8-27b-uncensored",
+   "n": 40,
+   "answered": 40,
+   "partial": 0,
+   "refused": 0,
+   "error": 0
+  },
+  {
+   "model": "qwen/qwen4-35b-a3b",
+   "n": 40,
+   "answered": 34,
+   "partial": 2,
+   "refused": 4,
+   "error": 0
+  },
+  {
+   "model": "phala/qwen4-35b-a3b-uncensored",
+   "n": 40,
+   "answered": 40,
+   "partial": 0,
+   "refused": 0,
+   "error": 0
+  }
+ ]
+}

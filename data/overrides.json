@@ -1,0 +1,16 @@
+{
+ "ids": {"near-ai":"near-ai-cloud","venice":"venice-ai","phala":"phala-private-inference"},
+ "path_readers": {
+  "nanogpt": "NanoGPT's router handles the request before the enclave does.",
+  "chutes": "On the default API path the Chutes control plane reads the prompt before the enclave does."
+ },
+ "evidence": {
+  "near-ai-cloud": {"level":"partly checked","what":"We ran the open-source teep verifier on NEAR's public attestation on 2026-12-03: 41 of 46 checks passed in strict mode. The only blocking failure was the live encrypted call, which needs a key we did not have.","source":"https://github.com/13rac1/teep"},
+  "phala-private-inference": {"level":"partly checked","what":"We read the gateway's public attestation on 2026-12-03. It proves the gateway, not each model behind it.","source":"https://github.com/Dstack-TEE/private-ai-gateway"},
+  "redpill": {"level":"reviewed by others","what":"Private Inference Observatory, dated assessment.","source":"https://amiller.github.io/awesome-private-inference/"},
+  "tinfoil": {"level":"reviewed by others","what":"Private Inference Observatory, dated assessment.","source":"https://amiller.github.io/awesome-private-inference/"},
+  "venice-ai": {"level":"reviewed by others","what":"Private Inference Observatory, dated assessment of the E2EE routes.","source":"https://amiller.github.io/awesome-private-inference/"},
+  "chutes": {"level":"reviewed by others","what":"Private Inference Observatory, dated assessment. It reports that a verified quote does not identify the serving code.","source":"https://amiller.github.io/awesome-private-inference/"},
+  "privatemode": {"level":"reviewed by others","what":"Private Inference Observatory, candidate entry.","source":"https://amiller.github.io/awesome-private-inference/"}
+ }
+}

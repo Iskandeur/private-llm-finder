@@ -1,0 +1,5 @@
+dist/
+node_modules/
+.env
+bench/raw*.json
+bench/mmlu-pro-sample.json

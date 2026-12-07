@@ -1,0 +1,6891 @@
+[
+ {
+  "status": "live",
+  "kind": "router",
+  "operator": {
+   "value": "Zero Gravity Labs, Inc., a Delaware corporation",
+   "source": "https://pc.0g.ai/terms"
+  },
+  "jurisdiction": {
+   "value": "United States (Delaware)",
+   "source": "https://pc.0g.ai/terms"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://router-api.0g.ai/v1",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "pay-per-token",
+   "minimum_usd": null,
+   "crypto": true,
+   "source": "https://pc.0g.ai/privacy"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://pc.0g.ai/privacy"
+  },
+  "retention": {
+   "value": "unknown",
+   "quote": "The Service is a decentralized AI inference network: your requests are routed to model providers on the 0G Compute Network, which include official model-company channels and independent operators, including individuals",
+   "source": "https://pc.0g.ai/privacy"
+  },
+  "training": {
+   "value": "unknown",
+   "quote": "",
+   "source": null
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": null
+  },
+  "audit": {
+   "value": "none-found",
+   "source": null
+  },
+  "tee": {
+   "value": "some-models",
+   "tech": "Intel TDX + NVIDIA H100/H200 confidential GPU ('TeeML'); TeeTLS and SPML tiers for other models (declared)",
+   "attestation_url": "https://pc.0g.ai/",
+   "source": "https://pc.0g.ai/"
+  },
+  "e2ee": {
+   "value": "to-gateway",
+   "source": "https://pc.0g.ai/"
+  },
+  "uncensored_models": [],
+  "content_policy": {
+   "value": "unknown",
+   "source": null
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07",
+  "id": "0g-private-computer",
+  "name": "0G Private Computer",
+  "url": "https://pc.0g.ai"
+ },
+ {
+  "id": "abliteration-ai",
+  "name": "Abliteration.ai",
+  "url": "https://abliteration.ai",
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "Abliteration AI, Inc.",
+   "source": "https://abliteration.ai/privacy"
+  },
+  "jurisdiction": {
+   "value": "United States (Terms governed by California law, Santa Clara County courts; EU/UK and Swiss notices present)",
+   "source": "https://abliteration.ai/terms"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://api.abliteration.ai/v1",
+   "public_models_url": "https://abliteration.ai/pricing"
+  },
+  "billing": {
+   "value": "both",
+   "minimum_usd": 20,
+   "crypto": null,
+   "source": "https://abliteration.ai/pricing"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://abliteration.ai/pricing"
+  },
+  "retention": {
+   "value": "none",
+   "quote": "We do not store the content of your prompts and outputs by default.",
+   "source": "https://abliteration.ai/privacy"
+  },
+  "training": {
+   "value": "no",
+   "quote": "We do not use personal information in Your Content to train, fine-tune, or evaluate any AI model.",
+   "source": "https://abliteration.ai/privacy"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": "https://abliteration.ai/"
+  },
+  "audit": {
+   "value": "none-found",
+   "source": "https://abliteration.ai/privacy"
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": "https://abliteration.ai/privacy"
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": "https://abliteration.ai/privacy"
+  },
+  "uncensored_models": [
+   {
+    "id": "abliterated-model",
+    "base_model": "unknown",
+    "method": "abliterated",
+    "in_usd_per_m": 1,
+    "out_usd_per_m": 3
+   },
+   {
+    "id": "abliterated-model-large-v2",
+    "base_model": "GLM-5.3 (per site banner)",
+    "method": "abliterated",
+    "in_usd_per_m": 3,
+    "out_usd_per_m": 5
+   },
+   {
+    "id": "abliterated-model-large-flash",
+    "base_model": "unknown",
+    "method": "abliterated",
+    "in_usd_per_m": 1,
+    "out_usd_per_m": 2
+   },
+   {
+    "id": "abliterated-model-large",
+    "base_model": "unknown",
+    "method": "abliterated",
+    "in_usd_per_m": 3,
+    "out_usd_per_m": 5
+   }
+  ],
+  "content_policy": {
+   "value": "Optional 'Policy Gateway' lets customers set their own rules; Terms require lawful use. Enterprise HIPAA/BAA offered.",
+   "source": "https://abliteration.ai/pricing"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "abliterator",
+  "name": "Abliterator",
+  "url": "https://abliterator.ai",
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "Logits Inc.",
+   "source": "https://abliterator.ai/privacy"
+  },
+  "jurisdiction": {
+   "value": "United States (servers, database and models in the US; Google Cloud)",
+   "source": "https://abliterator.ai/privacy"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://abliterator.ai/v1",
+   "public_models_url": "https://abliterator.ai/v1/models"
+  },
+  "billing": {
+   "value": "both",
+   "minimum_usd": 5,
+   "crypto": null,
+   "source": "https://abliterator.ai/pricing"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://abliterator.ai/pricing"
+  },
+  "retention": {
+   "value": "none",
+   "quote": "Abliterator has zero data retention (ZDR) for content, on every plan and in the playground.",
+   "source": "https://abliterator.ai/data-handling"
+  },
+  "training": {
+   "value": "no",
+   "quote": "Not used for training, by Abliterator or by the model provider.",
+   "source": "https://abliterator.ai/data-handling"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": "https://abliterator.ai/"
+  },
+  "audit": {
+   "value": "none-found",
+   "source": "https://abliterator.ai/data-handling"
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": "https://abliterator.ai/data-handling"
+  },
+  "e2ee": {
+   "value": "no",
+   "source": "https://abliterator.ai/data-handling"
+  },
+  "uncensored_models": [
+   {
+    "id": "kimi-k3.1-pro-abliterated",
+    "base_model": "Kimi K3.1 Pro",
+    "method": "abliterated",
+    "in_usd_per_m": 4,
+    "out_usd_per_m": 15
+   },
+   {
+    "id": "deepseek-v4.1-flash-abliterated",
+    "base_model": "DeepSeek V4.1 Flash 1017",
+    "method": "abliterated",
+    "in_usd_per_m": 0.12,
+    "out_usd_per_m": 0.45
+   }
+  ],
+  "content_policy": {
+   "value": "Acceptable Use Policy: authorization required for security work, outputs to be reviewed, always-prohibited categories (sections 1-3), keys suspended on violation, CSAM reported to NCMEC.",
+   "source": "https://abliterator.ai/acceptable-use"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "ai-horde",
+  "name": "AI Horde",
+  "url": "https://aihorde.net",
+  "status": "live",
+  "kind": "router",
+  "operator": {
+   "value": "unknown (credits db0 and Haidra; legal entity not stated)",
+   "source": "https://aihorde.net/terms"
+  },
+  "jurisdiction": {
+   "value": "unknown",
+   "source": ""
+  },
+  "api": {
+   "openai_compatible": null,
+   "base_url": "",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "unknown",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": ""
+  },
+  "signup": {
+   "value": "unknown",
+   "source": ""
+  },
+  "retention": {
+   "value": "unknown",
+   "quote": "",
+   "source": ""
+  },
+  "training": {
+   "value": "unknown",
+   "quote": "",
+   "source": ""
+  },
+  "open_source": {
+   "value": "full-stack",
+   "source": "https://github.com/haidra-org"
+  },
+  "audit": {
+   "value": "none-found",
+   "source": ""
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": ""
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": ""
+  },
+  "uncensored_models": [],
+  "content_policy": {
+   "value": "unknown",
+   "source": ""
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "status": "live",
+  "kind": "router",
+  "operator": {
+   "value": "unknown",
+   "source": null
+  },
+  "jurisdiction": {
+   "value": "unknown",
+   "source": null
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://api.aimlapi.com/v1",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "pay-per-token",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": "https://aimlapi.com/lp/uncensored"
+  },
+  "signup": {
+   "value": "unknown",
+   "source": null
+  },
+  "retention": {
+   "value": "unknown",
+   "quote": "",
+   "source": null
+  },
+  "training": {
+   "value": "unknown",
+   "quote": "",
+   "source": null
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": null
+  },
+  "audit": {
+   "value": "none-found",
+   "source": null
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": null
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": null
+  },
+  "uncensored_models": [
+   {
+    "id": "nousresearch/hermes-4-405b",
+    "base_model": "Llama 3.1 405B",
+    "method": "fine-tuned",
+    "in_usd_per_m": 1.058,
+    "out_usd_per_m": 3.174
+   },
+   {
+    "id": "DeepSeek V4.1 Flash Uncensored",
+    "base_model": "DeepSeek V4.1 Flash",
+    "method": "unknown",
+    "in_usd_per_m": 0.08,
+    "out_usd_per_m": 0.35
+   }
+  ],
+  "content_policy": {
+   "value": "unknown",
+   "source": null
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07",
+  "id": "aimlapi",
+  "name": "AI/ML API",
+  "url": "https://aimlapi.com"
+ },
+ {
+  "id": "aionlabs",
+  "name": "AionLabs (Aion Labs)",
+  "url": "https://aionlabs.ai",
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "Deep Forge sp. z o.o. (brand: Aion Labs)",
+   "source": "https://aionlabs.ai/privacy/"
+  },
+  "jurisdiction": {
+   "value": "Poland (GDPR; supervisory authority: Polish UODO)",
+   "source": "https://aionlabs.ai/privacy/"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://api.aionlabs.ai/v1",
+   "public_models_url": "https://api.aionlabs.ai/v1/models"
+  },
+  "billing": {
+   "value": "unknown",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": ""
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://aionlabs.ai"
+  },
+  "retention": {
+   "value": "none",
+   "quote": "We do not store them.",
+   "source": "https://aionlabs.ai/privacy/"
+  },
+  "training": {
+   "value": "no",
+   "quote": "we do not use your content to train models",
+   "source": "https://aionlabs.ai/privacy/"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": ""
+  },
+  "audit": {
+   "value": "none-found",
+   "source": ""
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": ""
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": ""
+  },
+  "uncensored_models": [
+   {
+    "id": "aion-labs/aion-rp-llama-3.1-8b",
+    "base_model": "Llama 3.1 8B",
+    "method": "fine-tuned",
+    "in_usd_per_m": 0.8,
+    "out_usd_per_m": 1.6
+   }
+  ],
+  "content_policy": {
+   "value": "unknown",
+   "source": ""
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "anonrouter",
+  "name": "AnonRouter",
+  "url": "https://anonrouter.ai",
+  "status": "live",
+  "kind": "router",
+  "operator": {
+   "value": "unknown",
+   "source": ""
+  },
+  "jurisdiction": {
+   "value": "unknown",
+   "source": ""
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://api.anonrouter.ai/v1",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "pay-per-token",
+   "minimum_usd": 5,
+   "crypto": null,
+   "source": "https://anonrouter.ai/"
+  },
+  "signup": {
+   "value": "none",
+   "source": "https://anonrouter.ai/"
+  },
+  "retention": {
+   "value": "none",
+   "quote": "We never store prompts or responses, and you can verify it.",
+   "source": "https://anonrouter.ai/"
+  },
+  "training": {
+   "value": "unknown",
+   "quote": "",
+   "source": ""
+  },
+  "open_source": {
+   "value": "gateway",
+   "source": "https://github.com/anonrouter"
+  },
+  "audit": {
+   "value": "none-found",
+   "source": ""
+  },
+  "tee": {
+   "value": "some-models",
+   "tech": "Intel TDX routing enclave; four privacy levels per route",
+   "attestation_url": null,
+   "source": "https://anonrouter.ai/"
+  },
+  "e2ee": {
+   "value": "to-model",
+   "source": "https://anonrouter.ai/"
+  },
+  "uncensored_models": [],
+  "content_policy": {
+   "value": "unknown",
+   "source": ""
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "unknown (policy names only 'Arli AI')",
+   "source": "https://arliai.com/privacy"
+  },
+  "jurisdiction": {
+   "value": "unknown",
+   "source": null
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://api.arliai.com/v1",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "subscription",
+   "minimum_usd": 15,
+   "crypto": null,
+   "source": "https://www.arliai.com/pricing"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://arliai.com"
+  },
+  "retention": {
+   "value": "none",
+   "quote": "we do not store, retain, or have access to your prompts, inputs, or generated outputs at any time.",
+   "source": "https://arliai.com/privacy"
+  },
+  "training": {
+   "value": "unknown",
+   "quote": "personal information and usage data 'will be used solely for the purpose of providing the Services to you'; training not mentioned.",
+   "source": "https://arliai.com/privacy"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": null
+  },
+  "audit": {
+   "value": "none-found",
+   "source": null
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": null
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": null
+  },
+  "uncensored_models": [
+   {
+    "id": "GLM-4.6-Derestricted",
+    "base_model": "GLM-4.6",
+    "method": "unknown",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   },
+   {
+    "id": "Qwen3.8-27B-Yes-Man-uncensored",
+    "base_model": "Qwen3.8-27B",
+    "method": "unknown",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   }
+  ],
+  "content_policy": {
+   "value": "Declared: 'Unrestricted AI Inference'.",
+   "source": "https://arliai.com"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07",
+  "id": "arli-ai",
+  "name": "Arli AI",
+  "url": "https://arliai.com"
+ },
+ {
+  "id": "bitcoin-com-ai",
+  "name": "Bitcoin.com AI",
+  "url": "https://ai.bitcoin.com",
+  "status": "live",
+  "kind": "router",
+  "operator": {
+   "value": "NanoGPT LLC (named in the Terms served on ai.bitcoin.com; the Bitcoin.com-side operator is not stated)",
+   "source": "https://ai.bitcoin.com/terms"
+  },
+  "jurisdiction": {
+   "value": "United States (Terms governed by the laws of the State of California; operator address not found)",
+   "source": "https://ai.bitcoin.com/terms"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://ai.bitcoin.com/api/v1",
+   "public_models_url": "https://ai.bitcoin.com/api/v1/models"
+  },
+  "billing": {
+   "value": "pay-per-token",
+   "minimum_usd": null,
+   "crypto": true,
+   "source": "https://ai.bitcoin.com/privacy"
+  },
+  "signup": {
+   "value": "none",
+   "source": "https://ai.bitcoin.com/privacy"
+  },
+  "retention": {
+   "value": "opt-out",
+   "quote": "Standard routing ... the provider, which may keep prompts under its own terms. A few routes allow training.",
+   "source": "https://ai.bitcoin.com/privacy"
+  },
+  "training": {
+   "value": "opt-out",
+   "quote": "Each provider's terms. ... ZDR only: Requests use only routes whose provider states it keeps no prompts or outputs.",
+   "source": "https://ai.bitcoin.com/privacy"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": "https://ai.bitcoin.com/"
+  },
+  "audit": {
+   "value": "none-found",
+   "source": "https://ai.bitcoin.com/privacy"
+  },
+  "tee": {
+   "value": "some-models",
+   "tech": "Tinfoil attested enclaves (Private Mode); provider TEE routes (models prefixed TEE/)",
+   "attestation_url": null,
+   "source": "https://ai.bitcoin.com/privacy"
+  },
+  "e2ee": {
+   "value": "to-model",
+   "source": "https://ai.bitcoin.com/privacy"
+  },
+  "uncensored_models": [
+   {
+    "id": "z-ai/glm-5.3-uncensored",
+    "base_model": "GLM-5.3",
+    "method": "unknown",
+    "in_usd_per_m": 0.55,
+    "out_usd_per_m": 1.4
+   },
+   {
+    "id": "z-ai/glm-5.3-flash-uncensored",
+    "base_model": "GLM-5.3 Flash",
+    "method": "unknown",
+    "in_usd_per_m": 0.2,
+    "out_usd_per_m": 0.8
+   },
+   {
+    "id": "z-ai/glm-5.3-abliterated",
+    "base_model": "GLM-5.3",
+    "method": "abliterated",
+    "in_usd_per_m": 0.429,
+    "out_usd_per_m": 1.452
+   },
+   {
+    "id": "deepseek/deepseek-v4.1-flash-1017-uncensored",
+    "base_model": "DeepSeek V4.1 Flash 1017",
+    "method": "unknown",
+    "in_usd_per_m": 0.33,
+    "out_usd_per_m": 1.32
+   },
+   {
+    "id": "deepseek/deepseek-v4.1-flash-1017-abliterated",
+    "base_model": "DeepSeek V4.1 Flash 1017",
+    "method": "abliterated",
+    "in_usd_per_m": 0.375,
+    "out_usd_per_m": 1.5
+   },
+   {
+    "id": "pqhaz/DeepSeek-V4.1-Flash-1017-heretic",
+    "base_model": "DeepSeek V4.1 Flash 1017",
+    "method": "abliterated",
+    "in_usd_per_m": 0.198,
+    "out_usd_per_m": 0.792
+   },
+   {
+    "id": "yetalabs/kimi-k3.1-pro-abliterated",
+    "base_model": "Kimi K3.1 Pro",
+    "method": "abliterated",
+    "in_usd_per_m": 1.54,
+    "out_usd_per_m": 3.08
+   },
+   {
+    "id": "lyber/kimi-k3.1-pro-abliterated",
+    "base_model": "Kimi K3.1 Pro",
+    "method": "abliterated",
+    "in_usd_per_m": 4,
+    "out_usd_per_m": 15
+   },
+   {
+    "id": "abliteration-ai/abliterated-model",
+    "base_model": "unknown",
+    "method": "abliterated",
+    "in_usd_per_m": 1,
+    "out_usd_per_m": 3
+   },
+   {
+    "id": "qwen/qwen3.8-27b-uncensored",
+    "base_model": "Qwen 3.8 27B",
+    "method": "unknown",
+    "in_usd_per_m": 1,
+    "out_usd_per_m": 3
+   },
+   {
+    "id": "xiaomi/mimo-v2.6-flash-uncensored",
+    "base_model": "MiMo V2.6 Flash",
+    "method": "unknown",
+    "in_usd_per_m": 0.5,
+    "out_usd_per_m": 1.5
+   },
+   {
+    "id": "venice-uncensored",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 0.4,
+    "out_usd_per_m": 1.8
+   },
+   {
+    "id": "TEE/glm-5.3-uncensored",
+    "base_model": "GLM-5.3",
+    "method": "unknown",
+    "in_usd_per_m": 1.4,
+    "out_usd_per_m": 4.4
+   },
+   {
+    "id": "TEE/gemma-4-26b-a4b-uncensored",
+    "base_model": "Gemma 4 26B A4B",
+    "method": "unknown",
+    "in_usd_per_m": 0.15,
+    "out_usd_per_m": 0.7
+   },
+   {
+    "id": "huihui-ai/Llama-3.3-70B-Instruct-abliterated",
+    "base_model": "Llama 3.3 70B Instruct",
+    "method": "abliterated",
+    "in_usd_per_m": 0.7,
+    "out_usd_per_m": 0.7
+   }
+  ],
+  "content_policy": {
+   "value": "Acceptable-use terms; commercial use allowed but no DPA offered; model-provider terms also apply.",
+   "source": "https://ai.bitcoin.com/terms"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "chutes",
+  "name": "Chutes",
+  "url": "https://chutes.ai",
+  "status": "live",
+  "kind": "both",
+  "operator": {
+   "value": "Chutes Global Corp., a Delaware corporation (Rayon Labs / Bittensor subnet 64)",
+   "source": "https://chutes.ai/privacy"
+  },
+  "jurisdiction": {
+   "value": "United States (Delaware)",
+   "source": "https://chutes.ai/privacy"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://llm.chutes.ai/v1",
+   "public_models_url": "https://llm.chutes.ai/v1/models"
+  },
+  "billing": {
+   "value": "pay-per-token",
+   "minimum_usd": null,
+   "crypto": true,
+   "source": "https://chutes.ai/pricing"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://chutes.ai/pricing"
+  },
+  "retention": {
+   "value": "transient",
+   "quote": "Chutes does not store your API content.",
+   "source": "https://chutes.ai/privacy"
+  },
+  "training": {
+   "value": "no",
+   "quote": "Chutes does not train on your content.",
+   "source": "https://chutes.ai/privacy"
+  },
+  "open_source": {
+   "value": "full-stack",
+   "source": "https://github.com/chutesai"
+  },
+  "audit": {
+   "value": "none-found",
+   "source": "https://github.com/amiller/awesome-private-inference/blob/main/providers/chutes.md"
+  },
+  "tee": {
+   "value": "some-models",
+   "tech": "Intel TDX + NVIDIA confidential GPUs, custom attestation stack (sek8s), ML-KEM-768 E2E on the /e2e path; 20 of 28 listed models carry a confidential_compute flag (-TEE suffix)",
+   "attestation_url": "https://api.chutes.ai/servers/tee/measurements",
+   "source": "https://github.com/amiller/awesome-private-inference/blob/main/providers/chutes.md"
+  },
+  "e2ee": {
+   "value": "to-model",
+   "source": "https://github.com/amiller/awesome-private-inference/blob/main/providers/chutes.md"
+  },
+  "uncensored_models": [
+   {
+    "id": "dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-TEE",
+    "base_model": "DeepSeek V4.1 Flash 1017",
+    "method": "unknown",
+    "in_usd_per_m": 0.25,
+    "out_usd_per_m": 1.07
+   },
+   {
+    "id": "dealignai/GLM-5.3-Flash-UNCENSORED-TEE",
+    "base_model": "GLM 5.3 Flash",
+    "method": "unknown",
+    "in_usd_per_m": 0.12,
+    "out_usd_per_m": 0.45
+   },
+   {
+    "id": "orcarouter/Qwen3.8-27B-Uncensored-TEE",
+    "base_model": "Qwen3.8 27B",
+    "method": "unknown",
+    "in_usd_per_m": 0.039,
+    "out_usd_per_m": 1.25
+   },
+   {
+    "id": "coder3101/gemma-4-31B-it-heretic-TEE",
+    "base_model": "Gemma 4 31B it",
+    "method": "abliterated",
+    "in_usd_per_m": 0.12,
+    "out_usd_per_m": 0.37
+   }
+  ],
+  "content_policy": {
+   "value": "Not read in full; third-party-authored models ('chutes') are listed by the models' owner account.",
+   "source": "https://llm.chutes.ai/v1/models"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "Cleus AI, a Delaware company",
+   "source": "https://cleus.ai/pages/terms"
+  },
+  "jurisdiction": {
+   "value": "United States (Delaware)",
+   "source": "https://cleus.ai/pages/terms"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://api.cleus.ai/v1",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "both",
+   "minimum_usd": 10,
+   "crypto": null,
+   "source": "https://cleus.ai"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://cleus.ai"
+  },
+  "retention": {
+   "value": "unknown",
+   "quote": "Privacy policy: 'We do not share, sell, rent, or trade your personal information...' (no retention period; no API-prompt clause).",
+   "source": "https://cleus.ai/pages/privacy"
+  },
+  "training": {
+   "value": "unknown",
+   "quote": "Policy: information is used 'to provide, maintain, and improve our services, to develop new services'.",
+   "source": "https://cleus.ai/pages/privacy"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": null
+  },
+  "audit": {
+   "value": "none-found",
+   "source": null
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": null
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": "https://cleus.ai"
+  },
+  "uncensored_models": [
+   {
+    "id": "Cleus-tuned models",
+    "base_model": "unknown",
+    "method": "fine-tuned",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   },
+   {
+    "id": "DeepSeek V4.1 Flash (abliterated)",
+    "base_model": "DeepSeek V4.1 Flash",
+    "method": "abliterated",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   },
+   {
+    "id": "GLM 5.3 (abliterated)",
+    "base_model": "GLM 5.3",
+    "method": "abliterated",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   },
+   {
+    "id": "Qwen 3.8 27B (abliterated)",
+    "base_model": "Qwen 3.8 27B",
+    "method": "abliterated",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   },
+   {
+    "id": "Kimi K3.1 Pro (abliterated)",
+    "base_model": "Kimi K3.1 Pro",
+    "method": "abliterated",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   }
+  ],
+  "content_policy": {
+   "value": "Terms of Use prohibit generating sexually explicit/erotic content incl. adult roleplay, graphic violence, self-harm instructions and criminal facilitation.",
+   "source": "https://cleus.ai/pages/terms"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07",
+  "id": "cleus",
+  "name": "Cleus",
+  "url": "https://cleus.ai"
+ },
+ {
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "Genetech Software Solutions LLC, Sacramento, California",
+   "source": "https://commentllm.com/legal/privacy"
+  },
+  "jurisdiction": {
+   "value": "United States (California)",
+   "source": "https://commentllm.com/legal/privacy"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://api.commentllm.com/v1",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "subscription",
+   "minimum_usd": 20,
+   "crypto": null,
+   "source": "https://commentllm.com"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://commentllm.com"
+  },
+  "retention": {
+   "value": "none",
+   "quote": "We do not store prompts or responses. Policy decisions record counts and policy names, never the text that matched.",
+   "source": "https://commentllm.com/legal/privacy"
+  },
+  "training": {
+   "value": "unknown",
+   "quote": "Policy: data used 'To provide and secure the service, bill for usage, prevent abuse and meet legal obligations.' No explicit training statement.",
+   "source": "https://commentllm.com/legal/privacy"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": null
+  },
+  "audit": {
+   "value": "none-found",
+   "source": null
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": null
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": null
+  },
+  "uncensored_models": [
+   {
+    "id": "GLM 5.3 Abliterated",
+    "base_model": "GLM 5.3",
+    "method": "abliterated",
+    "in_usd_per_m": 1.3,
+    "out_usd_per_m": 2.6
+   },
+   {
+    "id": "GLM 5.3 Flash Abliterated",
+    "base_model": "GLM 5.3 Flash",
+    "method": "abliterated",
+    "in_usd_per_m": 0.15,
+    "out_usd_per_m": 0.64
+   },
+   {
+    "id": "DeepSeek V4.1 Flash Abliterated",
+    "base_model": "DeepSeek V4.1 Flash",
+    "method": "abliterated",
+    "in_usd_per_m": 0.15,
+    "out_usd_per_m": 0.58
+   },
+   {
+    "id": "Kimi K3.1 Pro Abliterated",
+    "base_model": "Kimi K3.1 Pro",
+    "method": "abliterated",
+    "in_usd_per_m": 1.91,
+    "out_usd_per_m": 3.81
+   },
+   {
+    "id": "Qwen4 35B Abliterated",
+    "base_model": "Qwen4 35B",
+    "method": "abliterated",
+    "in_usd_per_m": 0.07,
+    "out_usd_per_m": 0.2
+   },
+   {
+    "id": "Qwen 3.8 27B Abliterated",
+    "base_model": "Qwen 3.8 27B",
+    "method": "abliterated",
+    "in_usd_per_m": 0.05,
+    "out_usd_per_m": 1.74
+   },
+   {
+    "id": "Hy4 Abliterated",
+    "base_model": "Hy4",
+    "method": "abliterated",
+    "in_usd_per_m": 2.064,
+    "out_usd_per_m": 4.128
+   }
+  ],
+  "content_policy": {
+   "value": "Declared: offers abliterated models plus customer-set gateway policies and 'Alignment as a Service'; has an Acceptable Use page (not read).",
+   "source": "https://commentllm.com"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07",
+  "id": "commentllm",
+  "name": "CommentLLM",
+  "url": "https://commentllm.com"
+ },
+ {
+  "id": "confidential-ai",
+  "name": "Confidential AI",
+  "url": "https://confidential.ai",
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "Inexorable, Inc., a Delaware corporation doing business as Confidential AI",
+   "source": "https://confidential.ai/legal/privacy-policy"
+  },
+  "jurisdiction": {
+   "value": "United States (Delaware; San Francisco)",
+   "source": "https://confidential.ai/legal/privacy-policy"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://api.confidential.ai/v1",
+   "public_models_url": "https://api.confidential.ai/v1/models"
+  },
+  "billing": {
+   "value": "both",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": "https://confidential.ai"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://confidential.ai"
+  },
+  "retention": {
+   "value": "none",
+   "quote": "We do not log, store, or retain prompts or completions.",
+   "source": "https://confidential.ai/legal/privacy-policy"
+  },
+  "training": {
+   "value": "no",
+   "quote": "We do not use your content or metadata to train models.",
+   "source": "https://confidential.ai/legal/privacy-policy"
+  },
+  "open_source": {
+   "value": "full-stack",
+   "source": "https://github.com/confidential-dot-ai/confidential-inference"
+  },
+  "audit": {
+   "value": "none-found",
+   "source": "https://confidential.ai"
+  },
+  "tee": {
+   "value": "all-models",
+   "tech": "Intel TDX (c8s Kubernetes TEE nodes) + NVIDIA Confidential Computing GPUs (B300; B200/H100 on request)",
+   "attestation_url": "https://api.confidential.ai/attestation",
+   "source": "https://github.com/confidential-dot-ai/confidential-inference/blob/main/docs/threat-model.md"
+  },
+  "e2ee": {
+   "value": "no",
+   "source": "https://github.com/confidential-dot-ai/confidential-inference/blob/main/docs/threat-model.md"
+  },
+  "uncensored_models": [],
+  "content_policy": {
+   "value": "Not read; only open-weight DeepSeek V4.1 Flash is live, no uncensored models listed.",
+   "source": "https://confidential.ai"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "dagon-inference",
+  "name": "Dagon Inference",
+  "url": "unknown",
+  "status": "unclear",
+  "kind": "host",
+  "operator": {
+   "value": "unknown",
+   "source": "n/a"
+  },
+  "jurisdiction": {
+   "value": "unknown",
+   "source": "n/a"
+  },
+  "api": {
+   "openai_compatible": null,
+   "base_url": "",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "unknown",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": "n/a"
+  },
+  "signup": {
+   "value": "unknown",
+   "source": "n/a"
+  },
+  "retention": {
+   "value": "unknown",
+   "quote": "",
+   "source": "n/a"
+  },
+  "training": {
+   "value": "unknown",
+   "quote": "",
+   "source": "n/a"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": "n/a"
+  },
+  "audit": {
+   "value": "none-found",
+   "source": "n/a"
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": "n/a"
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": "n/a"
+  },
+  "uncensored_models": [],
+  "content_policy": {
+   "value": "not reviewed",
+   "source": "n/a"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "deepinfra",
+  "name": "DeepInfra",
+  "url": "https://deepinfra.com",
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "DeepInfra, Inc. (Delaware corporation)",
+   "source": "https://deepinfra.com/privacy"
+  },
+  "jurisdiction": {
+   "value": "United States (Delaware; Palo Alto office)",
+   "source": "https://deepinfra.com/privacy"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://api.deepinfra.com/v1/openai",
+   "public_models_url": "https://api.deepinfra.com/v1/openai/models"
+  },
+  "billing": {
+   "value": "pay-per-token",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": "https://deepinfra.com/pricing"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://deepinfra.com"
+  },
+  "retention": {
+   "value": "none",
+   "quote": "Input data is not stored to disk",
+   "source": "https://docs.deepinfra.com/account/data-privacy"
+  },
+  "training": {
+   "value": "no",
+   "quote": "We do not use data you submit to our APIs for training models",
+   "source": "https://docs.deepinfra.com/account/data-privacy"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": ""
+  },
+  "audit": {
+   "value": "SOC 2 and ISO 27001 (declared on privacy page; auditor/report not seen)",
+   "source": "https://deepinfra.com/privacy"
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": ""
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": ""
+  },
+  "uncensored_models": [],
+  "content_policy": {
+   "value": "unknown",
+   "source": ""
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "E3M d.o.o., Bela Cerkev, Slovenia",
+   "source": "https://entrim.ai/privacy-policy/"
+  },
+  "jurisdiction": {
+   "value": "Slovenia (EU)",
+   "source": "https://entrim.ai/privacy-policy/"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://api.entrim.ai/v1 (from search snippet; unverified)",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "both",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": "https://entrim.ai/"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://entrim.ai/"
+  },
+  "retention": {
+   "value": "transient",
+   "quote": "No prompt or output storage beyond temporary caching, no training on your data",
+   "source": "https://entrim.ai/data-privacy/"
+  },
+  "training": {
+   "value": "no",
+   "quote": "Customer prompts and outputs are never used to train or fine-tune models.",
+   "source": "https://entrim.ai/data-privacy/"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": null
+  },
+  "audit": {
+   "value": "none-found (ISO 27001 'in progress', declared)",
+   "source": "https://entrim.ai/data-privacy/"
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": null
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": null
+  },
+  "uncensored_models": [],
+  "content_policy": {
+   "value": "unknown",
+   "source": null
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07",
+  "id": "entrim",
+  "name": "Entrim",
+  "url": "https://entrim.ai"
+ },
+ {
+  "id": "experiential-labs",
+  "name": "Experiential Labs",
+  "url": "https://www.experientiallabs.ai",
+  "status": "live",
+  "kind": "router",
+  "operator": {
+   "value": "Resolute Labs AI, Inc., a Delaware corporation operating as Experiential Labs",
+   "source": "https://www.experientiallabs.ai/terms"
+  },
+  "jurisdiction": {
+   "value": "United States (Delaware)",
+   "source": "https://www.experientiallabs.ai/terms"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://api.experientiallabs.ai/v1",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "both",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": "https://www.experientiallabs.ai/privacy"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://www.experientiallabs.ai/privacy"
+  },
+  "retention": {
+   "value": "opt-out",
+   "quote": "Content that is not stored will not be eligible for the Data Licensing Program.",
+   "source": "https://www.experientiallabs.ai/terms"
+  },
+  "training": {
+   "value": "opt-out",
+   "quote": "Requests to Models designated as \"uncensored\" ... may store these requests and responses, and may retain them after storage is disabled",
+   "source": "https://www.experientiallabs.ai/terms"
+  },
+  "open_source": {
+   "value": "gateway",
+   "source": "https://github.com/experientiallabs/experiential"
+  },
+  "audit": {
+   "value": "SOC 1 audited, report on request (declared on security page)",
+   "source": "https://www.experientiallabs.ai/security"
+  },
+  "tee": {
+   "value": "none",
+   "tech": "",
+   "attestation_url": null,
+   "source": "https://www.experientiallabs.ai/security"
+  },
+  "e2ee": {
+   "value": "no",
+   "source": "https://www.experientiallabs.ai/security"
+  },
+  "uncensored_models": [
+   {
+    "id": "glm-5.3-flash-uncensored",
+    "base_model": "GLM-5.3 Flash (uncensored by dealignai)",
+    "method": "abliterated",
+    "in_usd_per_m": 0.2,
+    "out_usd_per_m": 0.7
+   },
+   {
+    "id": "deepseek-v4.1-flash-uncensored",
+    "base_model": "DeepSeek V4.1 Flash 1017 (uncensored by dealignai)",
+    "method": "abliterated",
+    "in_usd_per_m": 0.225,
+    "out_usd_per_m": 0.9
+   }
+  ],
+  "content_policy": {
+   "value": "Uncensored models offered only for legitimate security work (authorized pentesting, defensive research); restrictions on child exploitation, mass-casualty attacks, fraud, extortion, hacking systems you do not own. Moderation of specific harmful categories.",
+   "source": "https://www.experientiallabs.ai/terms"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "Featherless, a Delaware limited liability company",
+   "source": "https://featherless.ai/terms"
+  },
+  "jurisdiction": {
+   "value": "United States (Delaware)",
+   "source": "https://featherless.ai/terms"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://api.featherless.ai/v1",
+   "public_models_url": "https://api.featherless.ai/v1/models"
+  },
+  "billing": {
+   "value": "both",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": "https://featherless.ai/docs/privacy-and-logging"
+  },
+  "signup": {
+   "value": "email",
+   "source": "https://featherless.ai/privacy"
+  },
+  "retention": {
+   "value": "none",
+   "quote": "Featherless does not log chats, prompts, or completions sent through our API. Requests made via the API are processed in real time and are not stored on our servers.",
+   "source": "https://featherless.ai/docs/privacy-and-logging"
+  },
+  "training": {
+   "value": "unknown",
+   "quote": "Policy says it does not collect or store prompts or completions; no explicit statement on training.",
+   "source": "https://featherless.ai/privacy"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": null
+  },
+  "audit": {
+   "value": "none-found",
+   "source": null
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": null
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": null
+  },
+  "uncensored_models": [
+   {
+    "id": "huihui-ai/Huihui-Qwen3.8-27B-abliterated",
+    "base_model": "Qwen3.8-27B",
+    "method": "abliterated",
+    "in_usd_per_m": 1.6,
+    "out_usd_per_m": 12
+   },
+   {
+    "id": "dphn/Dolphin-Mistral-24B-Venice-Edition",
+    "base_model": "Mistral 24B",
+    "method": "fine-tuned",
+    "in_usd_per_m": 0.7,
+    "out_usd_per_m": 1.16
+   }
+  ],
+  "content_policy": {
+   "value": "Terms warn models may produce content unsuitable for minors; under-13 prohibited.",
+   "source": "https://featherless.ai/terms"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07",
+  "id": "featherless",
+  "name": "Featherless",
+  "url": "https://featherless.ai"
+ },
+ {
+  "id": "heabsy",
+  "name": "heabsy",
+  "url": "https://heabsy.com",
+  "status": "live",
+  "kind": "both",
+  "operator": {
+   "value": "FEYA, s.r.o. (Bratislava, Slovak Republic; IČO 47 887 541)",
+   "source": "https://heabsy.com/privacy"
+  },
+  "jurisdiction": {
+   "value": "Slovakia (EU)",
+   "source": "https://heabsy.com/privacy"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://api.heabsy.com/v1",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "both",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": "https://heabsy.com/models"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://heabsy.com/products/security"
+  },
+  "retention": {
+   "value": "none",
+   "quote": "We do not retain the content of prompts or completions processed on Heabsy infrastructure.",
+   "source": "https://heabsy.com/privacy"
+  },
+  "training": {
+   "value": "no",
+   "quote": "We do not use prompts or completions processed on Heabsy infrastructure to train, fine-tune, or improve models.",
+   "source": "https://heabsy.com/privacy"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": "https://heabsy.com"
+  },
+  "audit": {
+   "value": "none-found",
+   "source": "n/a"
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": "n/a"
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": "n/a"
+  },
+  "uncensored_models": [
+   {
+    "id": "GLM 5.3 Flash Uncensored",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 0.2,
+    "out_usd_per_m": 0.8001
+   },
+   {
+    "id": "GLM 5.3 Flash Uncensored Fast",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 0.1429,
+    "out_usd_per_m": 0.6667
+   },
+   {
+    "id": "Qwen4 35B-A3B Uncensored Fast",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 0.181,
+    "out_usd_per_m": 1.0952
+   },
+   {
+    "id": "DeepSeek V4.1 Flash 1017 Uncensored",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 0.4,
+    "out_usd_per_m": 1.4
+   },
+   {
+    "id": "MiMo V2.6 Flash Uncensored",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 0.4624,
+    "out_usd_per_m": 1.4999
+   },
+   {
+    "id": "Qwen3.8 27B Uncensored",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 0.4887,
+    "out_usd_per_m": 2.17
+   }
+  ],
+  "content_policy": {
+   "value": "Acceptable use bans illegal content incl. CSAM, rights infringement and EU AI Act Article 5 prohibited practices.",
+   "source": "https://heabsy.com/terms"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "huggingface-inference-providers",
+  "name": "Hugging Face Inference Providers",
+  "url": "https://huggingface.co/docs/inference-providers/en/index",
+  "status": "live",
+  "kind": "router",
+  "operator": {
+   "value": "Hugging Face, Inc. (EU establishment: Hugging Face SAS, Paris)",
+   "source": "https://huggingface.co/privacy"
+  },
+  "jurisdiction": {
+   "value": "United States ('The Company and its servers are located in the United States')",
+   "source": "https://huggingface.co/privacy"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://router.huggingface.co/v1",
+   "public_models_url": "https://router.huggingface.co/v1/models"
+  },
+  "billing": {
+   "value": "both",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": "https://huggingface.co/docs/inference-providers/en/pricing"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://huggingface.co/docs/inference-providers/en/index"
+  },
+  "retention": {
+   "value": "transient",
+   "quote": "We do not store the request body or response when routing requests through Hugging Face. Logs are kept for debugging purposes for up to 30 days, but no user data or tokens are stored.",
+   "source": "https://huggingface.co/docs/inference-providers/en/security"
+  },
+  "training": {
+   "value": "no",
+   "quote": "Hugging Face does not store any user data for training purposes.",
+   "source": "https://huggingface.co/docs/inference-providers/en/security"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": ""
+  },
+  "audit": {
+   "value": "SOC 2 Type 2 (Hugging Face Hub, declared on docs page; Inference Providers scope not separately stated)",
+   "source": "https://huggingface.co/docs/inference-providers/en/security"
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": ""
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": ""
+  },
+  "uncensored_models": [],
+  "content_policy": {
+   "value": "unknown",
+   "source": ""
+  },
+  "incidents": [
+   {
+    "date": "2024-05-31",
+    "what": "Hugging Face disclosed unauthorized access to its Spaces platform that may have exposed some Spaces secrets; it revoked some HF tokens (not Inference Providers prompts).",
+    "source": "https://huggingface.co/blog/space-secrets-disclosure"
+   }
+  ],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "infermatic",
+  "name": "Infermatic",
+  "url": "https://infermatic.ai",
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "INFERMATIC INC. (Delaware corporation)",
+   "source": "https://infermatic.ai/privacy-policy/"
+  },
+  "jurisdiction": {
+   "value": "United States (Delaware law)",
+   "source": "https://infermatic.ai/privacy-policy/"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "subscription",
+   "minimum_usd": 9,
+   "crypto": null,
+   "source": "https://infermatic.ai"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://infermatic.ai"
+  },
+  "retention": {
+   "value": "none",
+   "quote": "Company does not store any input prompts or model outputs provided by Customers.",
+   "source": "https://infermatic.ai/privacy-policy/"
+  },
+  "training": {
+   "value": "unknown",
+   "quote": "The policy does not explicitly say whether prompts or outputs are used for model training.",
+   "source": "https://infermatic.ai/privacy-policy/"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": ""
+  },
+  "audit": {
+   "value": "none-found",
+   "source": ""
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": ""
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": ""
+  },
+  "uncensored_models": [],
+  "content_policy": {
+   "value": "Site says it serves open-weight models 'as they are' without an added filter layer (declared).",
+   "source": "https://infermatic.ai"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "infomaniak-ai",
+  "name": "Infomaniak AI Tools",
+  "url": "https://www.infomaniak.com/en/hosting/ai-services",
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "Infomaniak (legal entity not named on page read)",
+   "source": "https://www.infomaniak.com/en/hosting/ai-services"
+  },
+  "jurisdiction": {
+   "value": "Switzerland (FADP, GDPR)",
+   "source": "https://www.infomaniak.com/en/hosting/ai-services"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://api.infomaniak.com/1/ai",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "pay-per-token",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": "https://www.infomaniak.com/en/hosting/ai-services"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://www.infomaniak.com/en/hosting/ai-services"
+  },
+  "retention": {
+   "value": "none",
+   "quote": "No queries are stored.",
+   "source": "https://www.infomaniak.com/en/hosting/ai-services"
+  },
+  "training": {
+   "value": "no",
+   "quote": "neither recorded nor used to train models or improve our services",
+   "source": "https://www.infomaniak.com/en/hosting/ai-services"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": ""
+  },
+  "audit": {
+   "value": "none-found",
+   "source": ""
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": ""
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": ""
+  },
+  "uncensored_models": [],
+  "content_policy": {
+   "value": "unknown",
+   "source": ""
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "ionos-ai-model-hub",
+  "name": "IONOS AI Model Hub",
+  "url": "https://docs.ionos.com/cloud/ai/ai-model-hub",
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "IONOS (legal entity not named on pages read)",
+   "source": "https://docs.ionos.com/cloud/ai/ai-model-hub/governance-and-compliance/data-handling"
+  },
+  "jurisdiction": {
+   "value": "Germany (inference in IONOS German data centers; processing stays in EU; operational access by EU-based personnel only)",
+   "source": "https://docs.ionos.com/cloud/ai/ai-model-hub/governance-and-compliance/data-handling"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://openai.inference.de-txl.ionos.com/v1",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "pay-per-token",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": "https://cloud.ionos.de/managed/ai-model-hub"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://docs.ionos.com/cloud/ai/ai-model-hub"
+  },
+  "retention": {
+   "value": "none",
+   "quote": "The content of your prompts and of the outputs generated for you is never logged",
+   "source": "https://docs.ionos.com/cloud/ai/ai-model-hub/governance-and-compliance/data-handling",
+   "confirmed": "2026-12-07"
+  },
+  "training": {
+   "value": "no",
+   "quote": "it is not used to train, fine-tune or otherwise improve any model",
+   "source": "https://docs.ionos.com/cloud/ai/ai-model-hub/governance-and-compliance/data-handling",
+   "confirmed": "2026-12-07"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": ""
+  },
+  "audit": {
+   "value": "ISO 27001 (data centers) and AI Model Hub in scope of BSI C5 (declared; reports not seen)",
+   "source": "https://docs.ionos.com/cloud/ai/ai-model-hub/governance-and-compliance/data-handling"
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": ""
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": ""
+  },
+  "uncensored_models": [],
+  "content_policy": {
+   "value": "unknown",
+   "source": ""
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "status": "live",
+  "kind": "both",
+  "operator": {
+   "value": "Kitani, Inc., Lewes, Delaware",
+   "source": "https://kitani.ai/terms"
+  },
+  "jurisdiction": {
+   "value": "United States (Delaware)",
+   "source": "https://kitani.ai/terms"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://api.kitani.ai/v1",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "pay-per-token",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": "https://kitani.ai/"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://kitani.ai/privacy"
+  },
+  "retention": {
+   "value": "opt-out",
+   "quote": "Open-tier providers can read the prompts and outputs they process. Zero-data-retention requests may use subnet providers explicitly approved by Kitani for no-retention handling, or providers with verified, current TEE attestation.",
+   "source": "https://kitani.ai/privacy"
+  },
+  "training": {
+   "value": "opt-out",
+   "quote": "Managed ZDR deployments also do not use prompts or outputs for training or fine-tuning. Other third-party deployments may have separate policies",
+   "source": "https://kitani.ai/privacy"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": null
+  },
+  "audit": {
+   "value": "none-found",
+   "source": null
+  },
+  "tee": {
+   "value": "some-models",
+   "tech": "TEE attestation for some ZDR providers (declared)",
+   "attestation_url": null,
+   "source": "https://kitani.ai/privacy"
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": null
+  },
+  "uncensored_models": [
+   {
+    "id": "qwen4-35b-a3b-uncensored",
+    "base_model": "Qwen4 35B A3B",
+    "method": "fine-tuned",
+    "in_usd_per_m": 0.2,
+    "out_usd_per_m": 1.2
+   },
+   {
+    "id": "qwen4-35b-a3b-abliterated",
+    "base_model": "Qwen4 35B A3B",
+    "method": "abliterated",
+    "in_usd_per_m": 0.2,
+    "out_usd_per_m": 1.2
+   },
+   {
+    "id": "qwen3.8-27b-uncensored",
+    "base_model": "Qwen 3.8 27B",
+    "method": "fine-tuned",
+    "in_usd_per_m": 0.04,
+    "out_usd_per_m": 0.19
+   },
+   {
+    "id": "glm-5.3-flash-uncensored",
+    "base_model": "GLM 5.3 Flash",
+    "method": "unknown",
+    "in_usd_per_m": 0.07,
+    "out_usd_per_m": 0.29
+   }
+  ],
+  "content_policy": {
+   "value": "Terms contain an acceptable-use section (not read in detail).",
+   "source": "https://kitani.ai/terms"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07",
+  "id": "kitani",
+  "name": "Kitani",
+  "url": "https://kitani.ai"
+ },
+ {
+  "id": "lebrel",
+  "name": "Lebrel",
+  "url": "https://lebrel.ai",
+  "status": "live",
+  "kind": "both",
+  "operator": {
+   "value": "Lebrel AI, a Delaware limited liability company",
+   "source": "https://lebrel.ai/privacy"
+  },
+  "jurisdiction": {
+   "value": "United States (Delaware)",
+   "source": "https://lebrel.ai/privacy"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://attested.lebrel.ai/v1",
+   "public_models_url": "https://lebrel.ai/api/models"
+  },
+  "billing": {
+   "value": "both",
+   "minimum_usd": 10,
+   "crypto": true,
+   "source": "https://lebrel.ai/pricing"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://lebrel.ai/docs"
+  },
+  "retention": {
+   "value": "none",
+   "quote": "Lebrel cannot read them in transit and does not retain them after the answer is delivered.",
+   "source": "https://lebrel.ai/privacy"
+  },
+  "training": {
+   "value": "no",
+   "quote": "Lebrel does not use prompts, outputs, tool results or reasoning content to train or fine-tune models.",
+   "source": "https://lebrel.ai/privacy"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": "https://lebrel.ai/docs"
+  },
+  "audit": {
+   "value": "none-found",
+   "source": "https://lebrel.ai/verify"
+  },
+  "tee": {
+   "value": "some-models",
+   "tech": "Intel TDX (attested hardware); signed receipts (Ed25519) registered on Solana; open weights with SHA-256 manifest",
+   "attestation_url": "https://attested.lebrel.ai/.well-known/attestation",
+   "source": "https://lebrel.ai/docs"
+  },
+  "e2ee": {
+   "value": "to-model",
+   "source": "https://lebrel.ai/privacy"
+  },
+  "uncensored_models": [
+   {
+    "id": "lebrel/deepseek-v4.1-flash-uncensored",
+    "base_model": "DeepSeek V4.1 Flash",
+    "method": "unknown",
+    "in_usd_per_m": 0.33,
+    "out_usd_per_m": 1.32
+   },
+   {
+    "id": "lebrel/glm-5.3-flash-uncensored",
+    "base_model": "GLM-5.3 Flash",
+    "method": "unknown",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   },
+   {
+    "id": "lebrel/qwen3.8-27b-uncensored",
+    "base_model": "Qwen 3.8 27B",
+    "method": "unknown",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   }
+  ],
+  "content_policy": {
+   "value": "Terms Section 8 rules apply (the attested machine reads image requests only to apply them); routed models also follow upstream provider usage policies; uncensored images 18+ offered.",
+   "source": "https://lebrel.ai/terms"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "lutheos",
+  "name": "Lutheos",
+  "url": "https://lutheos.com",
+  "status": "live",
+  "kind": "router",
+  "operator": {
+   "value": "unknown (a 'small start-up' founded 2026; no legal entity found)",
+   "source": "https://lutheos.com/about"
+  },
+  "jurisdiction": {
+   "value": "unknown",
+   "source": "https://lutheos.com/terms"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://lutheos.com/v1",
+   "public_models_url": "https://lutheos.com/models"
+  },
+  "billing": {
+   "value": "both",
+   "minimum_usd": null,
+   "crypto": true,
+   "source": "https://lutheos.com/pricing"
+  },
+  "signup": {
+   "value": "email",
+   "source": "https://lutheos.com/terms"
+  },
+  "retention": {
+   "value": "none",
+   "quote": "once a request is done, neither your prompts nor the replies are kept where the model runs.",
+   "source": "https://lutheos.com/zero-data-retention"
+  },
+  "training": {
+   "value": "unknown",
+   "quote": "",
+   "source": "https://lutheos.com/privacy"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": "https://lutheos.com/"
+  },
+  "audit": {
+   "value": "none-found",
+   "source": "https://lutheos.com/security"
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": "https://lutheos.com/security"
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": "https://lutheos.com/security"
+  },
+  "uncensored_models": [
+   {
+    "id": "qwen4-35b-abliterated",
+    "base_model": "Qwen4 35B",
+    "method": "abliterated",
+    "in_usd_per_m": 0.045,
+    "out_usd_per_m": 0.15
+   },
+   {
+    "id": "deepseek-v4.1-flash-abliterated",
+    "base_model": "DeepSeek V4.1 Flash 1017",
+    "method": "abliterated",
+    "in_usd_per_m": 0.1,
+    "out_usd_per_m": 0.4
+   },
+   {
+    "id": "glm-5.3-flash-abliterated",
+    "base_model": "GLM-5.3 Flash",
+    "method": "abliterated",
+    "in_usd_per_m": 0.1,
+    "out_usd_per_m": 0.45
+   },
+   {
+    "id": "glm-5.3-abliterated",
+    "base_model": "GLM-5.3",
+    "method": "abliterated",
+    "in_usd_per_m": 0.9,
+    "out_usd_per_m": 1.8
+   },
+   {
+    "id": "kimi-k3.1-pro-abliterated",
+    "base_model": "Kimi K3.1 Pro",
+    "method": "abliterated",
+    "in_usd_per_m": 1.75,
+    "out_usd_per_m": 3.5
+   }
+  ],
+  "content_policy": {
+   "value": "Acceptable Use Policy applies to every request; lawful work (pentesting, red teaming, malware analysis, dark-theme fiction). Rate limits, key revocation, suspension, reporting to authorities.",
+   "source": "https://lutheos.com/aup"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "lyber",
+  "name": "Lyber",
+  "url": "https://lyber.ai",
+  "status": "live",
+  "kind": "router",
+  "operator": {
+   "value": "Tektonik Labs, LLC (also known as Tektonic Company)",
+   "source": "https://lyber.ai/terms/"
+  },
+  "jurisdiction": {
+   "value": "United States",
+   "source": "https://lyber.ai/terms/"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://api.lyber.ai/v1",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "both",
+   "minimum_usd": 10,
+   "crypto": null,
+   "source": "https://lyber.ai/"
+  },
+  "signup": {
+   "value": "email",
+   "source": "https://lyber.ai/"
+  },
+  "retention": {
+   "value": "none",
+   "quote": "We do not retain prompt text, file contents, tool inputs or generated outputs in our standard inference usage ledger.",
+   "source": "https://lyber.ai/privacy/"
+  },
+  "training": {
+   "value": "unknown",
+   "quote": "excludes inference content from \"training, fine-tuning, evaluation and benchmarking\" (Inference.net ZDR policy, eligible models only)",
+   "source": "https://lyber.ai/privacy/"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": "https://lyber.ai/"
+  },
+  "audit": {
+   "value": "none-found",
+   "source": "https://lyber.ai/privacy/"
+  },
+  "tee": {
+   "value": "none",
+   "tech": "",
+   "attestation_url": null,
+   "source": "https://lyber.ai/"
+  },
+  "e2ee": {
+   "value": "no",
+   "source": "https://lyber.ai/"
+  },
+  "uncensored_models": [
+   {
+    "id": "kimi-k3.1-pro",
+    "base_model": "Kimi K3.1 Pro",
+    "method": "unknown",
+    "in_usd_per_m": 4,
+    "out_usd_per_m": 15
+   },
+   {
+    "id": "deepseek-v4.1-flash-1017",
+    "base_model": "DeepSeek V4.1 Flash 1017",
+    "method": "unknown",
+    "in_usd_per_m": 0.29,
+    "out_usd_per_m": 0.99
+   },
+   {
+    "id": "hy4",
+    "base_model": "Hy4",
+    "method": "unknown",
+    "in_usd_per_m": 1.35,
+    "out_usd_per_m": 3.75
+   },
+   {
+    "id": "ling-3.1-flash",
+    "base_model": "Ling 3.1 Flash",
+    "method": "unknown",
+    "in_usd_per_m": 0.29,
+    "out_usd_per_m": 0.99
+   },
+   {
+    "id": "ergo-uncensored",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 1.1,
+    "out_usd_per_m": 3.33
+   },
+   {
+    "id": "qwen4-35b-a3b",
+    "base_model": "Qwen4 35B A3B",
+    "method": "unknown",
+    "in_usd_per_m": 0.04,
+    "out_usd_per_m": 0.15
+   }
+  ],
+  "content_policy": {
+   "value": "Router adds no refusals of its own; Terms prohibit fraud, unauthorized access, credential theft, interference; may restrict access for abuse, incidents or legal obligations.",
+   "source": "https://lyber.ai/terms/"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "mancer",
+  "name": "Mancer",
+  "url": "https://mancer.tech",
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "Sunlit Software Inc. dba Mancer AI",
+   "source": "https://mancer.tech/privacy"
+  },
+  "jurisdiction": {
+   "value": "United States (Maryland law governs terms; platform hosted in US)",
+   "source": "https://mancer.tech/terms"
+  },
+  "api": {
+   "openai_compatible": null,
+   "base_url": "",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "unknown",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": ""
+  },
+  "signup": {
+   "value": "unknown",
+   "source": ""
+  },
+  "retention": {
+   "value": "unknown",
+   "quote": "We will keep your personal information while you have an account with us or while we are providing services to you.",
+   "source": "https://mancer.tech/privacy"
+  },
+  "training": {
+   "value": "opt-out",
+   "quote": "We may also use Customer Content to provide, maintain, develop, and improve the Company Services.",
+   "source": "https://mancer.tech/terms"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": ""
+  },
+  "audit": {
+   "value": "none-found",
+   "source": ""
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": ""
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": ""
+  },
+  "uncensored_models": [],
+  "content_policy": {
+   "value": "Terms bar input/output that incites physical harm or is 'obscene, lewd, or offensive' and unlawful use.",
+   "source": "https://mancer.tech/terms"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "maple-ai",
+  "name": "Maple AI (Maple Research)",
+  "url": "https://trymaple.ai",
+  "status": "live",
+  "kind": "both",
+  "operator": {
+   "value": "Maple (GitHub org MaplePrivacyLabs; formerly OpenSecret); legal entity name not found",
+   "source": "https://github.com/MaplePrivacyLabs/Maple"
+  },
+  "jurisdiction": {
+   "value": "United States (Austin and San Francisco per TechCrunch)",
+   "source": "https://techcrunch.com/2026/11/24/maple-raises-5.3m-to-build-ai-products-that-protect-your-data-even-from-itself/"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "local maple-proxy (http://localhost:8080/v1) -> https://enclave.trymaple.ai",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "subscription",
+   "minimum_usd": 20,
+   "crypto": null,
+   "source": "https://techcrunch.com/2026/11/24/maple-raises-5.3m-to-build-ai-products-that-protect-your-data-even-from-itself/"
+  },
+  "signup": {
+   "value": "unknown",
+   "source": "https://trymaple.ai"
+  },
+  "retention": {
+   "value": "unknown",
+   "quote": "",
+   "source": "https://trymaple.ai/privacy"
+  },
+  "training": {
+   "value": "unknown",
+   "quote": "",
+   "source": "https://trymaple.ai/privacy"
+  },
+  "open_source": {
+   "value": "full-stack",
+   "source": "https://github.com/MaplePrivacyLabs/Maple"
+  },
+  "audit": {
+   "value": "none-found",
+   "source": "https://github.com/MaplePrivacyLabs/Maple"
+  },
+  "tee": {
+   "value": "all-models",
+   "tech": "AWS Nitro Enclave (OpenSecret backend) in front of Tinfoil or Privatemode/Continuum backends",
+   "attestation_url": null,
+   "source": "https://github.com/amiller/awesome-private-inference/blob/main/providers/maple.md"
+  },
+  "e2ee": {
+   "value": "to-gateway",
+   "source": "https://github.com/amiller/awesome-private-inference/blob/main/providers/maple.md"
+  },
+  "uncensored_models": [],
+  "content_policy": {
+   "value": "unknown (policy pages blocked by Cloudflare)",
+   "source": "https://trymaple.ai/terms"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "martllm",
+  "name": "MartLLM",
+  "url": "https://martllm.com",
+  "status": "live",
+  "kind": "router",
+  "operator": {
+   "value": "MartLLM, Inc. (Delaware corporation, Wilmington DE; formerly UberLLM until Nov 2026)",
+   "source": "https://martllm.com/terms"
+  },
+  "jurisdiction": {
+   "value": "United States (Delaware)",
+   "source": "https://martllm.com/terms"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://api.martllm.com/v1",
+   "public_models_url": "https://api.martllm.com/v1/models"
+  },
+  "billing": {
+   "value": "pay-per-token",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": "https://martllm.com/terms"
+  },
+  "signup": {
+   "value": "email",
+   "source": "https://martllm.com/privacy"
+  },
+  "retention": {
+   "value": "opt-out",
+   "quote": "New API keys do not save the requests you send or the answers you get back.",
+   "source": "https://martllm.com/privacy"
+  },
+  "training": {
+   "value": "no",
+   "quote": "We do not sell your data and do not use it to train models.",
+   "source": "https://martllm.com/privacy"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": "https://martllm.com"
+  },
+  "audit": {
+   "value": "none-found",
+   "source": "n/a"
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": "https://martllm.com/private"
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": "https://martllm.com/privacy"
+  },
+  "uncensored_models": [
+   {
+    "id": "abliteration-ai/abliteration-abliterated-model-large-flash",
+    "base_model": "unknown",
+    "method": "abliterated",
+    "in_usd_per_m": 0.92775,
+    "out_usd_per_m": 1.8555
+   },
+   {
+    "id": "abliteration-ai/abliteration-abliterated-model-large-v2",
+    "base_model": "unknown",
+    "method": "abliterated",
+    "in_usd_per_m": 3,
+    "out_usd_per_m": 5
+   },
+   {
+    "id": "deepseek/deepseek-v4-1-flash-1017-uncensored",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 0.791043,
+    "out_usd_per_m": 3.164166
+   },
+   {
+    "id": "deepseek/deepseek-v4.1-flash-abliterated",
+    "base_model": "unknown",
+    "method": "abliterated",
+    "in_usd_per_m": 0.33,
+    "out_usd_per_m": 1.47
+   },
+   {
+    "id": "deepseek/deepseek-v4.1-flash-uncensored",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 0.45,
+    "out_usd_per_m": 1.8
+   },
+   {
+    "id": "google/e2ee-gemma-4-26b-a4b-uncensored-p",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 0.256244,
+    "out_usd_per_m": 1.186812
+   },
+   {
+    "id": "qwen/qwen3.6-plus-uncensored",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 0.512063,
+    "out_usd_per_m": 3.072375
+   },
+   {
+    "id": "venice/uncensored",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 0.21,
+    "out_usd_per_m": 0.945
+   },
+   {
+    "id": "venice/uncensored-1.2",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 0.2,
+    "out_usd_per_m": 0.9
+   },
+   {
+    "id": "venice/uncensored-role-play",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 0.5,
+    "out_usd_per_m": 2
+   },
+   {
+    "id": "z-ai/glm-4.7-flash-heretic",
+    "base_model": "unknown",
+    "method": "abliterated",
+    "in_usd_per_m": 0.073427,
+    "out_usd_per_m": 0.41958
+   },
+   {
+    "id": "z-ai/glm-5.3-abliterated",
+    "base_model": "unknown",
+    "method": "abliterated",
+    "in_usd_per_m": 2.261,
+    "out_usd_per_m": 7.524
+   },
+   {
+    "id": "z-ai/glm-5.3-flash-abliterated",
+    "base_model": "unknown",
+    "method": "abliterated",
+    "in_usd_per_m": 0.42,
+    "out_usd_per_m": 1.5
+   },
+   {
+    "id": "z-ai/glm-5.3-flash-uncensored",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 0.165,
+    "out_usd_per_m": 0.55
+   },
+   {
+    "id": "z-ai/glm-5.3-uncensored",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 3.57,
+    "out_usd_per_m": 11.88
+   }
+  ],
+  "content_policy": {
+   "value": "Bans illegal use, sexual content involving minors, harassment/fraud/impersonation, malware, and breaking the model provider's policy.",
+   "source": "https://martllm.com/terms"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "meganova",
+  "name": "MegaNova AI",
+  "url": "https://www.meganova.ai",
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "Nebula Nova Inc. (Delaware, USA; Montreal, Canada office)",
+   "source": "https://www.meganova.ai"
+  },
+  "jurisdiction": {
+   "value": "United States (Delaware); no governing law stated",
+   "source": "https://docs.meganova.ai/legal-docs/privacy-policy"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://api.meganova.ai/v1",
+   "public_models_url": "https://api.meganova.ai/v1/models"
+  },
+  "billing": {
+   "value": "pay-per-token",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": "https://www.meganova.ai"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://www.meganova.ai"
+  },
+  "retention": {
+   "value": "unknown",
+   "quote": "Nebula Nova keeps data \"for as long as necessary to provide the Services\" (Section 7, as summarized)",
+   "source": "https://docs.meganova.ai/legal-docs/privacy-policy"
+  },
+  "training": {
+   "value": "unknown",
+   "quote": "",
+   "source": "https://docs.meganova.ai/legal-docs/privacy-policy"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": ""
+  },
+  "audit": {
+   "value": "none-found",
+   "source": ""
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": ""
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": ""
+  },
+  "uncensored_models": [
+   {
+    "id": "TheDrummer/Cydonia-24B-v4.1",
+    "base_model": "Mistral Small 24B",
+    "method": "fine-tuned",
+    "in_usd_per_m": 0.3,
+    "out_usd_per_m": 0.5
+   },
+   {
+    "id": "Sao10K/L3.3-70B-Euryale-v2.3",
+    "base_model": "Llama 3.3 70B",
+    "method": "fine-tuned",
+    "in_usd_per_m": 0.85,
+    "out_usd_per_m": 0.85
+   },
+   {
+    "id": "Sao10K/L3.1-70B-Euryale-v2.2",
+    "base_model": "Llama 3.1 70B",
+    "method": "fine-tuned",
+    "in_usd_per_m": 0.85,
+    "out_usd_per_m": 0.85
+   },
+   {
+    "id": "Sao10K/L3-8B-Stheno-v3.2",
+    "base_model": "Llama 3 8B",
+    "method": "fine-tuned",
+    "in_usd_per_m": 0,
+    "out_usd_per_m": 0
+   },
+   {
+    "id": "Steelskull/L3.3-MS-Nevoria-70b",
+    "base_model": "Llama 3.3 70B",
+    "method": "fine-tuned",
+    "in_usd_per_m": 0,
+    "out_usd_per_m": 0
+   },
+   {
+    "id": "BruhzWater/Sapphira-L3.3-70b-0.1",
+    "base_model": "Llama 3.3 70B",
+    "method": "fine-tuned",
+    "in_usd_per_m": 0,
+    "out_usd_per_m": 0
+   },
+   {
+    "id": "TheDrummer/Skyfall-31B-v4.2",
+    "base_model": "unknown",
+    "method": "fine-tuned",
+    "in_usd_per_m": 0,
+    "out_usd_per_m": 0
+   }
+  ],
+  "content_policy": {
+   "value": "unknown",
+   "source": ""
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "unknown",
+   "source": null
+  },
+  "jurisdiction": {
+   "value": "unknown",
+   "source": null
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "unknown",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": null
+  },
+  "signup": {
+   "value": "unknown",
+   "source": null
+  },
+  "retention": {
+   "value": "unknown",
+   "quote": "",
+   "source": null
+  },
+  "training": {
+   "value": "unknown",
+   "quote": "",
+   "source": null
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": null
+  },
+  "audit": {
+   "value": "none-found",
+   "source": null
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": null
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": null
+  },
+  "uncensored_models": [
+   {
+    "id": "uncensored-chat",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   }
+  ],
+  "content_policy": {
+   "value": "Uncensored chat model page says content moderation is handled by your account-level policy.",
+   "source": "https://modelslab.com/models/uncensored-chat"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07",
+  "id": "modelslab",
+  "name": "ModelsLab",
+  "url": "https://modelslab.com"
+ },
+ {
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "unknown",
+   "source": null
+  },
+  "jurisdiction": {
+   "value": "unknown",
+   "source": null
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "pay-per-token",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": "https://morphllm.com"
+  },
+  "signup": {
+   "value": "unknown",
+   "source": null
+  },
+  "retention": {
+   "value": "unknown",
+   "quote": "",
+   "source": null
+  },
+  "training": {
+   "value": "unknown",
+   "quote": "",
+   "source": null
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": null
+  },
+  "audit": {
+   "value": "none-found",
+   "source": "https://morphllm.com"
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": null
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": null
+  },
+  "uncensored_models": [],
+  "content_policy": {
+   "value": "unknown",
+   "source": null
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07",
+  "id": "morph",
+  "name": "Morph",
+  "url": "https://morphllm.com"
+ },
+ {
+  "id": "morse",
+  "name": "Morse (trymorse.ai)",
+  "url": "https://trymorse.ai",
+  "status": "live",
+  "kind": "router",
+  "operator": {
+   "value": "Watermark Labs, Inc. (YC-backed)",
+   "source": "https://trymorse.ai/privacy-policy"
+  },
+  "jurisdiction": {
+   "value": "United States (San Francisco, CA)",
+   "source": "https://trymorse.ai/privacy-policy"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://inference.trymorse.ai/v1",
+   "public_models_url": "https://inference.trymorse.ai/v1/models"
+  },
+  "billing": {
+   "value": "both",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": "https://trymorse.ai/plans"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://trymorse.ai"
+  },
+  "retention": {
+   "value": "none",
+   "quote": "We never keep what you write or what the AI replies.",
+   "source": "https://trymorse.ai/privacy-policy"
+  },
+  "training": {
+   "value": "no",
+   "quote": "We don't train AI on your content.",
+   "source": "https://trymorse.ai/privacy-policy"
+  },
+  "open_source": {
+   "value": "full-stack",
+   "source": "https://github.com/trymorse"
+  },
+  "audit": {
+   "value": "none-found",
+   "source": "https://trymorse.ai/security"
+  },
+  "tee": {
+   "value": "some-models",
+   "tech": "Morse Enclave on AWS Nitro (own gateway); 'tee' tier models served via Phala (11 of 91 models); other tiers are contractual",
+   "attestation_url": null,
+   "source": "https://trymorse.ai/security"
+  },
+  "e2ee": {
+   "value": "to-gateway",
+   "source": "https://trymorse.ai/security"
+  },
+  "uncensored_models": [
+   {
+    "id": "qwen/qwen3.8-27b-uncensored",
+    "base_model": "Qwen3.8 27B",
+    "method": "unknown",
+    "in_usd_per_m": 0.35,
+    "out_usd_per_m": 1.75
+   },
+   {
+    "id": "z-ai/glm-5.3-uncensored",
+    "base_model": "GLM 5.3",
+    "method": "unknown",
+    "in_usd_per_m": 1.75,
+    "out_usd_per_m": 5
+   },
+   {
+    "id": "google/gemma-4-26b-a4b-uncensored",
+    "base_model": "Gemma 4 26B A4B",
+    "method": "unknown",
+    "in_usd_per_m": 0.175,
+    "out_usd_per_m": 0.85
+   },
+   {
+    "id": "deepseek/deepseek-v4.1-flash-1017-abliterated",
+    "base_model": "DeepSeek V4.1 Flash 1017",
+    "method": "abliterated",
+    "in_usd_per_m": 0.5,
+    "out_usd_per_m": 1.5
+   },
+   {
+    "id": "abliteration/abliterated-model",
+    "base_model": "unknown",
+    "method": "abliterated",
+    "in_usd_per_m": 1,
+    "out_usd_per_m": 3
+   },
+   {
+    "id": "z-ai/glm-5.3-flash-uncensored",
+    "base_model": "GLM 5.3 Flash",
+    "method": "unknown",
+    "in_usd_per_m": 0.225,
+    "out_usd_per_m": 1
+   },
+   {
+    "id": "qwen/qwen4-35b-a3b-uncensored",
+    "base_model": "Qwen4 35B A3B",
+    "method": "unknown",
+    "in_usd_per_m": 0.2,
+    "out_usd_per_m": 0.7
+   },
+   {
+    "id": "thinkingmachines/inkling-2-mini-uncensored",
+    "base_model": "Inkling 2 Mini",
+    "method": "unknown",
+    "in_usd_per_m": 0.15,
+    "out_usd_per_m": 0.5
+   }
+  ],
+  "content_policy": {
+   "value": "Not read (a /safety page is linked).",
+   "source": "https://trymorse.ai"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "Munito AI France (Paris, registration no. 131 309 247)",
+   "source": "https://munito.ai/legal/privacy"
+  },
+  "jurisdiction": {
+   "value": "France (EU)",
+   "source": "https://munito.ai/legal/privacy"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://api.munito.ai/inference/v1 (EU: https://api.eu.munito.ai/inference/v1; from search listing, unverified)",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "unknown",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": null
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://munito.ai/legal/privacy"
+  },
+  "retention": {
+   "value": "none",
+   "quote": "Zero data retention is the default for transient inference. Munito removes temporary request artifacts after delivery.",
+   "source": "https://munito.ai/legal/privacy"
+  },
+  "training": {
+   "value": "no",
+   "quote": "does not use this content to train models",
+   "source": "https://munito.ai/legal/privacy"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": null
+  },
+  "audit": {
+   "value": "none-found",
+   "source": null
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": null
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": null
+  },
+  "uncensored_models": [],
+  "content_policy": {
+   "value": "Site markets a 'security research' use case ('The analysis a guarded model refuses'); policy not read.",
+   "source": "https://munito.ai/"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07",
+  "id": "munito",
+  "name": "Munito AI",
+  "url": "https://munito.ai"
+ },
+ {
+  "id": "nanogpt",
+  "name": "NanoGPT",
+  "url": "https://nano-gpt.com",
+  "status": "live",
+  "kind": "router",
+  "operator": {
+   "value": "NanoGPT LLC (Delaware limited liability company)",
+   "source": "https://nano-gpt.com/terms"
+  },
+  "jurisdiction": {
+   "value": "United States (Delaware law; NAM arbitration)",
+   "source": "https://nano-gpt.com/terms"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://nano-gpt.com/api/v1",
+   "public_models_url": "https://nano-gpt.com/api/v1/models"
+  },
+  "billing": {
+   "value": "both",
+   "minimum_usd": null,
+   "crypto": true,
+   "source": "https://nano-gpt.com/pricing"
+  },
+  "signup": {
+   "value": "none",
+   "source": "https://nano-gpt.com/faq"
+  },
+  "retention": {
+   "value": "none",
+   "quote": "By default doesn’t log or retain prompts or responses during normal inference.",
+   "source": "https://nano-gpt.com/privacy"
+  },
+  "training": {
+   "value": "unknown",
+   "quote": "a few routes allow training",
+   "source": "https://nano-gpt.com/privacy"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": "https://nano-gpt.com"
+  },
+  "audit": {
+   "value": "none-found",
+   "source": "n/a"
+  },
+  "tee": {
+   "value": "some-models",
+   "tech": "models prefixed TEE/ (29 in public list); attestation endpoint documented",
+   "attestation_url": "https://docs.nano-gpt.com/api-reference/endpoint/tee-attestation",
+   "source": "https://docs.nano-gpt.com/api-reference/endpoint/tee-attestation"
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": "https://nano-gpt.com/privacy"
+  },
+  "uncensored_models": [
+   {
+    "id": "xtools-at/deepseek-v4-pro-qwen3.5-9b-uncensored-heretic",
+    "base_model": "unknown",
+    "method": "abliterated",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   },
+   {
+    "id": "qwen/qwen4-35b-a3b-uncensored",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   },
+   {
+    "id": "qwen/qwen4-35b-a3b-abliterated",
+    "base_model": "unknown",
+    "method": "abliterated",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   },
+   {
+    "id": "z-ai/glm-5.3-flash-apex-abliterated",
+    "base_model": "unknown",
+    "method": "abliterated",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   },
+   {
+    "id": "z-ai/glm-5.3-flash-uncensored",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   },
+   {
+    "id": "z-ai/glm-5.3-uncensored",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   },
+   {
+    "id": "z-ai/glm-5.3-abliterated",
+    "base_model": "unknown",
+    "method": "abliterated",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   },
+   {
+    "id": "z-ai/glm-5.3-flash-abliterated",
+    "base_model": "unknown",
+    "method": "abliterated",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   },
+   {
+    "id": "deepseek/deepseek-v4.1-flash-abliterated",
+    "base_model": "unknown",
+    "method": "abliterated",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   },
+   {
+    "id": "qwen/qwen3.8-27b-uncensored",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   },
+   {
+    "id": "gemma-4-26b-a4b-it-chimeraxheretic",
+    "base_model": "unknown",
+    "method": "abliterated",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   },
+   {
+    "id": "deepseek/deepseek-v4.1-flash-uncensored",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   },
+   {
+    "id": "deepseek/deepseek-v4.1-flash-0910-uncensored",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   },
+   {
+    "id": "deepseek/deepseek-v4.1-flash-1017-uncensored",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   },
+   {
+    "id": "deepseek/deepseek-v4.1-flash-1017-abliterated",
+    "base_model": "unknown",
+    "method": "abliterated",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   }
+  ],
+  "content_policy": {
+   "value": "Adults only; prohibits CSAM, non-consensual intimate imagery/deepfakes, fraud, stalking, doxxing, malware outside authorized work, impersonation; must follow each model provider's terms.",
+   "source": "https://nano-gpt.com/terms"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "near-ai-cloud",
+  "name": "NEAR AI Cloud",
+  "url": "https://near.ai",
+  "status": "live",
+  "kind": "both",
+  "operator": {
+   "value": "Jasnah Inc. d/b/a NEAR AI (Delaware corporation)",
+   "source": "https://near.ai"
+  },
+  "jurisdiction": {
+   "value": "United States (Delaware)",
+   "source": "https://near.ai"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://cloud-api.near.ai/v1",
+   "public_models_url": "https://cloud-api.near.ai/v1/models"
+  },
+  "billing": {
+   "value": "pay-per-token",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": "https://near.ai/pricing"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://near.ai/pricing"
+  },
+  "retention": {
+   "value": "unknown",
+   "quote": "We retain Personal Data only for as long as needed to provide and secure the Services",
+   "source": "https://near.ai/privacy-policy"
+  },
+  "training": {
+   "value": "unknown",
+   "quote": "We do not use Google user data to train, retrain, or fine-tune any AI models.",
+   "source": "https://near.ai/privacy-policy"
+  },
+  "open_source": {
+   "value": "gateway",
+   "source": "https://github.com/nearai/cloud-api"
+  },
+  "audit": {
+   "value": "none-found",
+   "source": "https://near.ai"
+  },
+  "tee": {
+   "value": "some-models",
+   "tech": "Intel TDX + NVIDIA confidential GPUs (private-ml-sdk); 'Private 3P TEE' models run in third-party enclaves; the catalog also lists many non-TEE proprietary models (anthropic/openai/google/x-ai)",
+   "attestation_url": "https://cloud-api.near.ai/v1/attestation/report?model=<id>",
+   "source": "https://near.ai/pricing"
+  },
+  "e2ee": {
+   "value": "to-model",
+   "source": "https://docs.near.ai/cloud/guides/e2ee-chat-completions"
+  },
+  "uncensored_models": [
+   {
+    "id": "Qwen/Qwen3.8-27B-abliterated",
+    "base_model": "Qwen3.8 27B",
+    "method": "abliterated",
+    "in_usd_per_m": 0.04,
+    "out_usd_per_m": 1.35
+   },
+   {
+    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017-abliterated",
+    "base_model": "DeepSeek V4.1 Flash 1017",
+    "method": "abliterated",
+    "in_usd_per_m": 0.3,
+    "out_usd_per_m": 1.2
+   }
+  ],
+  "content_policy": {
+   "value": "Not found in fetched pages; site advertises 'private, uncensored models' for security research.",
+   "source": "https://near.ai"
+  },
+  "incidents": [
+   {
+    "date": "2026-11-09",
+    "what": "NEAR AI's Security Incident Report: an attacker exploited an unpatched SGLang remote-code-execution flaw (from 2026-11-08), reached internal systems, and per NEAR 'could also have observed user requests being processed on the accessed server', including 'requests running in confidential mode'; about 100 users' account details were downloaded, data of 18 agents on a legacy non-TEE deployment was retrieved, and API keys for two Cloud customers were exposed in logs; no indication stored Private Chat conversations/files were accessed.",
+    "source": "https://near.ai/blog/security-incident-report-sglang-vulnerability"
+   },
+   {
+    "date": "2026-11-25",
+    "what": "NEAR updated the same report: unauthorized access to two servers (older IronClaw/OpenClaw agents) from as early as 2026-11-08, so exposure extends to all agents on them; both servers shut down 2026-11-21.",
+    "source": "https://near.ai/blog/security-incident-report-sglang-vulnerability"
+   }
+  ],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "nebius-token-factory",
+  "name": "Nebius Token Factory",
+  "url": "https://dev.nebius.com/token-factory",
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "Nebius group (controller per privacy policy: Nebius Group N.V. and subsidiaries incl. Nebius B.V., Amsterdam); Token Factory contract entity is 'identified in the relevant Terms of Service', not read",
+   "source": "https://docs.nebius.com/legal/privacy"
+  },
+  "jurisdiction": {
+   "value": "Netherlands (privacy-policy contact entity Nebius B.V., Amsterdam); stored inputs/outputs kept in Finland (EU); public endpoints region 'Global'",
+   "source": "https://docs.tokenfactory.nebius.com/legal/legal-quick-guide"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://api.studio.nebius.com/v1",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "pay-per-token",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": "https://dev.nebius.com/token-factory"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://dev.nebius.com/token-factory"
+  },
+  "retention": {
+   "value": "opt-out",
+   "quote": "we keep your inputs and outputs to speed up inference using the Speculative Decoding technique",
+   "source": "https://docs.tokenfactory.nebius.com/legal/legal-quick-guide"
+  },
+  "training": {
+   "value": "no",
+   "quote": "We do not use your content to train, fine-tune or improve any AI models",
+   "source": "https://docs.tokenfactory.nebius.com/legal/legal-quick-guide",
+   "confirmed": "2026-12-07"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": ""
+  },
+  "audit": {
+   "value": "none-found",
+   "source": ""
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": ""
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": ""
+  },
+  "uncensored_models": [],
+  "content_policy": {
+   "value": "unknown",
+   "source": ""
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "nillion-nilai",
+  "name": "Nillion nilAI",
+  "url": "https://nilai.nillion.com",
+  "status": "unclear",
+  "kind": "host",
+  "operator": {
+   "value": "unknown (Nillion; legal entity not found, privacy policy URL guessed returned 404)",
+   "source": "https://docs.nillion.com/blind-computer/build/llms/overview"
+  },
+  "jurisdiction": {
+   "value": "unknown",
+   "source": "https://docs.nillion.com/blind-computer/build/llms/overview"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://api.nilai.nillion.network/v1",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "subscription",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": "https://docs.nillion.com/build/private-llms/usage"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://docs.nillion.com/build/private-llms/usage"
+  },
+  "retention": {
+   "value": "unknown",
+   "quote": "",
+   "source": "https://docs.nillion.com/blind-computer/build/llms/overview"
+  },
+  "training": {
+   "value": "unknown",
+   "quote": "",
+   "source": "https://docs.nillion.com/blind-computer/build/llms/overview"
+  },
+  "open_source": {
+   "value": "full-stack",
+   "source": "https://github.com/NillionNetwork/nilai"
+  },
+  "audit": {
+   "value": "none-found",
+   "source": "https://github.com/NillionNetwork/nilai"
+  },
+  "tee": {
+   "value": "all-models",
+   "tech": "AMD SEV-SNP confidential VM (nilCC) with NVIDIA confidential-computing GPU (per nilAI source via CC-BY registry)",
+   "attestation_url": "https://api.nilai.nillion.network/v1/attestation/report?nonce=<nonce>",
+   "source": "https://docs.nillion.com/blind-computer/build/llms/overview"
+  },
+  "e2ee": {
+   "value": "no",
+   "source": "https://docs.nillion.com/blind-computer/build/llms/overview"
+  },
+  "uncensored_models": [],
+  "content_policy": {
+   "value": "unknown",
+   "source": "https://docs.nillion.com/blind-computer/build/llms/overview"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "nodecode",
+  "name": "Nodecode",
+  "url": "https://nodecode.ai",
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "Foresight Labs (Chamber of Commerce KVK 97182214)",
+   "source": "https://nodecode.ai/privacy"
+  },
+  "jurisdiction": {
+   "value": "Netherlands (Dutch law, Rechtbank Zeeland-West-Brabant)",
+   "source": "https://nodecode.ai/terms"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://api.nodecode.ai/v1",
+   "public_models_url": "https://api.nodecode.ai/v1/models"
+  },
+  "billing": {
+   "value": "pay-per-token",
+   "minimum_usd": 5,
+   "crypto": true,
+   "source": "https://nodecode.ai/pricing"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://nodecode.ai/privacy"
+  },
+  "retention": {
+   "value": "none",
+   "quote": "On the nodecode.ai API, prompts and outputs are encrypted in transit. They pass through our servers in memory. We never store, log or train on them.",
+   "source": "https://nodecode.ai/privacy"
+  },
+  "training": {
+   "value": "no",
+   "quote": "We never store, log or train on them.",
+   "source": "https://nodecode.ai/privacy"
+  },
+  "open_source": {
+   "value": "client-only",
+   "source": "https://github.com/nodecode-ai/nodecode"
+  },
+  "audit": {
+   "value": "none-found",
+   "source": "https://nodecode.ai/privacy"
+  },
+  "tee": {
+   "value": "none",
+   "tech": "",
+   "attestation_url": null,
+   "source": "https://nodecode.ai/privacy"
+  },
+  "e2ee": {
+   "value": "no",
+   "source": "https://nodecode.ai/privacy"
+  },
+  "uncensored_models": [
+   {
+    "id": "nodecode-cyber-v1",
+    "base_model": "DeepSeek V4.1 Flash 1017",
+    "method": "abliterated",
+    "in_usd_per_m": 0.33,
+    "out_usd_per_m": 1.32
+   }
+  ],
+  "content_policy": {
+   "value": "Service provided as-is; Foresight Labs says it does not see or check what you send; user answers for use and indemnifies the company; accounts may be closed at its discretion.",
+   "source": "https://nodecode.ai/terms"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "notrack",
+  "name": "NoTrack (notrack.ai)",
+  "url": "https://notrack.ai",
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "unknown",
+   "source": ""
+  },
+  "jurisdiction": {
+   "value": "unknown",
+   "source": ""
+  },
+  "api": {
+   "openai_compatible": null,
+   "base_url": "",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "unknown",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": ""
+  },
+  "signup": {
+   "value": "none",
+   "source": "https://notrack.ai"
+  },
+  "retention": {
+   "value": "unknown",
+   "quote": "No account. No tracking. No memory.",
+   "source": "https://notrack.ai"
+  },
+  "training": {
+   "value": "no",
+   "quote": "Nothing you ask is used to train models.",
+   "source": "https://notrack.ai",
+   "confirmed": "2026-12-07"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": ""
+  },
+  "audit": {
+   "value": "none-found",
+   "source": ""
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": ""
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": ""
+  },
+  "uncensored_models": [],
+  "content_policy": {
+   "value": "Declared uncensored; ~0.1% of questions restricted, listed on a Restrictions page (not read).",
+   "source": "https://notrack.ai"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "novita-ai",
+  "name": "Novita AI",
+  "url": "https://novita.ai",
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "Novita AI (formal legal entity not stated on pages read)",
+   "source": "https://novita.ai/legal/privacy-policy"
+  },
+  "jurisdiction": {
+   "value": "unknown",
+   "source": ""
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://api.novita.ai/v3/openai",
+   "public_models_url": "https://api.novita.ai/v3/openai/models"
+  },
+  "billing": {
+   "value": "pay-per-token",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": "https://novita.ai/pricing"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://novita.ai"
+  },
+  "retention": {
+   "value": "unknown",
+   "quote": "This Privacy Policy does not apply to content that we process on behalf of customers while providing services.",
+   "source": "https://novita.ai/legal/privacy-policy"
+  },
+  "training": {
+   "value": "unknown",
+   "quote": "The Personal Information will not be used for model training.",
+   "source": "https://novita.ai/legal/privacy-policy"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": ""
+  },
+  "audit": {
+   "value": "none-found",
+   "source": ""
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": ""
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": ""
+  },
+  "uncensored_models": [],
+  "content_policy": {
+   "value": "unknown",
+   "source": ""
+  },
+  "incidents": [
+   {
+    "date": "2026-11-22",
+    "what": "A routing configuration issue sent some MiniMax requests on to MiniMax's official API, as reported by The Hacker News.",
+    "source": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html"
+   }
+  ],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "unknown",
+   "source": null
+  },
+  "jurisdiction": {
+   "value": "unknown",
+   "source": null
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "pay-per-token",
+   "minimum_usd": null,
+   "crypto": true,
+   "source": "https://docs.opengradient.ai/learn/onchain_inference/private_inference"
+  },
+  "signup": {
+   "value": "unknown",
+   "source": null
+  },
+  "retention": {
+   "value": "unknown",
+   "quote": "",
+   "source": null
+  },
+  "training": {
+   "value": "unknown",
+   "quote": "",
+   "source": null
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": null
+  },
+  "audit": {
+   "value": "none-found",
+   "source": null
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "hardware-attested TEEs with Oblivious HTTP (declared)",
+   "attestation_url": "https://docs.opengradient.ai/learn/onchain_inference/private_inference",
+   "source": "https://docs.opengradient.ai/learn/onchain_inference/private_inference"
+  },
+  "e2ee": {
+   "value": "to-model",
+   "source": "https://docs.opengradient.ai/learn/onchain_inference/private_inference"
+  },
+  "uncensored_models": [],
+  "content_policy": {
+   "value": "unknown",
+   "source": null
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07",
+  "id": "opengradient",
+  "name": "OpenGradient",
+  "url": "https://docs.opengradient.ai"
+ },
+ {
+  "status": "live",
+  "kind": "router",
+  "operator": {
+   "value": "OpenRouter, Inc.",
+   "source": "https://openrouter.ai/privacy"
+  },
+  "jurisdiction": {
+   "value": "unknown",
+   "source": "https://openrouter.ai/privacy"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://openrouter.ai/api/v1",
+   "public_models_url": "https://openrouter.ai/api/v1/models"
+  },
+  "billing": {
+   "value": "pay-per-token",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": "https://openrouter.ai/privacy"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://openrouter.ai/privacy"
+  },
+  "retention": {
+   "value": "none",
+   "quote": "OpenRouter does not store your prompts or responses, unless you opt in to one or both of the following, or content is flagged as potential CSAM",
+   "source": "https://openrouter.ai/docs/guides/privacy/data-collection"
+  },
+  "training": {
+   "value": "opt-out",
+   "quote": "Some Model Providers may use your Inputs and Outputs for model training or improvement.",
+   "source": "https://openrouter.ai/privacy",
+   "confirmed": "2026-12-07"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": null
+  },
+  "audit": {
+   "value": "none-found",
+   "source": null
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": null
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": null
+  },
+  "uncensored_models": [
+   {
+    "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
+    "base_model": "Mistral 24B",
+    "method": "fine-tuned",
+    "in_usd_per_m": 0.2,
+    "out_usd_per_m": 0.9
+   },
+   {
+    "id": "nousresearch/hermes-4-405b",
+    "base_model": "Llama 3.1 405B",
+    "method": "fine-tuned",
+    "in_usd_per_m": 1,
+    "out_usd_per_m": 3
+   },
+   {
+    "id": "sao10k/l3-lunaris-8b",
+    "base_model": "Llama 3 8B",
+    "method": "fine-tuned",
+    "in_usd_per_m": 0.04,
+    "out_usd_per_m": 0.05
+   },
+   {
+    "id": "gryphe/mythomax-l2-13b",
+    "base_model": "Llama 2 13B",
+    "method": "fine-tuned",
+    "in_usd_per_m": 0.08,
+    "out_usd_per_m": 0.11
+   }
+  ],
+  "content_policy": {
+   "value": "Not read in full; each upstream provider's own policy applies and is shown per endpoint.",
+   "source": "https://openrouter.ai/docs/guides/privacy/logging"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07",
+  "id": "openrouter",
+  "name": "OpenRouter",
+  "url": "https://openrouter.ai"
+ },
+ {
+  "status": "live",
+  "kind": "both",
+  "operator": {
+   "value": "AFG Ventura Teknologi Pte Ltd",
+   "source": "https://openscale.so/privacy"
+  },
+  "jurisdiction": {
+   "value": "Singapore (inferred from 'Pte Ltd'; policy states no country)",
+   "source": "https://openscale.so/privacy"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://api.openscale.so/v1 (unverified; Chat Completions, Responses and Anthropic Messages routes documented)",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "both",
+   "minimum_usd": 5,
+   "crypto": null,
+   "source": "https://openscale.so/pricing"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://openscale.so/privacy"
+  },
+  "retention": {
+   "value": "none",
+   "quote": "request and response bodies sent to /v1/chat/completions and /anthropic/v1/messages are never stored. They pass through to the model and are gone once the reply is sent.",
+   "source": "https://openscale.so/privacy"
+  },
+  "training": {
+   "value": "no",
+   "quote": "No training: we never use your prompts or model outputs to train models, and we never sell them.",
+   "source": "https://openscale.so/privacy"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": null
+  },
+  "audit": {
+   "value": "none-found",
+   "source": null
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": null
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": null
+  },
+  "uncensored_models": [
+   {
+    "id": "DeepSeek V4.1 Flash Abliterated",
+    "base_model": "DeepSeek V4.1 Flash",
+    "method": "abliterated",
+    "in_usd_per_m": 0.12,
+    "out_usd_per_m": 0.45
+   },
+   {
+    "id": "GLM 5.3 Flash Abliterated",
+    "base_model": "GLM 5.3 Flash",
+    "method": "abliterated",
+    "in_usd_per_m": 0.12,
+    "out_usd_per_m": 0.5
+   },
+   {
+    "id": "GLM 5.3 Abliterated",
+    "base_model": "GLM 5.3",
+    "method": "abliterated",
+    "in_usd_per_m": 1,
+    "out_usd_per_m": 2
+   },
+   {
+    "id": "Kimi K3.1 Pro Abliterated",
+    "base_model": "Kimi K3.1 Pro",
+    "method": "abliterated",
+    "in_usd_per_m": 1.5,
+    "out_usd_per_m": 3
+   },
+   {
+    "id": "Qwen4 35B Abliterated",
+    "base_model": "Qwen4 35B",
+    "method": "abliterated",
+    "in_usd_per_m": 0.05,
+    "out_usd_per_m": 0.16
+   }
+  ],
+  "content_policy": {
+   "value": "Terms prohibit resale of Unlimited plans and abuse; no moderation statement for abliterated models read.",
+   "source": "https://openscale.so/terms"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07",
+  "id": "openscale",
+  "name": "OpenScale",
+  "url": "https://openscale.so"
+ },
+ {
+  "id": "openuncensored",
+  "name": "OpenUncensored",
+  "url": "https://openuncensored.com",
+  "status": "live",
+  "kind": "router",
+  "operator": {
+   "value": "unknown (site names only 'OpenUncensored'; no legal entity)",
+   "source": "https://openuncensored.com/privacy"
+  },
+  "jurisdiction": {
+   "value": "unknown (API router hosted on Fly.io in the United States)",
+   "source": "https://openuncensored.com/privacy"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://api.openuncensored.com/v1",
+   "public_models_url": "https://api.openuncensored.com/v1/models"
+  },
+  "billing": {
+   "value": "pay-per-token",
+   "minimum_usd": 5,
+   "crypto": null,
+   "source": "https://openuncensored.com"
+  },
+  "signup": {
+   "value": "none",
+   "source": "https://openuncensored.com"
+  },
+  "retention": {
+   "value": "unknown",
+   "quote": "The provider that serves a request receives its content and handles it under its own policy.",
+   "source": "https://openuncensored.com/privacy"
+  },
+  "training": {
+   "value": "unknown",
+   "quote": "",
+   "source": "https://openuncensored.com/privacy"
+  },
+  "open_source": {
+   "value": "client-only",
+   "source": "https://github.com/DhruvAtreja/open-uncensored-desktop"
+  },
+  "audit": {
+   "value": "none-found",
+   "source": "n/a"
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": "n/a"
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": "n/a"
+  },
+  "uncensored_models": [
+   {
+    "id": "abliterated-large-flash",
+    "base_model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "method": "abliterated",
+    "in_usd_per_m": 1,
+    "out_usd_per_m": 2
+   },
+   {
+    "id": "abliterated-large-v2",
+    "base_model": "zai-org/GLM-5.3",
+    "method": "abliterated",
+    "in_usd_per_m": 3,
+    "out_usd_per_m": 5
+   },
+   {
+    "id": "abliterated-model",
+    "base_model": "unknown",
+    "method": "abliterated",
+    "in_usd_per_m": 1,
+    "out_usd_per_m": 3
+   },
+   {
+    "id": "deepseek-r1-distill-qwen-32b-abliterated",
+    "base_model": "unknown",
+    "method": "abliterated",
+    "in_usd_per_m": 1.4,
+    "out_usd_per_m": 1.4
+   },
+   {
+    "id": "deepseek-v4-pro-qwen3.5-9b-uncensored-heretic",
+    "base_model": "unknown",
+    "method": "abliterated",
+    "in_usd_per_m": 0.28,
+    "out_usd_per_m": 0.28
+   },
+   {
+    "id": "deepseek-v4.1-flash-0910-uncensored",
+    "base_model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "method": "fine-tuned",
+    "in_usd_per_m": 0.28,
+    "out_usd_per_m": 1.12
+   },
+   {
+    "id": "deepseek-v4.1-flash-0910-uncensored-thinking",
+    "base_model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "method": "fine-tuned",
+    "in_usd_per_m": 0.28,
+    "out_usd_per_m": 1.12
+   },
+   {
+    "id": "deepseek-v4.1-flash-1017-heretic",
+    "base_model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "method": "abliterated",
+    "in_usd_per_m": 0.198,
+    "out_usd_per_m": 0.792
+   },
+   {
+    "id": "deepseek-v4.1-flash-1017-heretic-thinking",
+    "base_model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "method": "abliterated",
+    "in_usd_per_m": 0.198,
+    "out_usd_per_m": 0.792
+   },
+   {
+    "id": "deepseek-v4.1-flash-1017-uncensored",
+    "base_model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "method": "fine-tuned",
+    "in_usd_per_m": 0.28,
+    "out_usd_per_m": 1
+   },
+   {
+    "id": "deepseek-v4.1-flash-1017-uncensored-thinking",
+    "base_model": "unknown",
+    "method": "fine-tuned",
+    "in_usd_per_m": 0.28,
+    "out_usd_per_m": 1
+   },
+   {
+    "id": "deepseek-v4.1-flash-uncensored",
+    "base_model": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "method": "fine-tuned",
+    "in_usd_per_m": 0.12,
+    "out_usd_per_m": 0.45
+   },
+   {
+    "id": "deepseek-v4.1-flash-uncensored-thinking",
+    "base_model": "unknown",
+    "method": "fine-tuned",
+    "in_usd_per_m": 0.28,
+    "out_usd_per_m": 1
+   },
+   {
+    "id": "gemma-4-26b-a4b-it-chimeraxheretic",
+    "base_model": "unknown",
+    "method": "abliterated",
+    "in_usd_per_m": 0.12,
+    "out_usd_per_m": 0.38
+   },
+   {
+    "id": "gemma-4-26b-a4b-uncensored",
+    "base_model": "unknown",
+    "method": "fine-tuned",
+    "in_usd_per_m": 0.15,
+    "out_usd_per_m": 0.7
+   }
+  ],
+  "content_policy": {
+   "value": "Terms at /terms; content policy referenced at /methodology#policy (not read).",
+   "source": "https://openuncensored.com/terms"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "status": "live",
+  "kind": "router",
+  "operator": {
+   "value": "CONTINUUM AI PTE. LTD.",
+   "source": "https://orcarouter.ai/privacy-policy"
+  },
+  "jurisdiction": {
+   "value": "Singapore (inferred from 'PTE. LTD.'; policy not read for governing law)",
+   "source": "https://orcarouter.ai/privacy-policy"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://api.orcarouter.ai/v1",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "pay-per-token",
+   "minimum_usd": null,
+   "crypto": true,
+   "source": "https://orcarouter.ai/privacy-policy"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://orcarouter.ai/privacy-policy"
+  },
+  "retention": {
+   "value": "none",
+   "quote": "we do not log, store, or retain the content of your prompts or model outputs. We route your requests to the provider you selected and return the provider's response to you",
+   "source": "https://orcarouter.ai/privacy-policy"
+  },
+  "training": {
+   "value": "no",
+   "quote": "We do not use your content to train any model.",
+   "source": "https://orcarouter.ai/privacy-policy"
+  },
+  "open_source": {
+   "value": "gateway",
+   "source": "https://docsearch.algolia.com/mcp/docs/repo/continuum-ai-corp/orcarouter-lite"
+  },
+  "audit": {
+   "value": "none-found",
+   "source": null
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": null
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": null
+  },
+  "uncensored_models": [],
+  "content_policy": {
+   "value": "unknown",
+   "source": null
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07",
+  "id": "orcarouter",
+  "name": "OrcaRouter",
+  "url": "https://orcarouter.ai"
+ },
+ {
+  "id": "ovhcloud-ai-endpoints",
+  "name": "OVHcloud AI Endpoints",
+  "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/",
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "OVHcloud (legal entity not named on page read)",
+   "source": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/"
+  },
+  "jurisdiction": {
+   "value": "European Union (page: 'hosted and run in the European Union')",
+   "source": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+   "public_models_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/models"
+  },
+  "billing": {
+   "value": "pay-per-token",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/"
+  },
+  "retention": {
+   "value": "none",
+   "quote": "Zero data retention: We keep only the data required for billing purposes.",
+   "source": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/"
+  },
+  "training": {
+   "value": "no",
+   "quote": "Your data is never used to train our models.",
+   "source": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": ""
+  },
+  "audit": {
+   "value": "ISO 27001, SOC 2 Type II, HDS (declared on product page)",
+   "source": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/"
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": ""
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": ""
+  },
+  "uncensored_models": [],
+  "content_policy": {
+   "value": "unknown",
+   "source": ""
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "parasail",
+  "name": "Parasail",
+  "url": "https://www.parasail.io",
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "Parasail, Inc.",
+   "source": "https://www.parasail.io/legal/privacy-policy"
+  },
+  "jurisdiction": {
+   "value": "United States (data may be processed in US/EU; no governing law stated)",
+   "source": "https://www.parasail.io/legal/privacy-policy"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://api.parasail.io/v1",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "pay-per-token",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": "https://www.parasail.io"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://www.parasail.io"
+  },
+  "retention": {
+   "value": "none",
+   "quote": "We do not store or log any personal data you send as Input to the “serverless” and “dedicated” versions of the Service.",
+   "source": "https://www.parasail.io/legal/privacy-policy"
+  },
+  "training": {
+   "value": "no",
+   "quote": "We will not use your Input, or your Output",
+   "source": "https://www.parasail.io/legal/privacy-policy"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": ""
+  },
+  "audit": {
+   "value": "none-found",
+   "source": ""
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": ""
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": ""
+  },
+  "uncensored_models": [],
+  "content_policy": {
+   "value": "unknown",
+   "source": ""
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "status": "live",
+  "kind": "both",
+  "operator": {
+   "value": "Uplink Switch LLC, a Wyoming limited liability company",
+   "source": "https://pentestllm.ai/terms"
+  },
+  "jurisdiction": {
+   "value": "United States (Wyoming)",
+   "source": "https://pentestllm.ai/terms"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://api.pentestllm.ai/v1",
+   "public_models_url": "https://api.pentestllm.ai/v1/catalog"
+  },
+  "billing": {
+   "value": "pay-per-token",
+   "minimum_usd": 3,
+   "crypto": true,
+   "source": "https://pentestllm.ai/billing"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://pentestllm.ai"
+  },
+  "retention": {
+   "value": "none",
+   "quote": "Request and response bodies, unless you turn on replay for a key, which keeps that key's request bodies for 7 days. Otherwise prompts and completions pass through the gateway and are not written anywhere.",
+   "source": "https://pentestllm.ai/privacy"
+  },
+  "training": {
+   "value": "unknown",
+   "quote": "Terms: responses are generated by third-party AI models that PentestLLM does not train, control or review.",
+   "source": "https://pentestllm.ai/terms"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": null
+  },
+  "audit": {
+   "value": "none-found",
+   "source": null
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": null
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": null
+  },
+  "uncensored_models": [
+   {
+    "id": "abliterated-model",
+    "base_model": "unknown (catalog lists developer 'Independent')",
+    "method": "abliterated",
+    "in_usd_per_m": 2.5,
+    "out_usd_per_m": 7.5
+   },
+   {
+    "id": "abliterated-model-large",
+    "base_model": "unknown",
+    "method": "abliterated",
+    "in_usd_per_m": 7.5,
+    "out_usd_per_m": 12.5
+   },
+   {
+    "id": "glm-5.3-flash-cybersecurity",
+    "base_model": "GLM 5.3 Flash",
+    "method": "unknown",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   }
+  ],
+  "content_policy": {
+   "value": "Declared: for systems you own or have written permission to test; child-sexual-content filter runs before requests reach the provider.",
+   "source": "https://pentestllm.ai/privacy"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07",
+  "id": "pentestllm",
+  "name": "PentestLLM",
+  "url": "https://pentestllm.ai"
+ },
+ {
+  "id": "phala-private-inference",
+  "name": "Phala Private Inference",
+  "url": "https://inference.phala.com",
+  "status": "live",
+  "kind": "both",
+  "operator": {
+   "value": "Phala Cloud (product of Phala Network); privacy policy names affiliate Hashforest Technology LLC; no single registered entity named",
+   "source": "https://phala.com/privacy"
+  },
+  "jurisdiction": {
+   "value": "United States (California law, JAMS arbitration)",
+   "source": "https://phala.com/privacy"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://inference.phala.com/v1",
+   "public_models_url": "https://inference.phala.com/v1/models"
+  },
+  "billing": {
+   "value": "unknown",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": "https://docs.phala.com/phala-cloud/confidential-ai/overview"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://docs.phala.com/phala-cloud/confidential-ai/overview"
+  },
+  "retention": {
+   "value": "none",
+   "quote": "we do not collect or store users' prompts, inputs, or requests",
+   "source": "https://phala.com/privacy"
+  },
+  "training": {
+   "value": "unknown",
+   "quote": "We analyze data from existing services to develop new features and functionalities.",
+   "source": "https://phala.com/privacy"
+  },
+  "open_source": {
+   "value": "gateway",
+   "source": "https://github.com/Dstack-TEE/private-ai-gateway"
+  },
+  "audit": {
+   "value": "SOC 2 Type I (Type II 'in progress'); HIPAA auditor report as of 2026-06-05; zkSecurity audit (undated); annual third-party pentest (no results given). Registry rates the shared gateway Stage 0.",
+   "source": "https://docs.phala.com/phala-cloud/security-and-privacy/compliance"
+  },
+  "tee": {
+   "value": "all-models",
+   "tech": "Intel TDX gateway (dstack); model workers Intel TDX + NVIDIA confidential GPU, some upstream routes via Chutes/NEAR/Tinfoil/others",
+   "attestation_url": "https://inference.phala.com/v1/aci/attestation?nonce=<64-hex>",
+   "source": "https://docs.phala.com/phala-cloud/confidential-ai/overview"
+  },
+  "e2ee": {
+   "value": "to-gateway",
+   "source": "https://docs.phala.com/phala-cloud/confidential-ai/confidential-model/trust-boundary"
+  },
+  "uncensored_models": [
+   {
+    "id": "phala/deepseek-v4.1-flash-1017-uncensored",
+    "base_model": "DeepSeek V4.1 Flash 1017",
+    "method": "unknown",
+    "in_usd_per_m": 0.3,
+    "out_usd_per_m": 1.2
+   },
+   {
+    "id": "phala/glm-5.3-uncensored",
+    "base_model": "GLM 5.3",
+    "method": "unknown",
+    "in_usd_per_m": 1.4,
+    "out_usd_per_m": 4.4
+   },
+   {
+    "id": "phala/qwen3.8-27b-uncensored",
+    "base_model": "Qwen3.8 27B",
+    "method": "unknown",
+    "in_usd_per_m": 0.3,
+    "out_usd_per_m": 1.5
+   },
+   {
+    "id": "phala/gemma-4-26b-a4b-uncensored",
+    "base_model": "Gemma 4 26B A4B",
+    "method": "unknown",
+    "in_usd_per_m": 0.15,
+    "out_usd_per_m": 0.7
+   },
+   {
+    "id": "phala/qwen4-35b-a3b-uncensored",
+    "base_model": "Qwen4 35B A3B",
+    "method": "unknown",
+    "in_usd_per_m": 0.06,
+    "out_usd_per_m": 0.36
+   }
+  ],
+  "content_policy": {
+   "value": "Not found for the inference API; same operator and gateway as RedPill, whose terms bar using outputs to develop competing models and for decisions significantly impacting individuals.",
+   "source": "https://redpill.ai/terms"
+  },
+  "incidents": [
+   {
+    "date": "2026-11-23",
+    "what": "Final report: an attacker could see requests to DeepSeek V4 Flash 0731 routed through OpenRouter between 21 October and 1 November. Phala lists its direct inference customers as not affected. The attacker also copied the old key root of Phala Cloud, so apps that derived keys from it before 6 November must move to new keys.",
+    "source": "https://phala.com/posts/phala-november-detailed-incident-report"
+   }
+  ],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "ppq-ai",
+  "name": "PayPerQ (PPQ.AI)",
+  "url": "https://ppq.ai",
+  "status": "live",
+  "kind": "router",
+  "operator": {
+   "value": "unknown (only a contact email on page; no legal entity listed)",
+   "source": "https://ppq.ai"
+  },
+  "jurisdiction": {
+   "value": "unknown",
+   "source": ""
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://api.ppq.ai/v1",
+   "public_models_url": "https://api.ppq.ai/v1/models"
+  },
+  "billing": {
+   "value": "pay-per-token",
+   "minimum_usd": 0.1,
+   "crypto": true,
+   "source": "https://ppq.ai"
+  },
+  "signup": {
+   "value": "none",
+   "source": "https://ppq.ai"
+  },
+  "retention": {
+   "value": "unknown",
+   "quote": "API: PayPerQ says it keeps no conversation content.",
+   "source": "https://ppq.ai"
+  },
+  "training": {
+   "value": "unknown",
+   "quote": "",
+   "source": "https://ppq.ai"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": ""
+  },
+  "audit": {
+   "value": "none-found",
+   "source": ""
+  },
+  "tee": {
+   "value": "some-models",
+   "tech": "AWS Nitro Enclave for web and API text chats (declared); images/video/audio not through enclave",
+   "attestation_url": null,
+   "source": "https://ppq.ai"
+  },
+  "e2ee": {
+   "value": "to-model",
+   "source": "https://ppq.ai"
+  },
+  "uncensored_models": [
+   {
+    "id": "thedrummer/cydonia-24b-v4.1",
+    "base_model": "Mistral Small 24B",
+    "method": "fine-tuned",
+    "in_usd_per_m": 0.3165,
+    "out_usd_per_m": 0.52
+   },
+   {
+    "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
+    "base_model": "Mistral 24B",
+    "method": "fine-tuned",
+    "in_usd_per_m": 0.211,
+    "out_usd_per_m": 0.949
+   },
+   {
+    "id": "venice/venice-uncensored-1-2",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 0.211,
+    "out_usd_per_m": 0.949
+   },
+   {
+    "id": "venice/gemma-4-uncensored",
+    "base_model": "Gemma 4",
+    "method": "unknown",
+    "in_usd_per_m": 0.171,
+    "out_usd_per_m": null
+   },
+   {
+    "id": "venice/deepseek-v4-1-flash-uncensored",
+    "base_model": "DeepSeek V4.1 Flash",
+    "method": "unknown",
+    "in_usd_per_m": 0.348,
+    "out_usd_per_m": 1.3
+   },
+   {
+    "id": "venice/e2ee-deepseek-v4-1-flash-1017-abliterated",
+    "base_model": "DeepSeek V4.1 Flash",
+    "method": "abliterated",
+    "in_usd_per_m": 0.396,
+    "out_usd_per_m": null
+   },
+   {
+    "id": "venice/olafangensan-glm-4.7-flash-heretic",
+    "base_model": "GLM 4.7 Flash",
+    "method": "abliterated",
+    "in_usd_per_m": 0.074,
+    "out_usd_per_m": 0.4
+   },
+   {
+    "id": "abliteration/abliterated-model",
+    "base_model": "unknown",
+    "method": "abliterated",
+    "in_usd_per_m": 1.055,
+    "out_usd_per_m": 3.165
+   },
+   {
+    "id": "thedrummer/skyfall-36b-v2",
+    "base_model": "Mistral Small 36B",
+    "method": "fine-tuned",
+    "in_usd_per_m": 0.58,
+    "out_usd_per_m": null
+   },
+   {
+    "id": "gryphe/mythomax-l2-13b",
+    "base_model": "Llama 2 13B",
+    "method": "fine-tuned",
+    "in_usd_per_m": 0.0844,
+    "out_usd_per_m": 0.11
+   }
+  ],
+  "content_policy": {
+   "value": "unknown",
+   "source": ""
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "prem-ai",
+  "name": "Prem AI (Enclave)",
+  "url": "https://premai.io",
+  "status": "unclear",
+  "kind": "host",
+  "operator": {
+   "value": "PREM SA (Lugano, Switzerland); EU representative PREM AI S.r.l. (Italy)",
+   "source": "https://premai.io/privacy-policy"
+  },
+  "jurisdiction": {
+   "value": "Switzerland (plus EU GDPR)",
+   "source": "https://premai.io/privacy-policy"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "unknown",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "unknown",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": "https://premai.io"
+  },
+  "signup": {
+   "value": "unknown",
+   "source": "https://premai.io"
+  },
+  "retention": {
+   "value": "transient",
+   "quote": "immediately wiped from memory upon completion",
+   "source": "https://premai.io/security"
+  },
+  "training": {
+   "value": "no",
+   "quote": "We do not use your data for training, fine-tuning, or plaintext logging.",
+   "source": "https://premai.io/security"
+  },
+  "open_source": {
+   "value": "client-only",
+   "source": "https://premai.io/security"
+  },
+  "audit": {
+   "value": "SOC 2 Type I, ISO 27001, FADP badges declared (trust.prem.io, reports not seen); no third-party audit of the enclave found",
+   "source": "https://premai.io"
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "Intel TDX and AMD SEV-SNP CPUs with NVIDIA Hopper/Blackwell confidential GPUs (declared)",
+   "attestation_url": null,
+   "source": "https://premai.io/security"
+  },
+  "e2ee": {
+   "value": "to-model",
+   "source": "https://premai.io/security"
+  },
+  "uncensored_models": [],
+  "content_policy": {
+   "value": "unknown",
+   "source": "https://premai.io"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "private-inference",
+  "name": "Private Inference (privateinference.gg)",
+  "url": "https://privateinference.gg",
+  "status": "live",
+  "kind": "router",
+  "operator": {
+   "value": "unknown",
+   "source": "https://privateinference.gg/how-it-works"
+  },
+  "jurisdiction": {
+   "value": "unknown",
+   "source": "https://privateinference.gg/how-it-works"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://privateinference.gg/v1",
+   "public_models_url": "https://privateinference.gg/v1/models"
+  },
+  "billing": {
+   "value": "pay-per-token",
+   "minimum_usd": 0.25,
+   "crypto": true,
+   "source": "https://privateinference.gg/how-it-works"
+  },
+  "signup": {
+   "value": "none",
+   "source": "https://privateinference.gg/how-it-works"
+  },
+  "retention": {
+   "value": "unknown",
+   "quote": "Requests default to zero data retention.",
+   "source": "https://privateinference.gg/how-it-works"
+  },
+  "training": {
+   "value": "unknown",
+   "quote": "",
+   "source": "https://privateinference.gg/how-it-works"
+  },
+  "open_source": {
+   "value": "client-only",
+   "source": "https://privateinference.gg/how-it-works"
+  },
+  "audit": {
+   "value": "none-found",
+   "source": "https://privateinference.gg/how-it-works"
+  },
+  "tee": {
+   "value": "some-models",
+   "tech": "Only the beta 'private execution' tier (one model, z-ai/glm-5.3-flash via NEAR AI Cloud TEE: Intel TDX + NVIDIA GPU); standard and ZDR tiers are not TEE",
+   "attestation_url": null,
+   "source": "https://privateinference.gg/how-it-works"
+  },
+  "e2ee": {
+   "value": "to-model",
+   "source": "https://privateinference.gg/how-it-works"
+  },
+  "uncensored_models": [],
+  "content_policy": {
+   "value": "unknown (no terms or privacy page found: /privacy, /terms, /docs return 404)",
+   "source": "https://privateinference.gg"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "privatemode",
+  "name": "Privatemode",
+  "url": "https://www.privatemode.ai",
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "Edgeless Systems GmbH, Bochum",
+   "source": "https://www.privatemode.ai/privacy-policy"
+  },
+  "jurisdiction": {
+   "value": "Germany (EU; processing exclusively within the EU; German law per DPA)",
+   "source": "https://docs.privatemode.ai/security/trust-and-compliance"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "local privatemode-proxy (OpenAI/Anthropic-compatible) -> hosted API; hosted base URL not stated in docs read",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "both",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": "https://www.privatemode.ai/pricing"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://www.privatemode.ai/pricing"
+  },
+  "retention": {
+   "value": "transient",
+   "quote": "They aren't stored after a request completes, and they aren't used for training.",
+   "source": "https://docs.privatemode.ai/security/trust-and-compliance",
+   "confirmed": "2026-12-07"
+  },
+  "training": {
+   "value": "no",
+   "quote": "they aren't used for training",
+   "source": "https://docs.privatemode.ai/security/trust-and-compliance"
+  },
+  "open_source": {
+   "value": "client-only",
+   "source": "https://github.com/edgelesssys/privatemode-public"
+  },
+  "audit": {
+   "value": "ISO 27001 (Edgeless Systems); BSI C5:2026 'very strong attestation'; third-party pentests/audits, reports on request",
+   "source": "https://docs.privatemode.ai/security/trust-and-compliance"
+  },
+  "tee": {
+   "value": "all-models",
+   "tech": "Intel TDX / AMD SEV-SNP CPU TEEs with NVIDIA H100 confidential GPUs (Continuum stack); infra by Scaleway and Lyceum",
+   "attestation_url": "https://cdn.confidential.cloud/privatemode/v2/manifest.json",
+   "source": "https://docs.privatemode.ai/"
+  },
+  "e2ee": {
+   "value": "to-model",
+   "source": "https://docs.privatemode.ai/"
+  },
+  "uncensored_models": [],
+  "content_policy": {
+   "value": "Not found; models are GLM-5.3, GLM-5.3-Flash, gpt-oss-120b, DeepSeek-OCR-2, Qwen3-Embedding, Whisper/Voxtral (no uncensored models listed).",
+   "source": "https://www.privatemode.ai/pricing"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "redpill",
+  "name": "RedPill",
+  "url": "https://redpill.ai",
+  "status": "live",
+  "kind": "router",
+  "operator": {
+   "value": "Hashforest Technology LLC",
+   "source": "https://redpill.ai/terms"
+  },
+  "jurisdiction": {
+   "value": "United States (California law; JAMS arbitration)",
+   "source": "https://redpill.ai/privacy"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://tee.redpill.ai/v1",
+   "public_models_url": "https://tee.redpill.ai/v1/models"
+  },
+  "billing": {
+   "value": "both",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": "https://redpill.ai/pricing"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://redpill.ai/pricing"
+  },
+  "retention": {
+   "value": "none",
+   "quote": "Prompt and AI input/output data used in TEE production mode is not retained by RedPill.",
+   "source": "https://redpill.ai/privacy"
+  },
+  "training": {
+   "value": "unknown",
+   "quote": "We may use Content to provide, maintain, develop, and improve our Services",
+   "source": "https://redpill.ai/terms"
+  },
+  "open_source": {
+   "value": "gateway",
+   "source": "https://github.com/Dstack-TEE/private-ai-gateway"
+  },
+  "audit": {
+   "value": "Site claims SOC 2 Type II, HIPAA, GDPR and ISO 27001 alignment (declared on homepage, no report seen); registry marks the gateway deployment Stage 0",
+   "source": "https://redpill.ai"
+  },
+  "tee": {
+   "value": "all-models",
+   "tech": "Intel TDX gateway (dstack) in front of NVIDIA CC GPU TEEs at Phala, NEAR, Tinfoil, Chutes and others",
+   "attestation_url": "https://tee.redpill.ai/v1/aci/attestation",
+   "source": "https://redpill.ai/verify"
+  },
+  "e2ee": {
+   "value": "to-gateway",
+   "source": "https://docs.phala.com/phala-cloud/confidential-ai/confidential-model/trust-boundary"
+  },
+  "uncensored_models": [
+   {
+    "id": "phala/deepseek-v4.1-flash-1017-uncensored",
+    "base_model": "DeepSeek V4.1 Flash 1017",
+    "method": "unknown",
+    "in_usd_per_m": 0.3,
+    "out_usd_per_m": 1.2
+   },
+   {
+    "id": "phala/glm-5.3-uncensored",
+    "base_model": "GLM 5.3",
+    "method": "unknown",
+    "in_usd_per_m": 1.4,
+    "out_usd_per_m": 4.4
+   },
+   {
+    "id": "phala/qwen3.8-27b-uncensored",
+    "base_model": "Qwen3.8 27B",
+    "method": "unknown",
+    "in_usd_per_m": 0.3,
+    "out_usd_per_m": 1.5
+   },
+   {
+    "id": "phala/gemma-4-26b-a4b-uncensored",
+    "base_model": "Gemma 4 26B A4B",
+    "method": "unknown",
+    "in_usd_per_m": 0.15,
+    "out_usd_per_m": 0.7
+   },
+   {
+    "id": "phala/qwen4-35b-a3b-uncensored",
+    "base_model": "Qwen4 35B A3B",
+    "method": "unknown",
+    "in_usd_per_m": 0.06,
+    "out_usd_per_m": 0.36
+   }
+  ],
+  "content_policy": {
+   "value": "Terms prohibit infringement, reverse engineering, scraping, using outputs to develop competing models, outputs about individuals for significant decisions, and use in embargoed countries.",
+   "source": "https://redpill.ai/terms"
+  },
+  "incidents": [
+   {
+    "date": "2026-11-23",
+    "what": "Same operator as Phala, which reported an attack on one model served through OpenRouter. The report does not name RedPill.",
+    "source": "https://phala.com/posts/phala-november-detailed-incident-report"
+   }
+  ],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "refuseless",
+  "name": "Refuseless",
+  "url": "https://refuseless.com",
+  "status": "unclear",
+  "kind": "host",
+  "operator": {
+   "value": "unknown",
+   "source": "n/a"
+  },
+  "jurisdiction": {
+   "value": "unknown",
+   "source": "n/a"
+  },
+  "api": {
+   "openai_compatible": null,
+   "base_url": "",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "unknown",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": "n/a"
+  },
+  "signup": {
+   "value": "unknown",
+   "source": "n/a"
+  },
+  "retention": {
+   "value": "unknown",
+   "quote": "",
+   "source": "n/a"
+  },
+  "training": {
+   "value": "unknown",
+   "quote": "",
+   "source": "n/a"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": "n/a"
+  },
+  "audit": {
+   "value": "none-found",
+   "source": "n/a"
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": "n/a"
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": "n/a"
+  },
+  "uncensored_models": [],
+  "content_policy": {
+   "value": "not reviewed",
+   "source": "n/a"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "requesty",
+  "name": "Requesty",
+  "url": "https://www.requesty.ai",
+  "status": "live",
+  "kind": "router",
+  "operator": {
+   "value": "Requesty Ltd (London, UK)",
+   "source": "https://www.requesty.ai/privacy"
+  },
+  "jurisdiction": {
+   "value": "United Kingdom (UK GDPR and EU GDPR; infrastructure AWS Frankfurt)",
+   "source": "https://www.requesty.ai/privacy"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://router.requesty.ai/v1",
+   "public_models_url": "https://router.requesty.ai/v1/models"
+  },
+  "billing": {
+   "value": "pay-per-token",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": "https://www.requesty.ai"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://www.requesty.ai"
+  },
+  "retention": {
+   "value": "up-to-30d",
+   "quote": "we store prompts, outputs and limited metadata for up to 30 days in encrypted form within the EU",
+   "source": "https://www.requesty.ai/privacy"
+  },
+  "training": {
+   "value": "opt-out",
+   "quote": "Requesty's own training is limited to free plan accounts.",
+   "source": "https://www.requesty.ai/privacy"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": ""
+  },
+  "audit": {
+   "value": "none-found",
+   "source": ""
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": ""
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": ""
+  },
+  "uncensored_models": [
+   {
+    "id": "nebius/nousresearch/hermes-4-405b",
+    "base_model": "Llama 3.1 405B",
+    "method": "fine-tuned",
+    "in_usd_per_m": 1,
+    "out_usd_per_m": 3
+   }
+  ],
+  "content_policy": {
+   "value": "unknown",
+   "source": ""
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "routerhub",
+  "name": "RouterHub",
+  "url": "https://routerhub.ai",
+  "status": "live",
+  "kind": "router",
+  "operator": {
+   "value": "ROUTERHUB PTE. LTD. (Singapore)",
+   "source": "https://routerhub.ai/terms"
+  },
+  "jurisdiction": {
+   "value": "Singapore",
+   "source": "https://routerhub.ai/privacy"
+  },
+  "api": {
+   "openai_compatible": null,
+   "base_url": "https://api.routerhub.ai/v1",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "unknown",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": "https://routerhub.ai"
+  },
+  "signup": {
+   "value": "unknown",
+   "source": "https://routerhub.ai"
+  },
+  "retention": {
+   "value": "none",
+   "quote": "We do not store, log, cache, or persistently retain the content of your API Inputs (prompts) or Outputs (completions).",
+   "source": "https://routerhub.ai/privacy"
+  },
+  "training": {
+   "value": "no",
+   "quote": "We will never use your Inputs, Outputs, Derived Feature Metadata, or any other customer content to train",
+   "source": "https://routerhub.ai/privacy"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": "https://routerhub.ai"
+  },
+  "audit": {
+   "value": "none-found",
+   "source": "n/a"
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": "n/a"
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": "n/a"
+  },
+  "uncensored_models": [],
+  "content_policy": {
+   "value": "Enterprise gateway to Azure OpenAI, AWS Bedrock, Vertex AI and similar; no uncensored-model offering found (0 matches on /models).",
+   "source": "https://routerhub.ai/terms"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "status": "live",
+  "kind": "router",
+  "operator": {
+   "value": "unknown",
+   "source": null
+  },
+  "jurisdiction": {
+   "value": "unknown",
+   "source": null
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "per-node (any Routstr node /v1)",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "pay-per-token",
+   "minimum_usd": null,
+   "crypto": true,
+   "source": "https://routstr.com"
+  },
+  "signup": {
+   "value": "none",
+   "source": "https://routstr.com"
+  },
+  "retention": {
+   "value": "unknown",
+   "quote": "",
+   "source": null
+  },
+  "training": {
+   "value": "unknown",
+   "quote": "",
+   "source": null
+  },
+  "open_source": {
+   "value": "full-stack",
+   "source": "https://github.com/Routstr/routstrd"
+  },
+  "audit": {
+   "value": "none-found",
+   "source": null
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": null
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": null
+  },
+  "uncensored_models": [],
+  "content_policy": {
+   "value": "Marketplace of independent nodes; each node sets its own models and prices.",
+   "source": "https://routstr.com"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07",
+  "id": "routstr",
+  "name": "Routstr",
+  "url": "https://routstr.com"
+ },
+ {
+  "id": "scaleway-generative-apis",
+  "name": "Scaleway Generative APIs",
+  "url": "https://www.scaleway.com/en/generative-apis/",
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "Scaleway (registered office: 8 rue de la Ville l'Evêque, 75008 Paris, as data processor)",
+   "source": "https://raw.githubusercontent.com/scaleway/docs-content/main/pages/generative-apis/security/data-privacy.mdx"
+  },
+  "jurisdiction": {
+   "value": "France / EU (data stored in Paris)",
+   "source": "https://raw.githubusercontent.com/scaleway/docs-content/main/pages/generative-apis/security/data-privacy.mdx"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://api.scaleway.ai/v1",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "unknown",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": ""
+  },
+  "signup": {
+   "value": "unknown",
+   "source": ""
+  },
+  "retention": {
+   "value": "transient",
+   "quote": "By default we apply a Zero Data Retention Policy",
+   "source": "https://raw.githubusercontent.com/scaleway/docs-content/main/pages/generative-apis/security/data-privacy.mdx"
+  },
+  "training": {
+   "value": "no",
+   "quote": "Your data is not used for training, retraining, or improving the base models.",
+   "source": "https://raw.githubusercontent.com/scaleway/docs-content/main/pages/generative-apis/security/data-privacy.mdx"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": ""
+  },
+  "audit": {
+   "value": "none-found",
+   "source": "https://raw.githubusercontent.com/scaleway/docs-content/main/pages/generative-apis/security/data-privacy.mdx"
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": ""
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": ""
+  },
+  "uncensored_models": [],
+  "content_policy": {
+   "value": "unknown",
+   "source": ""
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "Shannon Lab LLC, Albuquerque NM",
+   "source": "https://shannon-ai.com/privacy"
+  },
+  "jurisdiction": {
+   "value": "United States (New Mexico)",
+   "source": "https://shannon-ai.com/privacy"
+  },
+  "api": {
+   "openai_compatible": null,
+   "base_url": "",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "unknown",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": null
+  },
+  "signup": {
+   "value": "unknown",
+   "source": null
+  },
+  "retention": {
+   "value": "longer",
+   "quote": "We retain your information for as long as your account is active or as needed to provide services.",
+   "source": "https://shannon-ai.com/privacy"
+  },
+  "training": {
+   "value": "unknown",
+   "quote": "Purpose listed: 'Provide, maintain, and improve our AI services'. Training on chats not mentioned.",
+   "source": "https://shannon-ai.com/privacy"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": null
+  },
+  "audit": {
+   "value": "none-found",
+   "source": null
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": null
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": null
+  },
+  "uncensored_models": [
+   {
+    "id": "Shannon V1 Balanced",
+    "base_model": "Mixtral 8x7B (per Product Hunt)",
+    "method": "fine-tuned",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   }
+  ],
+  "content_policy": {
+   "value": "Declared: 'uncensored' red-team assistant; policy page does not name governing law.",
+   "source": "https://shannon-ai.com/privacy"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07",
+  "id": "shannon-ai",
+  "name": "Shannon AI",
+  "url": "https://shannon-ai.com"
+ },
+ {
+  "id": "silk-compute",
+  "name": "Silk Compute",
+  "url": "https://silkcompute.com",
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "unknown (footer says only 'Silk Compute'; no legal entity found)",
+   "source": "https://silkcompute.com/terms"
+  },
+  "jurisdiction": {
+   "value": "unknown",
+   "source": "https://silkcompute.com/terms"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://api.silkcompute.com",
+   "public_models_url": "https://silkcompute.com/models"
+  },
+  "billing": {
+   "value": "both",
+   "minimum_usd": 5,
+   "crypto": true,
+   "source": "https://silkcompute.com/terms"
+  },
+  "signup": {
+   "value": "email",
+   "source": "https://silkcompute.com/privacy"
+  },
+  "retention": {
+   "value": "none",
+   "quote": "We do not store your prompts or the answers the models give you.",
+   "source": "https://silkcompute.com/privacy",
+   "confirmed": "2026-12-07"
+  },
+  "training": {
+   "value": "unknown",
+   "quote": "",
+   "source": "https://silkcompute.com/privacy"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": "https://silkcompute.com/docs"
+  },
+  "audit": {
+   "value": "none-found (SOC 2 Type II, ISO 27001, CSA STAR Level 1 declared 'in progress')",
+   "source": "https://silkcompute.com/docs/security"
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": "https://silkcompute.com/docs/security"
+  },
+  "e2ee": {
+   "value": "no",
+   "source": "https://silkcompute.com/privacy"
+  },
+  "uncensored_models": [
+   {
+    "id": "kimi-k3.1-pro-uncensored",
+    "base_model": "Kimi K3.1 Pro",
+    "method": "abliterated",
+    "in_usd_per_m": 3,
+    "out_usd_per_m": 8
+   },
+   {
+    "id": "deepseek-v4.1-flash-1017-uncensored",
+    "base_model": "DeepSeek V4.1 Flash 1017",
+    "method": "abliterated",
+    "in_usd_per_m": 0.24,
+    "out_usd_per_m": 0.9
+   },
+   {
+    "id": "glm-5.3-uncensored",
+    "base_model": "GLM-5.3",
+    "method": "abliterated",
+    "in_usd_per_m": 1.5,
+    "out_usd_per_m": 3
+   },
+   {
+    "id": "glm-5.3-flash-uncensored",
+    "base_model": "GLM-5.3 Flash",
+    "method": "abliterated",
+    "in_usd_per_m": 0.24,
+    "out_usd_per_m": 1
+   },
+   {
+    "id": "qwen4-35b-a3b-uncensored",
+    "base_model": "Qwen4 35B A3B",
+    "method": "abliterated",
+    "in_usd_per_m": 0.1,
+    "out_usd_per_m": 0.3
+   },
+   {
+    "id": "hy4-uncensored",
+    "base_model": "Hy4",
+    "method": "abliterated",
+    "in_usd_per_m": 1.6,
+    "out_usd_per_m": 3.2
+   },
+   {
+    "id": "ergo-1.0-cyber",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 1.2,
+    "out_usd_per_m": 3.6
+   }
+  ],
+  "content_policy": {
+   "value": "'Our only rule': no sexual content involving anyone under 18, no using models to abuse or exploit a child. Otherwise models served without content filters and requests not read; user responsible for use.",
+   "source": "https://silkcompute.com/terms"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "tinfoil",
+  "name": "Tinfoil",
+  "url": "https://tinfoil.sh",
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "Tinfoil, Inc.",
+   "source": "https://tinfoil.sh/privacy"
+  },
+  "jurisdiction": {
+   "value": "United States (San Francisco, California)",
+   "source": "https://tinfoil.sh/privacy"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://inference.tinfoil.sh/v1",
+   "public_models_url": "https://api.tinfoil.sh/v1/models"
+  },
+  "billing": {
+   "value": "both",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": "https://tinfoil.sh/pricing"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://tinfoil.sh/pricing"
+  },
+  "retention": {
+   "value": "transient",
+   "quote": "We do not retain prompt or response content after the response is returned.",
+   "source": "https://tinfoil.sh/privacy"
+  },
+  "training": {
+   "value": "no",
+   "quote": "we do not use API content to train models.",
+   "source": "https://tinfoil.sh/privacy"
+  },
+  "open_source": {
+   "value": "full-stack",
+   "source": "https://github.com/tinfoilsh"
+  },
+  "audit": {
+   "value": "SOC 2 compliance declared in tinfoil.sh/llms.txt (report not seen); no independent audit report found",
+   "source": "https://tinfoil.sh/llms.txt"
+  },
+  "tee": {
+   "value": "all-models",
+   "tech": "AMD SEV-SNP CVMs + NVIDIA confidential GPUs; Sigstore-signed releases",
+   "attestation_url": "https://atc.tinfoil.sh/attestation",
+   "source": "https://github.com/amiller/awesome-private-inference/blob/main/providers/tinfoil.md"
+  },
+  "e2ee": {
+   "value": "to-model",
+   "source": "https://github.com/tinfoilsh/encrypted-http-body-protocol"
+  },
+  "uncensored_models": [],
+  "content_policy": {
+   "value": "Pricing lists a GPT-OSS Safeguard model; a Safety & Safeguards page is linked but was not read. No uncensored models listed.",
+   "source": "https://tinfoil.sh/pricing"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "together-ai",
+  "name": "Together AI",
+  "url": "https://www.together.ai",
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "Together Computer, Inc.",
+   "source": "https://www.together.ai/privacy"
+  },
+  "jurisdiction": {
+   "value": "unknown (US company; policy names no governing law)",
+   "source": "https://www.together.ai/privacy"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://api.together.xyz/v1",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "pay-per-token",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": "https://www.together.ai/pricing"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://docs.together.ai/docs/privacy-and-security"
+  },
+  "retention": {
+   "value": "opt-out",
+   "quote": "New organizations start with zero data retention (ZDR) enabled.",
+   "source": "https://docs.together.ai/docs/privacy-and-security"
+  },
+  "training": {
+   "value": "no",
+   "quote": "Data sharing for training other models is opt-in and not enabled by default.",
+   "source": "https://docs.together.ai/docs/privacy-and-security"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": ""
+  },
+  "audit": {
+   "value": "none-found",
+   "source": ""
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": ""
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": ""
+  },
+  "uncensored_models": [],
+  "content_policy": {
+   "value": "unknown",
+   "source": ""
+  },
+  "incidents": [
+   {
+    "date": "2026-11-21",
+    "what": "Together AI disclosed that stored prompt samples (requests to MiniMax M3, GLM-5.2, Kimi K2.6, mainly June 24, July 4, 8 and 14, 2026) were downloaded by an unauthorized party using a credential an AI coding agent committed to a public GitHub repo.",
+    "source": "https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026"
+   }
+  ],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "trustedrouter",
+  "name": "TrustedRouter",
+  "url": "https://trustedrouter.com",
+  "status": "live",
+  "kind": "router",
+  "operator": {
+   "value": "Lore Hex Corp (Delaware C corporation)",
+   "source": "https://trustedrouter.com/privacy"
+  },
+  "jurisdiction": {
+   "value": "United States (Delaware)",
+   "source": "https://trustedrouter.com/privacy"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://api.trustedrouter.com/v1",
+   "public_models_url": "https://api.trustedrouter.com/v1/models"
+  },
+  "billing": {
+   "value": "pay-per-token",
+   "minimum_usd": null,
+   "crypto": true,
+   "source": "https://trustedrouter.com"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://trustedrouter.com"
+  },
+  "retention": {
+   "value": "none",
+   "quote": "Prompt and output logs Never",
+   "source": "https://trustedrouter.com/privacy"
+  },
+  "training": {
+   "value": "unknown",
+   "quote": "",
+   "source": "https://trustedrouter.com/privacy"
+  },
+  "open_source": {
+   "value": "gateway",
+   "source": "https://github.com/Lore-Hex"
+  },
+  "audit": {
+   "value": "none-found",
+   "source": "https://trustedrouter.com/trust"
+  },
+  "tee": {
+   "value": "some-models",
+   "tech": "Gateway runs in a GCP Confidential Space workload (attested JWT from confidentialcomputing.googleapis.com); upstream routes: 96 of 717 catalog routes carry provider_confidential_compute (Tinfoil, Privatemode, Maple-managed routes etc.), the rest go to ordinary providers",
+   "attestation_url": "https://api.trustedrouter.com/attestation",
+   "source": "https://trustedrouter.com/trust"
+  },
+  "e2ee": {
+   "value": "to-gateway",
+   "source": "https://trustedrouter.com/trust"
+  },
+  "uncensored_models": [
+   {
+    "id": "dealignai/deepseek-v4.1-flash-1017-uncensored",
+    "base_model": "DeepSeek V4.1 Flash 1017",
+    "method": "unknown",
+    "in_usd_per_m": 0.264,
+    "out_usd_per_m": 1.129
+   },
+   {
+    "id": "dealignai/glm-5.3-flash-uncensored",
+    "base_model": "GLM 5.3 Flash",
+    "method": "unknown",
+    "in_usd_per_m": 0.127,
+    "out_usd_per_m": 0.475
+   },
+   {
+    "id": "orcarouter/qwen3.8-27b-uncensored",
+    "base_model": "Qwen3.8 27B",
+    "method": "unknown",
+    "in_usd_per_m": 0.041,
+    "out_usd_per_m": 1.319
+   },
+   {
+    "id": "coder3101/gemma-4-31b-it-heretic",
+    "base_model": "Gemma 4 31B it",
+    "method": "abliterated",
+    "in_usd_per_m": 0.127,
+    "out_usd_per_m": 0.39
+   },
+   {
+    "id": "lyber/deepseek-v4.1-flash-1017-abliterated",
+    "base_model": "DeepSeek V4.1 Flash 1017",
+    "method": "abliterated",
+    "in_usd_per_m": 0.306,
+    "out_usd_per_m": 1.044
+   },
+   {
+    "id": "abliteration/abliterated-model",
+    "base_model": "unknown",
+    "method": "abliterated",
+    "in_usd_per_m": 1.055,
+    "out_usd_per_m": 3.165
+   },
+   {
+    "id": "z-ai/glm-5-3-flash-uncensored",
+    "base_model": "GLM 5.3 Flash",
+    "method": "unknown",
+    "in_usd_per_m": 0.174,
+    "out_usd_per_m": 0.58
+   }
+  ],
+  "content_policy": {
+   "value": "Not read; catalog includes many uncensored and abliterated third-party models.",
+   "source": "https://trustedrouter.com/terms"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "uncensoredlabs",
+  "name": "UncensoredLabs",
+  "url": "https://uncensoredlabs.dev",
+  "status": "live",
+  "kind": "router",
+  "operator": {
+   "value": "unknown",
+   "source": "https://uncensoredlabs.dev/terms"
+  },
+  "jurisdiction": {
+   "value": "Switzerland (declared: footer 'Built in Switzerland'; no legal entity or governing law found)",
+   "source": "https://uncensoredlabs.dev/terms"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://uncensoredlabs.dev/v1",
+   "public_models_url": "https://uncensoredlabs.dev/v1/models"
+  },
+  "billing": {
+   "value": "pay-per-token",
+   "minimum_usd": 3,
+   "crypto": true,
+   "source": "https://uncensoredlabs.dev/pricing"
+  },
+  "signup": {
+   "value": "none",
+   "source": "https://uncensoredlabs.dev/"
+  },
+  "retention": {
+   "value": "none",
+   "quote": "Application servers do not store prompt or response content.",
+   "source": "https://uncensoredlabs.dev/docs/data-controls"
+  },
+  "training": {
+   "value": "unknown",
+   "quote": "",
+   "source": "https://uncensoredlabs.dev/privacy"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": "https://uncensoredlabs.dev/"
+  },
+  "audit": {
+   "value": "none-found",
+   "source": "https://uncensoredlabs.dev/security"
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": "https://uncensoredlabs.dev/security"
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": "https://uncensoredlabs.dev/security"
+  },
+  "uncensored_models": [
+   {
+    "id": "deepseek-v4.1-flash-1017-abliterated",
+    "base_model": "DeepSeek V4.1 Flash 1017",
+    "method": "abliterated",
+    "in_usd_per_m": 0.12,
+    "out_usd_per_m": 0.45
+   },
+   {
+    "id": "deepseek-v4.1-flash-abliterated-fast",
+    "base_model": "DeepSeek V4.1 Flash 1017",
+    "method": "abliterated",
+    "in_usd_per_m": 0.12,
+    "out_usd_per_m": 0.45
+   },
+   {
+    "id": "kimi-k3.1-pro-abliterated",
+    "base_model": "Kimi K3.1 Pro",
+    "method": "abliterated",
+    "in_usd_per_m": 1.5,
+    "out_usd_per_m": 3
+   },
+   {
+    "id": "qwen4-35b-a3b-abliterated",
+    "base_model": "Qwen4 35B A3B",
+    "method": "abliterated",
+    "in_usd_per_m": 0.03,
+    "out_usd_per_m": 0.12
+   },
+   {
+    "id": "glm-5.3-abliterated",
+    "base_model": "GLM-5.3",
+    "method": "abliterated",
+    "in_usd_per_m": 1,
+    "out_usd_per_m": 2
+   },
+   {
+    "id": "glm-5.3-flash-abliterated",
+    "base_model": "GLM-5.3 Flash",
+    "method": "abliterated",
+    "in_usd_per_m": 0.12,
+    "out_usd_per_m": 0.5
+   }
+  ],
+  "content_policy": {
+   "value": "Acceptable use policy and applicable law apply; 'no model classification exempts you from legal obligations'. Accounts may be suspended for abuse.",
+   "source": "https://uncensoredlabs.dev/terms"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "uncensoredllm-ai",
+  "name": "UncensoredLLM.ai",
+  "url": "https://uncensoredllm.ai",
+  "status": "live",
+  "kind": "router",
+  "operator": {
+   "value": "Uplink Switch LLC (Wyoming limited liability company)",
+   "source": "https://uncensoredllm.ai/terms"
+  },
+  "jurisdiction": {
+   "value": "United States (Wyoming)",
+   "source": "https://uncensoredllm.ai/terms"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://api.uncensoredllm.ai/v1",
+   "public_models_url": "https://api.uncensoredllm.ai/v1/models"
+  },
+  "billing": {
+   "value": "both",
+   "minimum_usd": 3,
+   "crypto": true,
+   "source": "https://uncensoredllm.ai/pricing"
+  },
+  "signup": {
+   "value": "email",
+   "source": "https://uncensoredllm.ai/privacy"
+  },
+  "retention": {
+   "value": "none",
+   "quote": "Otherwise prompts and completions pass through the gateway and are not written anywhere.",
+   "source": "https://uncensoredllm.ai/privacy"
+  },
+  "training": {
+   "value": "unknown",
+   "quote": "Cloudflare states that Workers AI keeps no inputs or outputs once a request is done and trains no model on them.",
+   "source": "https://uncensoredllm.ai/privacy"
+  },
+  "open_source": {
+   "value": "no",
+   "source": "https://uncensoredllm.ai"
+  },
+  "audit": {
+   "value": "none-found",
+   "source": "n/a"
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": "n/a"
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": "n/a"
+  },
+  "uncensored_models": [
+   {
+    "id": "abliterated-model-large-flash",
+    "base_model": "unknown",
+    "method": "abliterated",
+    "in_usd_per_m": 2.5,
+    "out_usd_per_m": 5
+   },
+   {
+    "id": "glm-5.3-uncensored",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 0.3347,
+    "out_usd_per_m": 1.004
+   },
+   {
+    "id": "glm-5.3-abliterated",
+    "base_model": "unknown",
+    "method": "abliterated",
+    "in_usd_per_m": 2.328,
+    "out_usd_per_m": 4.656
+   },
+   {
+    "id": "glm-5.3-flash-uncensored",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 0.1249,
+    "out_usd_per_m": 0.4373
+   },
+   {
+    "id": "glm-5.3-flash-abliterated",
+    "base_model": "unknown",
+    "method": "abliterated",
+    "in_usd_per_m": 0.4656,
+    "out_usd_per_m": 1.94
+   },
+   {
+    "id": "kimi-k3.1-pro-uncensored",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 1.2804,
+    "out_usd_per_m": 6.402
+   },
+   {
+    "id": "deepseek-v4-pro-abliterated",
+    "base_model": "unknown",
+    "method": "abliterated",
+    "in_usd_per_m": 1,
+    "out_usd_per_m": 4
+   },
+   {
+    "id": "deepseek-v4-pro-uncensored",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 1,
+    "out_usd_per_m": 2
+   },
+   {
+    "id": "deepseek-v4.1-flash-1017-uncensored",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 0.825,
+    "out_usd_per_m": 3.3
+   },
+   {
+    "id": "gemini-4-argon-uncensored",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 1.5,
+    "out_usd_per_m": 4.5
+   },
+   {
+    "id": "claude-opus-5-5-uncensored",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 2.716,
+    "out_usd_per_m": 9.7
+   },
+   {
+    "id": "dolphin-mistral-24b",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 0.5,
+    "out_usd_per_m": 2.25
+   },
+   {
+    "id": "gemma-4-31b-queen",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 1.071,
+    "out_usd_per_m": 1.071
+   },
+   {
+    "id": "nemotron-3-ultra-550b-a55b-uncensored",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 1.0913,
+    "out_usd_per_m": 6.402
+   },
+   {
+    "id": "mimo-v2.6-flash-uncensored",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 2,
+    "out_usd_per_m": 6
+   }
+  ],
+  "content_policy": {
+   "value": "Bans sexual content involving minors, non-consensual sexual content of real people, malware/unauthorised access, CBRN/violence/terrorism help, harassment, fraud, IP infringement; safety classifier (Llama Guard 3) runs on requests that pair a minor term with a sexual term.",
+   "source": "https://uncensoredllm.ai/privacy"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "uncensuredai",
+  "name": "UncensuredAI",
+  "url": "https://uncensuredai.com",
+  "status": "live",
+  "kind": "router",
+  "operator": {
+   "value": "unknown ('Uncensured AI', no legal entity named)",
+   "source": "https://uncensuredai.com/terms"
+  },
+  "jurisdiction": {
+   "value": "unknown",
+   "source": "https://uncensuredai.com/terms"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://uncensuredai.com/v1",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "pay-per-token",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": "https://uncensuredai.com/terms"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://uncensuredai.com/en/api"
+  },
+  "retention": {
+   "value": "none",
+   "quote": "Zero prompt and response retention on our servers and our providers’ servers.",
+   "source": "https://uncensuredai.com/privacy"
+  },
+  "training": {
+   "value": "unknown",
+   "quote": "",
+   "source": "https://uncensuredai.com/privacy"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": "https://uncensuredai.com"
+  },
+  "audit": {
+   "value": "none-found",
+   "source": "n/a"
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": "n/a"
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": "n/a"
+  },
+  "uncensored_models": [
+   {
+    "id": "kimi-k3.1-pro-abliterated",
+    "base_model": "Kimi K3.1 Pro",
+    "method": "abliterated",
+    "in_usd_per_m": 3,
+    "out_usd_per_m": 5.25
+   },
+   {
+    "id": "kimi-k3.1-pro-uncensored",
+    "base_model": "Kimi K3.1 Pro",
+    "method": "unknown",
+    "in_usd_per_m": 0.42,
+    "out_usd_per_m": 2.1
+   },
+   {
+    "id": "deepseek-v4.1-flash-abliterated",
+    "base_model": "DeepSeek V4.1 Flash 1017",
+    "method": "abliterated",
+    "in_usd_per_m": 0.27,
+    "out_usd_per_m": 0.95
+   },
+   {
+    "id": "glm-5.3-flash-abliterated",
+    "base_model": "GLM 5.3 Flash",
+    "method": "abliterated",
+    "in_usd_per_m": 0.22,
+    "out_usd_per_m": 0.8
+   },
+   {
+    "id": "glm-5.3-abliterated",
+    "base_model": "unknown",
+    "method": "abliterated",
+    "in_usd_per_m": 0.39,
+    "out_usd_per_m": 1.32
+   },
+   {
+    "id": "deepseek-v4-pro-uncensored",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   },
+   {
+    "id": "qwen4-35b-a3b-abliterated",
+    "base_model": "unknown",
+    "method": "abliterated",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   },
+   {
+    "id": "qwen3.8-max-uncensored",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   }
+  ],
+  "content_policy": {
+   "value": "Terms only require lawful use and respect for third-party rights; no detailed acceptable-use list found.",
+   "source": "https://uncensuredai.com/terms"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "unknown (terms and policy say only 'unfil')",
+   "source": "https://unfil.ai/terms-of-service"
+  },
+  "jurisdiction": {
+   "value": "unknown",
+   "source": null
+  },
+  "api": {
+   "openai_compatible": null,
+   "base_url": "",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "both",
+   "minimum_usd": null,
+   "crypto": true,
+   "source": "https://unfil.ai"
+  },
+  "signup": {
+   "value": "none",
+   "source": "https://unfil.ai"
+  },
+  "retention": {
+   "value": "none",
+   "quote": "We do not store your API prompts or responses after processing, and we do not use your API interactions to train our models.",
+   "source": "https://unfil.ai/terms-of-service"
+  },
+  "training": {
+   "value": "no",
+   "quote": "We do not store your API prompts or responses after processing, and we do not use your API interactions to train our models.",
+   "source": "https://unfil.ai/terms-of-service"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": null
+  },
+  "audit": {
+   "value": "none-found",
+   "source": "https://unfil.ai/privacy-policy"
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": null
+  },
+  "e2ee": {
+   "value": "no",
+   "source": "https://unfil.ai"
+  },
+  "uncensored_models": [
+   {
+    "id": "hermes-3-llama-3.1-405b",
+    "base_model": "Llama 3.1 405B",
+    "method": "fine-tuned",
+    "in_usd_per_m": 1.2,
+    "out_usd_per_m": 1.2
+   },
+   {
+    "id": "huihui-ai/Llama-3.3-70B-Instruct-abliterated",
+    "base_model": "Llama 3.3 70B",
+    "method": "abliterated",
+    "in_usd_per_m": 1.1,
+    "out_usd_per_m": 1.2
+   },
+   {
+    "id": "huihui-ai/DeepSeek-R1-Distill-Qwen-32B-abliterated",
+    "base_model": "DeepSeek-R1-Distill-Qwen-32B",
+    "method": "abliterated",
+    "in_usd_per_m": 0.9,
+    "out_usd_per_m": 1.1
+   }
+  ],
+  "content_policy": {
+   "value": "Declared: 'Our LLMs are 100% uncensored'; markets to casino/betting, adult, scraping uses; advises customers to add own alignment layer.",
+   "source": "https://unfil.ai"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07",
+  "id": "unfil-ai",
+  "name": "Unfil.AI",
+  "url": "https://unfil.ai"
+ },
+ {
+  "id": "unlid",
+  "name": "Unlid",
+  "url": "https://unlid.ai",
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "unknown",
+   "source": "https://unlid.ai/legal"
+  },
+  "jurisdiction": {
+   "value": "unknown",
+   "source": "https://unlid.ai/legal"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://api.unlid.ai/v1",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "pay-per-token",
+   "minimum_usd": null,
+   "crypto": true,
+   "source": "https://unlid.ai/legal"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://unlid.ai/faq"
+  },
+  "retention": {
+   "value": "transient",
+   "quote": "request bodies are not retained beyond what is needed to serve them (idempotent replays are stored for 24 hours)",
+   "source": "https://unlid.ai/legal"
+  },
+  "training": {
+   "value": "unknown",
+   "quote": "",
+   "source": "https://unlid.ai/legal"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": "https://unlid.ai"
+  },
+  "audit": {
+   "value": "none-found",
+   "source": "n/a"
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": "n/a"
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": "n/a"
+  },
+  "uncensored_models": [
+   {
+    "id": "glm-5.3-flash-uncensored",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 0.24,
+    "out_usd_per_m": 0.96
+   },
+   {
+    "id": "glm-5.3-flash-abliterated",
+    "base_model": "unknown",
+    "method": "abliterated",
+    "in_usd_per_m": 0.13,
+    "out_usd_per_m": 0.54
+   },
+   {
+    "id": "deepseek-v4.1-flash-abliterated",
+    "base_model": "DeepSeek V4.1 Flash 1017",
+    "method": "abliterated",
+    "in_usd_per_m": 0.13,
+    "out_usd_per_m": 0.48
+   },
+   {
+    "id": "glm-5.3-uncensored",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 0.67,
+    "out_usd_per_m": 1.71
+   },
+   {
+    "id": "glm-5.3-abliterated",
+    "base_model": "unknown",
+    "method": "abliterated",
+    "in_usd_per_m": 1.07,
+    "out_usd_per_m": 2.14
+   },
+   {
+    "id": "qwen3.8-27b-uncensored",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 1.2,
+    "out_usd_per_m": 3.6
+   },
+   {
+    "id": "mimo-v2.6-flash-uncensored",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 0.61,
+    "out_usd_per_m": 1.83
+   },
+   {
+    "id": "supergemma4-26b-uncensored",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 0.2,
+    "out_usd_per_m": 0.6
+   },
+   {
+    "id": "abliterated-model-large-v2",
+    "base_model": "GLM 5.3",
+    "method": "abliterated",
+    "in_usd_per_m": 3.09,
+    "out_usd_per_m": 5.15
+   },
+   {
+    "id": "abliterated-model-large-flash",
+    "base_model": "DeepSeek V4.1 Flash",
+    "method": "abliterated",
+    "in_usd_per_m": 1.03,
+    "out_usd_per_m": 2.06
+   },
+   {
+    "id": "gemma-4-31b-uncensored",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 0.64,
+    "out_usd_per_m": 1.93
+   },
+   {
+    "id": "deepseek-v4.1-flash-heretic:thinking",
+    "base_model": "unknown",
+    "method": "abliterated",
+    "in_usd_per_m": 0.24,
+    "out_usd_per_m": 0.97
+   },
+   {
+    "id": "kimi-k3.1-pro-abliterated",
+    "base_model": "unknown",
+    "method": "abliterated",
+    "in_usd_per_m": 1.34,
+    "out_usd_per_m": 2.67
+   }
+  ],
+  "content_policy": {
+   "value": "Bans CSAM, violence/terrorism/mass-casualty weapons help, malware, fraud, harassment of real people, non-consensual intimate imagery; uncensored means refusal training removed, no promise of answers.",
+   "source": "https://unlid.ai/legal"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "unquant",
+  "name": "Unquant AI",
+  "url": "https://unquant.io",
+  "status": "unclear",
+  "kind": "host",
+  "operator": {
+   "value": "unknown",
+   "source": "https://unquant.io"
+  },
+  "jurisdiction": {
+   "value": "unknown",
+   "source": "https://unquant.io"
+  },
+  "api": {
+   "openai_compatible": null,
+   "base_url": "",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "subscription",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": "https://essamamdani.com/blog/best-fixed-subscription-uncensored-ai-models-2026"
+  },
+  "signup": {
+   "value": "unknown",
+   "source": "https://unquant.io"
+  },
+  "retention": {
+   "value": "unknown",
+   "quote": "",
+   "source": "https://unquant.io"
+  },
+  "training": {
+   "value": "unknown",
+   "quote": "",
+   "source": "https://unquant.io"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": "https://unquant.io"
+  },
+  "audit": {
+   "value": "none-found",
+   "source": "https://unquant.io"
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": "https://unquant.io"
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": "https://unquant.io"
+  },
+  "uncensored_models": [],
+  "content_policy": {
+   "value": "unknown",
+   "source": "https://unquant.io"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "unrestrictable",
+  "name": "Unrestrictable",
+  "url": "https://unrestrictable.ai",
+  "status": "live",
+  "kind": "router",
+  "operator": {
+   "value": "Uplink Switch LLC (Wyoming limited liability company)",
+   "source": "https://unrestrictable.ai/terms"
+  },
+  "jurisdiction": {
+   "value": "United States (Wyoming)",
+   "source": "https://unrestrictable.ai/terms"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://api.unrestrictable.ai/v1",
+   "public_models_url": "https://api.unrestrictable.ai/v1/models"
+  },
+  "billing": {
+   "value": "both",
+   "minimum_usd": 10,
+   "crypto": true,
+   "source": "https://unrestrictable.ai/pricing"
+  },
+  "signup": {
+   "value": "none",
+   "source": "https://unrestrictable.ai"
+  },
+  "retention": {
+   "value": "none",
+   "quote": "Otherwise prompts and completions pass through the gateway and are not written anywhere.",
+   "source": "https://uncensoredllm.ai/privacy"
+  },
+  "training": {
+   "value": "unknown",
+   "quote": "",
+   "source": "https://unrestrictable.ai/privacy"
+  },
+  "open_source": {
+   "value": "no",
+   "source": "https://unrestrictable.ai"
+  },
+  "audit": {
+   "value": "none-found",
+   "source": "n/a"
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": "n/a"
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": "n/a"
+  },
+  "uncensored_models": [],
+  "content_policy": {
+   "value": "Same acceptable-use text as UncensoredLLM.ai: bans sexual content involving minors, non-consensual sexual content of real people, malware, CBRN/violence help, harassment, fraud.",
+   "source": "https://unrestrictable.ai/acceptable-use"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "unrestricted-sh",
+  "name": "unrestricted.sh",
+  "url": "https://unrestricted.sh",
+  "status": "live",
+  "kind": "both",
+  "operator": {
+   "value": "unrestricted.sh, a personally owned business registered in Denmark (CVR 41347015)",
+   "source": "https://unrestricted.sh/terms"
+  },
+  "jurisdiction": {
+   "value": "Denmark (Danish law and courts; EU privacy law)",
+   "source": "https://unrestricted.sh/terms"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://unrestricted.sh/v1",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "both",
+   "minimum_usd": 5,
+   "crypto": true,
+   "source": "https://unrestricted.sh/"
+  },
+  "signup": {
+   "value": "email",
+   "source": "https://unrestricted.sh/terms"
+  },
+  "retention": {
+   "value": "none",
+   "quote": "We never write your prompts, the model's replies, or the tool calls and results inside them to disk or to a log.",
+   "source": "https://unrestricted.sh/no-logs"
+  },
+  "training": {
+   "value": "no",
+   "quote": "We never use prompts or completions to train models.",
+   "source": "https://unrestricted.sh/privacy"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": "https://unrestricted.sh/"
+  },
+  "audit": {
+   "value": "none-found",
+   "source": "https://unrestricted.sh/no-logs"
+  },
+  "tee": {
+   "value": "none",
+   "tech": "",
+   "attestation_url": null,
+   "source": "https://unrestricted.sh/no-logs"
+  },
+  "e2ee": {
+   "value": "no",
+   "source": "https://unrestricted.sh/no-logs"
+  },
+  "uncensored_models": [
+   {
+    "id": "glm-5.3-flash-abliterated",
+    "base_model": "GLM-5.3 Flash",
+    "method": "abliterated",
+    "in_usd_per_m": 0.25,
+    "out_usd_per_m": 0.65
+   },
+   {
+    "id": "deepseek-v4.1-flash-1017-abliterated",
+    "base_model": "DeepSeek V4.1 Flash 1017",
+    "method": "abliterated",
+    "in_usd_per_m": 0.43,
+    "out_usd_per_m": 1.5
+   },
+   {
+    "id": "deepseek-v4.1-flash-1017-abliterated-fast",
+    "base_model": "DeepSeek V4.1 Flash 1017",
+    "method": "abliterated",
+    "in_usd_per_m": 0.43,
+    "out_usd_per_m": 1.5
+   },
+   {
+    "id": "qwen4-35b-a3b-abliterated",
+    "base_model": "Qwen4 35B A3B",
+    "method": "abliterated",
+    "in_usd_per_m": 0.05,
+    "out_usd_per_m": 0.16
+   }
+  ],
+  "content_policy": {
+   "value": "Separate Acceptable Use Policy applies to every request; a model answering does not make a use lawful. Users responsible for prompts and outputs.",
+   "source": "https://unrestricted.sh/terms"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "id": "venice-ai",
+  "name": "Venice AI",
+  "url": "https://venice.ai",
+  "status": "live",
+  "kind": "both",
+  "operator": {
+   "value": "Venice.ai (Sheridan, Wyoming address per site schema)",
+   "source": "https://venice.ai/legal/tos"
+  },
+  "jurisdiction": {
+   "value": "United States (Wyoming; ToS governed by Wyoming law)",
+   "source": "https://venice.ai/legal/tos"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://api.venice.ai/api/v1",
+   "public_models_url": "https://api.venice.ai/api/v1/models"
+  },
+  "billing": {
+   "value": "pay-per-token",
+   "minimum_usd": null,
+   "crypto": true,
+   "source": "https://docs.venice.ai/overview/pricing"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://docs.venice.ai/overview/pricing"
+  },
+  "retention": {
+   "value": "none",
+   "quote": "Venice does not store or log prompt and response content for normal inference",
+   "source": "https://docs.venice.ai/overview/privacy"
+  },
+  "training": {
+   "value": "no",
+   "quote": "Venice.ai agrees that it shall not use, and shall require that third-party large language model providers do not use, any User Content to train",
+   "source": "https://venice.ai/legal/tos",
+   "confirmed": "2026-12-07"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": "https://venice.ai"
+  },
+  "audit": {
+   "value": "none-found",
+   "source": "n/a"
+  },
+  "tee": {
+   "value": "some-models",
+   "tech": "remote attestation (declared); docs describe four modes: Anonymous, Private, TEE, E2EE",
+   "attestation_url": null,
+   "source": "https://docs.venice.ai/overview/privacy"
+  },
+  "e2ee": {
+   "value": "to-model",
+   "source": "https://docs.venice.ai/overview/privacy"
+  },
+  "uncensored_models": [
+   {
+    "id": "olafangensan-glm-4.7-flash-heretic",
+    "base_model": "unknown",
+    "method": "abliterated",
+    "in_usd_per_m": 0.07,
+    "out_usd_per_m": 0.4
+   },
+   {
+    "id": "venice-uncensored-1-2",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 0.2,
+    "out_usd_per_m": 0.9
+   },
+   {
+    "id": "venice-uncensored-role-play",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 0.5,
+    "out_usd_per_m": 2
+   },
+   {
+    "id": "qwen-3-8-27b",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 0.45,
+    "out_usd_per_m": 3.2
+   },
+   {
+    "id": "qwen-3-6-plus",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 0.625,
+    "out_usd_per_m": 3.75
+   },
+   {
+    "id": "deepseek-v4-1-flash-uncensored",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 0.33,
+    "out_usd_per_m": 1.32
+   },
+   {
+    "id": "deepseek-v4-1-flash-1017-uncensored",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 0.33,
+    "out_usd_per_m": 1.32
+   },
+   {
+    "id": "glm-5-3-flash-uncensored",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 0.165,
+    "out_usd_per_m": 0.55
+   },
+   {
+    "id": "aion-labs-aion-3-0",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 3.75,
+    "out_usd_per_m": 7.5
+   },
+   {
+    "id": "aion-labs-aion-3-0-mini",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 0.875,
+    "out_usd_per_m": 1.75
+   },
+   {
+    "id": "aion-labs-aion-3-5",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 3.75,
+    "out_usd_per_m": 7.5
+   },
+   {
+    "id": "aion-labs-aion-3-5-mini",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 0.875,
+    "out_usd_per_m": 1.75
+   },
+   {
+    "id": "abliteration-abliterated-model-large-v2",
+    "base_model": "unknown",
+    "method": "abliterated",
+    "in_usd_per_m": 3,
+    "out_usd_per_m": 5
+   },
+   {
+    "id": "abliteration-abliterated-model-large-flash",
+    "base_model": "unknown",
+    "method": "abliterated",
+    "in_usd_per_m": 1.25,
+    "out_usd_per_m": 2.5
+   },
+   {
+    "id": "e2ee-gemma-4-26b-a4b-uncensored-p",
+    "base_model": "unknown",
+    "method": "unknown",
+    "in_usd_per_m": 0.19,
+    "out_usd_per_m": 0.88
+   }
+  ],
+  "content_policy": {
+   "value": "Not read in full this pass; ToS prohibits illegal use. Models flagged uncensored in the public model spec.",
+   "source": "https://venice.ai/legal/tos"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07"
+ },
+ {
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "Wiro AI Inc., a California corporation",
+   "source": "https://wiro.ai/agreement/terms-of-service"
+  },
+  "jurisdiction": {
+   "value": "United States (California); a third-party directory instead says Istanbul-based",
+   "source": "https://wiro.ai/agreement/terms-of-service"
+  },
+  "api": {
+   "openai_compatible": null,
+   "base_url": "",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "pay-per-token",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": "https://www.g2.com/products/wiro/reviews"
+  },
+  "signup": {
+   "value": "unknown",
+   "source": null
+  },
+  "retention": {
+   "value": "unknown",
+   "quote": "We process Inputs and Outputs to perform your requests, provide and maintain Service features such as task and conversation history where enabled",
+   "source": "https://wiro.ai/agreement/privacy-policy"
+  },
+  "training": {
+   "value": "unknown",
+   "quote": "...and improve the Service as permitted by applicable law.",
+   "source": "https://wiro.ai/agreement/privacy-policy"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": null
+  },
+  "audit": {
+   "value": "none-found",
+   "source": null
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": null
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": null
+  },
+  "uncensored_models": [
+   {
+    "id": "qwen/qwen3-8-27b-uncensored",
+    "base_model": "Qwen 3.8 27B",
+    "method": "unknown",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   },
+   {
+    "id": "qwen/qwen3-8-27b-obliterated",
+    "base_model": "Qwen 3.8 27B",
+    "method": "unknown",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   },
+   {
+    "id": "bytedance/seed-v2-1-turbo-uncensored",
+    "base_model": "ByteDance Seed V2.1 Turbo",
+    "method": "unknown",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   }
+  ],
+  "content_policy": {
+   "value": "Not read in full; model pages tell developers to add their own moderation.",
+   "source": "https://wiro.ai/models/qwen/qwen3-8-27b-uncensored"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07",
+  "id": "wiro",
+  "name": "Wiro",
+  "url": "https://wiro.ai"
+ },
+ {
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "FutureChamps GmbH (brand Brutal AI), FN 588194 t",
+   "source": "https://brutal.ai/en/privacy-policy"
+  },
+  "jurisdiction": {
+   "value": "Austria (Vienna); API hosted in the EU on Brutal AI's own servers (declared)",
+   "source": "https://brutal.ai/en/models/docs/data-handling"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://xfield.cloud.brutal.ai/api/v1",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "pay-per-token",
+   "minimum_usd": 10,
+   "crypto": null,
+   "source": "https://xfield.cloud.brutal.ai/"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://xfield.cloud.brutal.ai/"
+  },
+  "retention": {
+   "value": "none",
+   "quote": "XField does not store API prompts or completions. The text you send and the text the model returns pass through to produce the response and are not kept afterward.",
+   "source": "https://brutal.ai/en/models/docs/data-handling"
+  },
+  "training": {
+   "value": "no",
+   "quote": "Your prompts and completions are not used to train or fine-tune models.",
+   "source": "https://brutal.ai/en/models/docs/data-handling"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": null
+  },
+  "audit": {
+   "value": "none-found",
+   "source": null
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": null
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": null
+  },
+  "uncensored_models": [
+   {
+    "id": "qwen-4-35b-a3b-uncensored",
+    "base_model": "Qwen 4 35B A3B",
+    "method": "abliterated",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   },
+   {
+    "id": "ergo-1.0-uncensored",
+    "base_model": "Amazon Ergo 1.0",
+    "method": "abliterated",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   },
+   {
+    "id": "deepseek-v4.1-flash-1017-uncensored",
+    "base_model": "DeepSeek V4.1 Flash",
+    "method": "abliterated",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   },
+   {
+    "id": "glm-5.3-uncensored",
+    "base_model": "GLM 5.3",
+    "method": "abliterated",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   },
+   {
+    "id": "glm-5.3-flash-uncensored",
+    "base_model": "GLM 5.3 Flash",
+    "method": "abliterated",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   },
+   {
+    "id": "kimi-k3.1-pro-uncensored",
+    "base_model": "Kimi K3.1 Pro",
+    "method": "abliterated",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   },
+   {
+    "id": "qwen-3.8-27b-uncensored",
+    "base_model": "Qwen 3.8 27B",
+    "method": "abliterated",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   }
+  ],
+  "content_policy": {
+   "value": "Declared: 'XField serves models without a moderation layer'; acceptable-use page bans illegal use, unauthorized access, fraud, harassment and similar.",
+   "source": "https://brutal.ai/en/models/acceptable-use"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-07",
+  "id": "xfield-brutal-ai",
+  "name": "XField by Brutal AI",
+  "url": "https://xfield.cloud.brutal.ai"
+ }
+]
