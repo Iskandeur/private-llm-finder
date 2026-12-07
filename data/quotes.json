@@ -536,12 +536,12 @@
  },
  "unfil-ai.retention": {
   "q": "We do not store your API prompts or responses after processing, and we do not use your API interactions to train our models.",
-  "state": "found",
+  "state": "unreachable",
   "seen": "2026-12-07"
  },
  "unfil-ai.training": {
   "q": "We do not store your API prompts or responses after processing, and we do not use your API interactions to train our models.",
-  "state": "found",
+  "state": "unreachable",
   "seen": "2026-12-07"
  },
  "unlid.retention": {
