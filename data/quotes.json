@@ -2,47 +2,47 @@
  "0g-private-computer.retention": {
   "q": "The Service is a decentralized AI inference network: your requests are routed to model providers on the 0G Compute Network, which include official model-company channels and independent operators, including individuals",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "abliteration-ai.retention": {
   "q": "We do not store the content of your prompts and outputs by default.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "abliteration-ai.training": {
   "q": "We do not use personal information in Your Content to train, fine-tune, or evaluate any AI model.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "abliterator.retention": {
   "q": "Abliterator has zero data retention (ZDR) for content, on every plan and in the playground.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "abliterator.training": {
   "q": "Not used for training, by Abliterator or by the model provider.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "aionlabs.retention": {
   "q": "We do not store them.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "aionlabs.training": {
   "q": "we do not use your content to train models",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "anonrouter.retention": {
   "q": "We never store prompts or responses, and you can verify it.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "arli-ai.retention": {
   "q": "we do not store, retain, or have access to your prompts, inputs, or generated outputs at any time.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "arli-ai.training": {
   "q": "personal information and usage data 'will be used solely for the purpose of providing the Services to you'; training not mentioned.",
@@ -52,22 +52,22 @@
  "bitcoin-com-ai.retention": {
   "q": "Standard routing ... the provider, which may keep prompts under its own terms. A few routes allow training.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "bitcoin-com-ai.training": {
   "q": "Each provider's terms. ... ZDR only: Requests use only routes whose provider states it keeps no prompts or outputs.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "chutes.retention": {
   "q": "Chutes does not store your API content.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "chutes.training": {
   "q": "Chutes does not train on your content.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "cleus.retention": {
   "q": "Privacy policy: 'We do not share, sell, rent, or trade your personal information...' (no retention period; no API-prompt clause).",
@@ -92,42 +92,42 @@
  "confidential-ai.retention": {
   "q": "We do not log, store, or retain prompts or completions.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "confidential-ai.training": {
   "q": "We do not use your content or metadata to train models.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "deepinfra.retention": {
   "q": "Input data is not stored to disk",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "deepinfra.training": {
   "q": "We do not use data you submit to our APIs for training models",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "entrim.retention": {
   "q": "No prompt or output storage beyond temporary caching, no training on your data",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "entrim.training": {
   "q": "Customer prompts and outputs are never used to train or fine-tune models.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "experiential-labs.retention": {
   "q": "Content that is not stored will not be eligible for the Data Licensing Program.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "experiential-labs.training": {
   "q": "Requests to Models designated as \"uncensored\" ... may store these requests and responses, and may retain them after storage is disabled",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "featherless.retention": {
   "q": "Featherless does not log chats, prompts, or completions sent through our API. Requests made via the API are processed in real time and are not stored on our servers.",
@@ -142,27 +142,27 @@
  "heabsy.retention": {
   "q": "We do not retain the content of prompts or completions processed on Heabsy infrastructure.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "heabsy.training": {
   "q": "We do not use prompts or completions processed on Heabsy infrastructure to train, fine-tune, or improve models.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "huggingface-inference-providers.retention": {
   "q": "We do not store the request body or response when routing requests through Hugging Face. Logs are kept for debugging purposes for up to 30 days, but no user data or tokens are stored.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "huggingface-inference-providers.training": {
   "q": "Hugging Face does not store any user data for training purposes.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "infermatic.retention": {
   "q": "Company does not store any input prompts or model outputs provided by Customers.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "infermatic.training": {
   "q": "The policy does not explicitly say whether prompts or outputs are used for model training.",
@@ -171,53 +171,53 @@
  },
  "infomaniak-ai.retention": {
   "q": "No queries are stored.",
-  "state": "found",
+  "state": "unreachable",
   "seen": "2026-12-10"
  },
  "infomaniak-ai.training": {
   "q": "neither recorded nor used to train models or improve our services",
-  "state": "found",
+  "state": "unreachable",
   "seen": "2026-12-10"
  },
  "ionos-ai-model-hub.retention": {
   "q": "The content of your prompts and of the outputs generated for you is never logged",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "ionos-ai-model-hub.training": {
   "q": "it is not used to train, fine-tune or otherwise improve any model",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "kitani.retention": {
   "q": "Open-tier providers can read the prompts and outputs they process. Zero-data-retention requests may use subnet providers explicitly approved by Kitani for no-retention handling, or providers with verified, current TEE attestation.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "kitani.training": {
   "q": "Managed ZDR deployments also do not use prompts or outputs for training or fine-tuning. Other third-party deployments may have separate policies",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "lebrel.retention": {
   "q": "Lebrel cannot read them in transit and does not retain them after the answer is delivered.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "lebrel.training": {
   "q": "Lebrel does not use prompts, outputs, tool results or reasoning content to train or fine-tune models.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "lutheos.retention": {
   "q": "once a request is done, neither your prompts nor the replies are kept where the model runs.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "lyber.retention": {
   "q": "We do not retain prompt text, file contents, tool inputs or generated outputs in our standard inference usage ledger.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "lyber.training": {
   "q": "excludes inference content from \"training, fine-tuning, evaluation and benchmarking\" (Inference.net ZDR policy, eligible models only)",
@@ -227,22 +227,22 @@
  "mancer.retention": {
   "q": "We will keep your personal information while you have an account with us or while we are providing services to you.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "mancer.training": {
   "q": "We may also use Customer Content to provide, maintain, develop, and improve the Company Services.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "martllm.retention": {
   "q": "New API keys do not save the requests you send or the answers you get back.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "martllm.training": {
   "q": "We do not sell your data and do not use it to train models.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "meganova.retention": {
   "q": "Nebula Nova keeps data \"for as long as necessary to provide the Services\" (Section 7, as summarized)",
@@ -252,92 +252,92 @@
  "morse.retention": {
   "q": "We never keep what you write or what the AI replies.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "morse.training": {
   "q": "We don't train AI on your content.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "munito.retention": {
   "q": "Zero data retention is the default for transient inference. Munito removes temporary request artifacts after delivery.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "munito.training": {
   "q": "does not use this content to train models",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "nanogpt.retention": {
   "q": "By default doesn’t log or retain prompts or responses during normal inference.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "nanogpt.training": {
   "q": "a few routes allow training",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "near-ai-cloud.retention": {
   "q": "We retain Personal Data only for as long as needed to provide and secure the Services",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "near-ai-cloud.training": {
   "q": "We do not use Google user data to train, retrain, or fine-tune any AI models.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "nebius-token-factory.retention": {
   "q": "we keep your inputs and outputs to speed up inference using the Speculative Decoding technique",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "nebius-token-factory.training": {
   "q": "We do not use your content to train, fine-tune or improve any AI models",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "nodecode.retention": {
   "q": "On the nodecode.ai API, prompts and outputs are encrypted in transit. They pass through our servers in memory. We never store, log or train on them.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "nodecode.training": {
   "q": "We never store, log or train on them.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "notrack.retention": {
   "q": "No account. No tracking. No memory.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "notrack.training": {
   "q": "Nothing you ask is used to train models.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "novita-ai.retention": {
   "q": "This Privacy Policy does not apply to content that we process on behalf of customers while providing services.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "novita-ai.training": {
   "q": "The Personal Information will not be used for model training.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "openrouter.retention": {
   "q": "OpenRouter does not store your prompts or responses, unless you opt in to one or both of the following, or content is flagged as potential CSAM",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "openrouter.training": {
   "q": "Some Model Providers may use your Inputs and Outputs for model training or improvement.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "openscale.retention": {
   "q": "request and response bodies sent to /v1/chat/completions and /anthropic/v1/messages are never stored. They pass through to the model and are gone once the reply is sent.",
@@ -347,47 +347,47 @@
  "openscale.training": {
   "q": "No training: we never use your prompts or model outputs to train models, and we never sell them.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "openuncensored.retention": {
   "q": "The provider that serves a request receives its content and handles it under its own policy.",
-  "state": "found",
+  "state": "missing",
   "seen": "2026-12-10"
  },
  "orcarouter.retention": {
   "q": "we do not log, store, or retain the content of your prompts or model outputs. We route your requests to the provider you selected and return the provider's response to you",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "orcarouter.training": {
   "q": "We do not use your content to train any model.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "ovhcloud-ai-endpoints.retention": {
   "q": "Zero data retention: We keep only the data required for billing purposes.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "ovhcloud-ai-endpoints.training": {
   "q": "Your data is never used to train our models.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "parasail.retention": {
   "q": "We do not store or log any personal data you send as Input to the “serverless” and “dedicated” versions of the Service.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "parasail.training": {
   "q": "We will not use your Input, or your Output",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "pentestllm.retention": {
   "q": "Request and response bodies, unless you turn on replay for a key, which keeps that key's request bodies for 7 days. Otherwise prompts and completions pass through the gateway and are not written anywhere.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "pentestllm.training": {
   "q": "Terms: responses are generated by third-party AI models that PentestLLM does not train, control or review.",
@@ -397,12 +397,12 @@
  "phala-private-inference.retention": {
   "q": "we do not collect or store users' prompts, inputs, or requests",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "phala-private-inference.training": {
   "q": "We analyze data from existing services to develop new features and functionalities.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "ppq-ai.retention": {
   "q": "API: PayPerQ says it keeps no conversation content.",
@@ -412,72 +412,72 @@
  "prem-ai.retention": {
   "q": "immediately wiped from memory upon completion",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "prem-ai.training": {
   "q": "We do not use your data for training, fine-tuning, or plaintext logging.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "private-inference.retention": {
   "q": "Requests default to zero data retention.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "privatemode.retention": {
   "q": "They aren't stored after a request completes, and they aren't used for training.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "privatemode.training": {
   "q": "they aren't used for training",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "redpill.retention": {
   "q": "Prompt and AI input/output data used in TEE production mode is not retained by RedPill.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "redpill.training": {
   "q": "We may use Content to provide, maintain, develop, and improve our Services",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "requesty.retention": {
   "q": "we store prompts, outputs and limited metadata for up to 30 days in encrypted form within the EU",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "requesty.training": {
   "q": "Requesty's own training is limited to free plan accounts.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "routerhub.retention": {
   "q": "We do not store, log, cache, or persistently retain the content of your API Inputs (prompts) or Outputs (completions).",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "routerhub.training": {
   "q": "We will never use your Inputs, Outputs, Derived Feature Metadata, or any other customer content to train",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "scaleway-generative-apis.retention": {
   "q": "By default we apply a Zero Data Retention Policy",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "scaleway-generative-apis.training": {
   "q": "Your data is not used for training, retraining, or improving the base models.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "shannon-ai.retention": {
   "q": "We retain your information for as long as your account is active or as needed to provide services.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "shannon-ai.training": {
   "q": "Purpose listed: 'Provide, maintain, and improve our AI services'. Training on chats not mentioned.",
@@ -487,52 +487,52 @@
  "silk-compute.retention": {
   "q": "We do not store your prompts or the answers the models give you.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "tinfoil.retention": {
   "q": "We do not retain prompt or response content after the response is returned.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "tinfoil.training": {
   "q": "we do not use API content to train models.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "together-ai.retention": {
   "q": "New organizations start with zero data retention (ZDR) enabled.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "together-ai.training": {
   "q": "Data sharing for training other models is opt-in and not enabled by default.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "trustedrouter.retention": {
   "q": "Prompt and output logs Never",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "uncensoredlabs.retention": {
   "q": "Application servers do not store prompt or response content.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "uncensoredllm-ai.retention": {
   "q": "Otherwise prompts and completions pass through the gateway and are not written anywhere.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "uncensoredllm-ai.training": {
   "q": "Cloudflare states that Workers AI keeps no inputs or outputs once a request is done and trains no model on them.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "uncensuredai.retention": {
   "q": "Zero prompt and response retention on our servers and our providers’ servers.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "unfil-ai.retention": {
   "q": "We do not store your API prompts or responses after processing, and we do not use your API interactions to train our models.",
@@ -547,27 +547,27 @@
  "unlid.retention": {
   "q": "request bodies are not retained beyond what is needed to serve them (idempotent replays are stored for 24 hours)",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "unrestrictable.retention": {
   "q": "Otherwise prompts and completions pass through the gateway and are not written anywhere.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "unrestricted-sh.retention": {
   "q": "We never write your prompts, the model's replies, or the tool calls and results inside them to disk or to a log.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "unrestricted-sh.training": {
   "q": "We never use prompts or completions to train models.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "venice-ai.retention": {
   "q": "Venice does not store or log prompt and response content for normal inference",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "venice-ai.training": {
   "q": "Venice.ai agrees that it shall not use, and shall require that third-party large language model providers do not use, any User Content to train",
@@ -577,21 +577,21 @@
  "wiro.retention": {
   "q": "We process Inputs and Outputs to perform your requests, provide and maintain Service features such as task and conversation history where enabled",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "wiro.training": {
   "q": "...and improve the Service as permitted by applicable law.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "xfield-brutal-ai.retention": {
   "q": "XField does not store API prompts or completions. The text you send and the text the model returns pass through to produce the response and are not kept afterward.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  },
  "xfield-brutal-ai.training": {
   "q": "Your prompts and completions are not used to train or fine-tune models.",
   "state": "found",
-  "seen": "2026-12-10"
+  "seen": "2026-12-11"
  }
 }
