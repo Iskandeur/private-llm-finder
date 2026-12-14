@@ -80,14 +80,14 @@
   "seen": null
  },
  "commentllm.retention": {
-  "q": "We do not store prompts or responses. Policy decisions record counts and policy names, never the text that matched.",
-  "state": "missing",
-  "seen": "2026-12-08"
+  "q": "We do not log, store or retain the text of prompts or outputs, and we do not use them to train models.",
+  "state": "found",
+  "seen": "2026-12-14"
  },
  "commentllm.training": {
-  "q": "Policy: data used 'To provide and secure the service, bill for usage, prevent abuse and meet legal obligations.' No explicit training statement.",
-  "state": "missing",
-  "seen": null
+  "q": "We do not log, store or retain the text of prompts or outputs, and we do not use them to train models.",
+  "state": "found",
+  "seen": "2026-12-14"
  },
  "confidential-ai.retention": {
   "q": "We do not log, store, or retain prompts or completions.",
@@ -96,6 +96,16 @@
  },
  "confidential-ai.training": {
   "q": "We do not use your content or metadata to train models.",
+  "state": "found",
+  "seen": "2026-12-14"
+ },
+ "coralbricks.retention": {
+  "q": "By default, Customer Content (including API inputs and outputs) is retained for up to 30 days to operate and secure the Services",
+  "state": "found",
+  "seen": "2026-12-14"
+ },
+ "coralbricks.training": {
+  "q": "Customer Content is not used to train or improve machine-learning models.",
   "state": "found",
   "seen": "2026-12-14"
  },
@@ -340,9 +350,9 @@
   "seen": "2026-12-14"
  },
  "openscale.retention": {
-  "q": "request and response bodies sent to /v1/chat/completions and /anthropic/v1/messages are never stored. They pass through to the model and are gone once the reply is sent.",
-  "state": "missing",
-  "seen": "2026-12-07"
+  "q": "For accounts created from December 7, 2026, and accounts that choose Private after that date, the request and response bodies of API calls are stored encrypted, with a key per account, in our own cloud storage for 30 days",
+  "state": "found",
+  "seen": "2026-12-14"
  },
  "openscale.training": {
   "q": "No training: we never use your prompts or model outputs to train models, and we never sell them.",
@@ -350,9 +360,9 @@
   "seen": "2026-12-14"
  },
  "openuncensored.retention": {
-  "q": "The provider that serves a request receives its content and handles it under its own policy.",
-  "state": "missing",
-  "seen": "2026-12-10"
+  "q": "Each partner handles content under its own policy, listed on the providers page.",
+  "state": "found",
+  "seen": "2026-12-14"
  },
  "orcarouter.retention": {
   "q": "we do not log, store, or retain the content of your prompts or model outputs. We route your requests to the provider you selected and return the provider's response to you",

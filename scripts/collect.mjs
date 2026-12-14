@@ -60,6 +60,6 @@ for (const [id, [url, map]] of Object.entries(SOURCES)) {
 fs.writeFileSync(OUT, JSON.stringify({ collected_at: now, sources, offers }, null, 0).replace(/\},\{"provider"/g, '},\n{"provider"'));
 for (const [k, v] of Object.entries(sources)) console.log(v.ok ? 'ok  ' : 'FAIL', k, v.count ?? '', v.error ?? '');
 const recs = fs.readdirSync(path.join(root, 'data/records')).filter((f) => f.endsWith('.json')).flatMap((f) => JSON.parse(fs.readFileSync(path.join(root, 'data/records', f), 'utf8'))), flat = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, ''), known = recs.map((p) => flat(p.id + p.name));
-const hosts = [...new Set(offers.filter((o) => o.modified || o.tee).flatMap((o) => o.upstream || []))].filter((h) => !known.some((k) => k.includes(flat(h)))).sort();
+const hosts = [...new Set(offers.filter((o) => o.modified || o.tee).flatMap((o) => o.upstream || []))].filter((h) => !known.some((k) => k.includes(flat(h.replace(/-(value|standard|flex)$/, ''))))).sort(); // a price tier is not a new host
 fs.writeFileSync(path.join(root, 'data/unknown-hosts.json'), JSON.stringify(hosts, null, 1)); console.log('hosts without a record:', hosts.join(', '));
 if (!Object.values(sources).some((s) => s.ok)) process.exit(1);

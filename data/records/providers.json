@@ -995,12 +995,12 @@
   },
   "retention": {
    "value": "none",
-   "quote": "We do not store prompts or responses. Policy decisions record counts and policy names, never the text that matched.",
+   "quote": "We do not log, store or retain the text of prompts or outputs, and we do not use them to train models.",
    "source": "https://commentllm.com/legal/privacy"
   },
   "training": {
-   "value": "unknown",
-   "quote": "Policy: data used 'To provide and secure the service, bill for usage, prevent abuse and meet legal obligations.' No explicit training statement.",
+   "value": "no",
+   "quote": "We do not log, store or retain the text of prompts or outputs, and we do not use them to train models.",
    "source": "https://commentllm.com/legal/privacy"
   },
   "open_source": {
@@ -1077,10 +1077,90 @@
    "source": "https://commentllm.com"
   },
   "incidents": [],
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-14",
   "id": "commentllm",
   "name": "CommentLLM",
   "url": "https://commentllm.com"
+ },
+ {
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "Coral Bricks AI Inc.",
+   "source": "https://www.coralbricks.ai/terms"
+  },
+  "jurisdiction": {
+   "value": "United States (headquarters in San Francisco, California)",
+   "source": "https://www.coralbricks.ai"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://inference.coralbricks.ai/v1",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "both",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": "https://www.coralbricks.ai/terms"
+  },
+  "signup": {
+   "value": "account",
+   "source": "https://www.coralbricks.ai/docs"
+  },
+  "retention": {
+   "value": "opt-out",
+   "quote": "By default, Customer Content (including API inputs and outputs) is retained for up to 30 days to operate and secure the Services",
+   "source": "https://www.coralbricks.ai/privacy"
+  },
+  "training": {
+   "value": "no",
+   "quote": "Customer Content is not used to train or improve machine-learning models.",
+   "source": "https://www.coralbricks.ai/privacy"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": null
+  },
+  "audit": {
+   "value": "none-found",
+   "source": "https://www.coralbricks.ai/trust"
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": null
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": null
+  },
+  "uncensored_models": [
+   {
+    "id": "DeepSeek V4.1 Flash Abliterated",
+    "base_model": "DeepSeek V4.1 Flash",
+    "method": "abliterated",
+    "in_usd_per_m": 0.29,
+    "out_usd_per_m": 0.99
+   },
+   {
+    "id": "DeepSeek V4.1 Flash Abliterated Value",
+    "base_model": "DeepSeek V4.1 Flash",
+    "method": "abliterated",
+    "in_usd_per_m": 0.1,
+    "out_usd_per_m": 0.4
+   }
+  ],
+  "content_policy": {
+   "value": "Terms (13/12/2026) prohibit sexual content involving minors, unlawful, harassing, threatening or hateful content and promotion of self-harm or violence, except to detect, moderate, prevent or research it.",
+   "source": "https://www.coralbricks.ai/terms"
+  },
+  "incidents": [],
+  "checked_at": "2026-12-14",
+  "id": "coralbricks",
+  "name": "Coral Bricks",
+  "url": "https://www.coralbricks.ai"
  },
  {
   "id": "confidential-ai",
@@ -3799,8 +3879,8 @@
    "source": "https://openscale.so/privacy"
   },
   "retention": {
-   "value": "none",
-   "quote": "request and response bodies sent to /v1/chat/completions and /anthropic/v1/messages are never stored. They pass through to the model and are gone once the reply is sent.",
+   "value": "opt-out",
+   "quote": "For accounts created from December 7, 2026, and accounts that choose Private after that date, the request and response bodies of API calls are stored encrypted, with a key per account, in our own cloud storage for 30 days",
    "source": "https://openscale.so/privacy"
   },
   "training": {
@@ -3868,7 +3948,7 @@
    "source": "https://openscale.so/terms"
   },
   "incidents": [],
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-14",
   "id": "openscale",
   "name": "OpenScale",
   "url": "https://openscale.so"
@@ -3904,7 +3984,7 @@
   },
   "retention": {
    "value": "unknown",
-   "quote": "The provider that serves a request receives its content and handles it under its own policy.",
+   "quote": "Each partner handles content under its own policy, listed on the providers page.",
    "source": "https://openuncensored.com/privacy"
   },
   "training": {
@@ -4042,7 +4122,7 @@
    "source": "https://openuncensored.com/terms"
   },
   "incidents": [],
-  "checked_at": "2026-12-07"
+  "checked_at": "2026-12-14"
  },
  {
   "status": "live",
