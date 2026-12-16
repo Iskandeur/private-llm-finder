@@ -1,6 +1,6 @@
 // Reads public catalogues. No key, no AI, no cost. A source that fails keeps its last good data, and says so.
 import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import { execFileSync } from 'node:child_process';
-import { baseKey, isModified, eciIndex, parseCsv } from './models.mjs';
+import { baseKey, isModified, eciIndex, parseCsv, versionConflict } from './models.mjs';
 const root = path.join(import.meta.dirname, '..'), OUT = path.join(root, 'data/offers.json');
 const UA = { 'user-agent': 'private-llm-finder/0.1' }, now = new Date().toISOString();
 const get = async (u) => { const r = await fetch(u, { headers: UA, signal: AbortSignal.timeout(60000) }); if (!r.ok) throw new Error(`HTTP ${r.status}`); return r; };
@@ -53,7 +53,10 @@ const score = eciIndex(eciRows), will = new Map();
 for (const r of ugi) { const k = r.m.toLowerCase(), a = will.get(k); will.set(k, a ? { w: Math.min(a.w, r.w), t: r.t } : { w: r.w, t: r.t }); }
 for (const [id, [url, map]] of Object.entries(SOURCES)) {
   try { const got = map(await json(url)); if (!got.length) throw new Error('empty catalogue');
-    for (const o of got.filter((x) => !NOT_CHAT.test(x.model))) { const mod = isModified(o.model) || isModified(o.hf || '') || isModified(o.label || ''); delete o.label; offers.push({ provider: id, ...o, modified: mod, base: baseKey(o.model), quality: score(o.model) || (o.hf && score(o.hf)) || null, willingness: will.get((o.hf && isModified(o.hf) === mod ? o.hf : o.model).toLowerCase()) || null }); }
+    for (const o of got.filter((x) => !NOT_CHAT.test(x.model))) { const mod = isModified(o.model) || isModified(o.hf || '') || isModified(o.label || ''); delete o.label; offers.push({ provider: id, ...o, modified: mod, base: baseKey(o.model), quality: score(o.model) || (o.hf && !versionConflict(o.model, o.hf) && score(o.hf)) || null, willingness: will.get((o.hf && isModified(o.hf) === mod && !versionConflict(o.model, o.hf) ? o.hf : o.model).toLowerCase()) || null }); }
+    // An alias ("*-latest") served from the same repo as a dated id at the same host is that model: same base, alias remembered.
+    const mine = offers.filter((x) => x.provider === id);
+    for (const a of mine.filter((x) => /-latest$/.test(x.base) && x.hf)) { const d = mine.filter((x) => x !== a && !/-latest$/.test(x.base) && x.hf === a.hf && x.modified === a.modified).sort((p, q) => (q.created || 0) - (p.created || 0))[0]; if (d) { a.alias = a.model; a.base = d.base; a.quality = d.quality; a.willingness = d.willingness; } }
     sources[id] = { ok: true, at: now, count: got.length, url };
   } catch (e) { sources[id] = { ...(old.sources[id] || { url }), ok: false, error: String(e.message) }; offers.push(...old.offers.filter((o) => o.provider === id)); }
 }

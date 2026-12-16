@@ -11,6 +11,12 @@ export function baseKey(id) {
   s = s.replace(/-(tee|fp8|fp4|nvfp4|awq|int4|int8|fast|turbo|lora|it|instruct|thinking|p|hf|original)(?=-|$)/g, '');
   return s.replace(/-+/g, '-').replace(/-$/, '');
 }
+// Version tokens (1214, v4, latest) the served model carries that the repo it points at does not: the name wins over the repo.
+// An adapter listing several bases ("1017" and "1214") is hosted on the version the name says.
+export function versionConflict(model, hf) {
+  const tok = (s) => new Set(baseKey(s).split('-')), h = tok(hf);
+  return [...tok(model)].some((t) => (/\d/.test(t) || t === 'latest') && !h.has(t));
+}
 const squash = (s) => baseKey(s).replace(/-/g, '');
 // Exact match only: a near match would give a model somebody else's score.
 export function eciIndex(rows) {

@@ -13,14 +13,16 @@ const estimate = (k) => { const x = taken.get(k); return x == null || x < A[0] |
 const groups = new Map(), fresh = Date.parse(cat.collected_at) / 1000 - 30 * 86400; let count = 0;
 const add = (o, p) => {
   if (o.in == null || o.out == null || (o.in === 0 && o.out === 0) || (o.modified && isClosed(o.model))) return; count++;
-  const base = baseKey(o.model), id = base + (o.modified ? '+' : ''), q = o.quality; let g = groups.get(id);
+  const base = o.alias ? o.base : baseKey(o.model), id = base + (o.modified ? '+' : ''), q = o.quality; let g = groups.get(id);
   if (!g) groups.set(id, (g = { id, n: pretty(base), ic: icon(base), mod: o.modified ? 1 : 0, q: null, est: 0, w: null, first: Infinity, o: [] }));
   if (q) { g.q = q.eci; g.n = q.name; } else if (g.q == null && estimate(base) != null) { g.q = estimate(base); g.est = 1; }
   if (o.willingness) g.w = Math.max(g.w ?? 0, o.willingness.w); if (o.created) g.first = Math.min(g.first, o.created);
-  g.o.push({ p: p.id, m: o.model, i: o.in, u: o.out, l: level(o, p, ov.path_readers), s: o.live === false ? p.checked_at : o.stale || undefined, up: o.upstream?.length ? o.upstream : undefined });
+  g.o.push({ p: p.id, m: o.model, i: o.in, u: o.out, l: level(o, p, ov.path_readers), s: o.live === false ? p.checked_at : o.stale || undefined, up: o.upstream?.length ? o.upstream : undefined, al: o.alias ? [o.alias] : undefined, ia: o.alias ? 1 : undefined });
 };
 for (const o of cat.offers) { const p = byId[ov.ids[o.provider] || o.provider]; if (!p) throw new Error('no provider record for ' + o.provider); const s = cat.sources[o.provider]; add({ ...o, stale: s.ok ? null : s.at?.slice(0, 10) || 'earlier' }, p); }
 for (const p of providers) if (!live.has(p.id) && p.id !== 'redpill' && p.status === 'live') for (const m of p.uncensored_models || []) add({ provider: p.id, model: m.id, in: m.in_usd_per_m, out: m.out_usd_per_m, modified: true, quality: score(m.id) || (m.base_model && baseKey(m.base_model) === baseKey(m.id) && score(m.base_model)), live: false }, p);
+for (const g of groups.values()) for (const a of g.o.filter((x) => x.ia)) { const d = g.o.find((x) => x !== a && !x.ia && x.p === a.p); if (d) { d.al = [...(d.al || []), ...a.al]; g.o.splice(g.o.indexOf(a), 1); } } // one line per host; the alias is named on it
+for (const g of groups.values()) for (const x of g.o) delete x.ia;
 const models = [...groups.values()].map(({ first, ...g }) => ({ ...g, new: first !== Infinity && first > fresh ? 1 : 0 }));
 for (const p of providers) { const os = models.flatMap((g) => g.o.filter((o) => o.p === p.id).map((o) => ({ ...o, mod: g.mod }))); p.best = os.length ? Math.max(...os.map((o) => o.l)) : level({ provider: p.id, tee: p.tee?.value === 'all-models', e2ee: p.e2ee?.value === 'to-model' }, p, ov.path_readers); p.count = os.length; p.unc = os.filter((o) => o.mod).length; }
 const red = byId.redpill, ph = byId['phala-private-inference']; if (red && ph) { red.best = ph.best; red.count = ph.count; red.unc = ph.unc; }
