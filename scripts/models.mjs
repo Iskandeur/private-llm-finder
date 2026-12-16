@@ -17,6 +17,13 @@ export function versionConflict(model, hf) {
   const tok = (s) => new Set(baseKey(s).split('-')), h = tok(hf);
   return [...tok(model)].some((t) => (/\d/.test(t) || t === 'latest') && !h.has(t));
 }
+export const releaseTag = (s) => baseKey(s).match(/-(\d{4})(?=-|$)/)?.[1] || null;
+export const family = (s) => baseKey(s).replace(/-\d{4}(?=-|$)/, '');
+// A model Epoch has not rated, whose same-family older release has a score: it ranks just above that release, with no number of its own.
+export function successor(base, scored) {
+  const t = releaseTag(base); if (!t) return null;
+  return scored.filter((s) => s.base !== base && family(s.base) === family(base) && releaseTag(s.base) && releaseTag(s.base) < t).sort((a, b) => releaseTag(b.base).localeCompare(releaseTag(a.base)) || b.q - a.q)[0] || null;
+}
 const squash = (s) => baseKey(s).replace(/-/g, '');
 // Exact match only: a near match would give a model somebody else's score.
 export function eciIndex(rows) {

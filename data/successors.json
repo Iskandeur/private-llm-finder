@@ -1,0 +1,6 @@
+{
+  "what": "Artificial Analysis Intelligence Index, a second public rating. Used only to say that a newer release of a model Epoch has not rated yet is not worse than the one it replaces. Never converted to Epoch's scale.",
+  "source": "https://artificialanalysis.ai/leaderboards/models",
+  "read": "2026-12-16",
+  "models": { "deepseek-v4-1-flash-1214": 41, "deepseek-v4-1-flash-1017": 32 }
+}
