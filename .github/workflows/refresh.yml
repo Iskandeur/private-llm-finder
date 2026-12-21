@@ -16,7 +16,7 @@ jobs:
         with: {node-version: 22}
       - run: node scripts/collect.mjs
       - name: Check quoted policies, once a day
-        run: if [ "$(cat data/quotes-day.txt 2>/dev/null)" != "$(date -u +%F)" ]; then node scripts/verify.mjs && date -u +%F > data/quotes-day.txt; fi
+        run: if [ "$(cat data/quotes-day.txt 2>/dev/null)" != "$(date -u +%F)" ]; then node --max-http-header-size=65536 scripts/verify.mjs &&date -u +%F > data/quotes-day.txt; fi
       - run: npm test && node scripts/build.mjs
       - name: Keep the data
         run: |

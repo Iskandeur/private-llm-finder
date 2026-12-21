@@ -15,9 +15,9 @@
   "seen": "2026-12-21"
  },
  "abliterator.retention": {
-  "q": "Abliterator has zero data retention (ZDR) for content, on every plan and in the playground.",
-  "state": "missing",
-  "seen": "2026-12-16"
+  "q": "Abliterator has zero data retention (ZDR) for real-time inference content, on every plan and in the playground.",
+  "state": "found",
+  "seen": "2026-12-21"
  },
  "abliterator.training": {
   "q": "Not used for training, by Abliterator or by the model provider.",
@@ -244,6 +244,16 @@
   "state": "found",
   "seen": "2026-12-21"
  },
+ "maple-ai.retention": {
+  "q": "Conversational data processed without memory features enabled is not retained after your session ends.",
+  "state": "found",
+  "seen": "2026-12-21"
+ },
+ "maple-ai.training": {
+  "q": "chats we can't read, so we can't sell them or train AI on them",
+  "state": "found",
+  "seen": "2026-12-21"
+ },
  "martllm.retention": {
   "q": "New API keys do not save the requests you send or the answers you get back.",
   "state": "found",
@@ -270,12 +280,12 @@
   "seen": "2026-12-21"
  },
  "munito.retention": {
-  "q": "Zero data retention is the default for transient inference. Munito removes temporary request artifacts after delivery.",
-  "state": "missing",
-  "seen": "2026-12-14"
+  "q": "Zero data retention applies to inference inputs and outputs by default. Munito deletes temporary request content after it delivers the response.",
+  "state": "found",
+  "seen": "2026-12-21"
  },
  "munito.training": {
-  "q": "does not use this content to train models",
+  "q": "Munito does not use this content to train models.",
   "state": "found",
   "seen": "2026-12-21"
  },
@@ -420,7 +430,7 @@
   "seen": null
  },
  "prem-ai.retention": {
-  "q": "immediately wiped from memory upon completion",
+  "q": "Prem API does not store your prompts, completions, or audio after it returns the response.",
   "state": "found",
   "seen": "2026-12-21"
  },
@@ -510,14 +520,14 @@
   "seen": "2026-12-21"
  },
  "together-ai.retention": {
-  "q": "New organizations start with zero data retention (ZDR) enabled.",
-  "state": "missing",
-  "seen": "2026-12-14"
+  "q": "New organizations start with zero data retention (ZDR) on, so Together doesn't store your prompts and model responses.",
+  "state": "found",
+  "seen": "2026-12-21"
  },
  "together-ai.training": {
-  "q": "Data sharing for training other models is opt-in and not enabled by default.",
-  "state": "missing",
-  "seen": "2026-12-14"
+  "q": "Using your prompts and responses to train models requires a separate opt-in, which is off by default.",
+  "state": "found",
+  "seen": "2026-12-21"
  },
  "trustedrouter.retention": {
   "q": "Prompt and output logs Never",
