@@ -4680,7 +4680,7 @@
   },
   "api": {
    "openai_compatible": true,
-   "base_url": "https://gateway.prem.io/openai (zero-retention mode, not attested); sealed mode goes through a local proxy, http://127.0.0.1:8787/v1",
+   "base_url": "https://gateway.prem.io/openai",
    "public_models_url": null
   },
   "billing": {

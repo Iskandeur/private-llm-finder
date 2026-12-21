@@ -7,6 +7,8 @@ export const LEVELS = [
   ['Sealed chips', ['sealed', 'Handled inside a sealed chip.'], ['sealed', 'Sealed chip. Its owner cannot look inside.'], 'Client files, health, legal, company secrets'],
   ['Sealed end to end', ['blind', 'Sees only scrambled text.'], ['sealed', 'Unscrambled only inside the sealed chip.'], 'The most sensitive material. Needs a setting or a small tool'],
 ];
+// A route listed from a provider's record (no public catalogue) is sealed only if the record says every model is.
+export const recordSeal = (p) => { const tee = p.tee?.value === 'all-models'; return { tee, e2ee: tee && p.e2ee?.value === 'to-model' }; };
 export function level(o, p, readers) {
   if (o.tee) { if (o.e2ee) return 4; return readers[o.provider] || (o.upstream || []).includes('chutes') ? 2 : 3; }
   if (o.mode === 'anonymized') return 0;
