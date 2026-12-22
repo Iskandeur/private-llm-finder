@@ -1,4 +1,4 @@
-import fs from 'node:fs'; import path from 'node:path'; import { LEVELS, level } from './rank.mjs'; import { baseKey, eciIndex, isClosed, pretty, releaseTag, successor } from './models.mjs';
+import fs from 'node:fs'; import path from 'node:path'; import { LEVELS, level, recordSeal } from './rank.mjs'; import { baseKey, eciIndex, isClosed, pretty, releaseTag, successor } from './models.mjs';
 const root = path.join(import.meta.dirname, '..'), rd = (f) => JSON.parse(fs.readFileSync(path.join(root, f), 'utf8'));
 const ov = rd('data/overrides.json'), cat = rd('data/offers.json'), bench = rd('bench/results.json'), quality = rd('bench/quality.json'), aa = rd('data/successors.json'), score = eciIndex(rd('data/eci.json'));
 const providers = rd('data/records/providers.json').map((p) => ({ ...p, evidence: ov.evidence[p.id] || { level: 'declared only' } }));
@@ -20,7 +20,7 @@ const add = (o, p) => {
   g.o.push({ p: p.id, m: o.model, i: o.in, u: o.out, l: level(o, p, ov.path_readers), s: o.live === false ? p.checked_at : o.stale || undefined, up: o.upstream?.length ? o.upstream : undefined, al: o.alias ? [o.alias] : undefined, ia: o.alias ? 1 : undefined });
 };
 for (const o of cat.offers) { const p = byId[ov.ids[o.provider] || o.provider]; if (!p) throw new Error('no provider record for ' + o.provider); const s = cat.sources[o.provider]; add({ ...o, stale: s.ok ? null : s.at?.slice(0, 10) || 'earlier' }, p); }
-for (const p of providers) if (!live.has(p.id) && p.id !== 'redpill' && p.status === 'live') for (const m of p.uncensored_models || []) add({ provider: p.id, model: m.id, in: m.in_usd_per_m, out: m.out_usd_per_m, modified: true, quality: score(m.id) || (m.base_model && baseKey(m.base_model) === baseKey(m.id) && score(m.base_model)), live: false }, p);
+for (const p of providers) if (!live.has(p.id) && p.id !== 'redpill' && p.status === 'live') for (const m of p.uncensored_models || []) add({ provider: p.id, model: m.id, in: m.in_usd_per_m, out: m.out_usd_per_m, modified: true, quality: score(m.id) || (m.base_model && baseKey(m.base_model) === baseKey(m.id) && score(m.base_model)), ...recordSeal(p), live: false }, p);
 for (const g of groups.values()) for (const a of g.o.filter((x) => x.ia)) { const d = g.o.find((x) => x !== a && !x.ia && x.p === a.p); if (d) { d.al = [...(d.al || []), ...a.al]; g.o.splice(g.o.indexOf(a), 1); } } // one line per host; the alias is named on it
 for (const g of groups.values()) for (const x of g.o) delete x.ia;
 const scored = [...groups.values()].filter((g) => g.q != null && !g.est).map((g) => ({ base: g.id.replace(/\+$/, ''), q: g.q, n: g.n }));

@@ -189,7 +189,7 @@
   },
   "retention": {
    "value": "none",
-   "quote": "Abliterator has zero data retention (ZDR) for content, on every plan and in the playground.",
+   "quote": "Abliterator has zero data retention (ZDR) for real-time inference content, on every plan and in the playground.",
    "source": "https://abliterator.ai/data-handling"
   },
   "training": {
@@ -236,7 +236,7 @@
    "source": "https://abliterator.ai/acceptable-use"
   },
   "incidents": [],
-  "checked_at": "2026-12-07"
+  "checked_at": "2026-12-21"
  },
  {
   "id": "ai-horde",
@@ -2416,7 +2416,7 @@
  {
   "id": "maple-ai",
   "name": "Maple AI (Maple Research)",
-  "url": "https://trymaple.ai",
+  "url": "https://maple.ai",
   "status": "live",
   "kind": "both",
   "operator": {
@@ -2436,21 +2436,21 @@
    "value": "subscription",
    "minimum_usd": 20,
    "crypto": null,
-   "source": "https://techcrunch.com/2026/11/24/maple-raises-5.3m-to-build-ai-products-that-protect-your-data-even-from-itself/"
+   "source": "https://maple.ai/pricing"
   },
   "signup": {
-   "value": "unknown",
-   "source": "https://trymaple.ai"
+   "value": "account",
+   "source": "https://maple.ai/pricing"
   },
   "retention": {
-   "value": "unknown",
-   "quote": "",
-   "source": "https://trymaple.ai/privacy"
+   "value": "transient",
+   "quote": "Conversational data processed without memory features enabled is not retained after your session ends.",
+   "source": "https://maple.ai/privacy"
   },
   "training": {
-   "value": "unknown",
-   "quote": "",
-   "source": "https://trymaple.ai/privacy"
+   "value": "no",
+   "quote": "chats we can't read, so we can't sell them or train AI on them",
+   "source": "https://maple.ai/privacy"
   },
   "open_source": {
    "value": "full-stack",
@@ -2470,13 +2470,28 @@
    "value": "to-gateway",
    "source": "https://github.com/amiller/awesome-private-inference/blob/main/providers/maple.md"
   },
-  "uncensored_models": [],
+  "uncensored_models": [
+   {
+    "id": "deepseek-v4-1-flash-1214-uncensored",
+    "base_model": "DeepSeek V4.1 Flash 1214",
+    "method": "fine-tuned",
+    "in_usd_per_m": 0.3,
+    "out_usd_per_m": 1.6
+   },
+   {
+    "id": "deepseek-v4-1-flash-1017-uncensored",
+    "base_model": "DeepSeek V4.1 Flash 1017",
+    "method": "abliterated",
+    "in_usd_per_m": 0.65,
+    "out_usd_per_m": 1.45
+   }
+  ],
   "content_policy": {
-   "value": "unknown (policy pages blocked by Cloudflare)",
-   "source": "https://trymaple.ai/terms"
+   "value": "Terms of use restrict unlawful use and other listed categories.",
+   "source": "https://maple.ai/terms"
   },
   "incidents": [],
-  "checked_at": "2026-12-07"
+  "checked_at": "2026-12-21"
  },
  {
   "id": "martllm",
@@ -3052,13 +3067,13 @@
   },
   "retention": {
    "value": "none",
-   "quote": "Zero data retention is the default for transient inference. Munito removes temporary request artifacts after delivery.",
-   "source": "https://munito.ai/legal/privacy"
+   "quote": "Zero data retention applies to inference inputs and outputs by default. Munito deletes temporary request content after it delivers the response.",
+   "source": "https://legal.munito.ai/privacy"
   },
   "training": {
    "value": "no",
-   "quote": "does not use this content to train models",
-   "source": "https://munito.ai/legal/privacy"
+   "quote": "Munito does not use this content to train models.",
+   "source": "https://legal.munito.ai/privacy"
   },
   "open_source": {
    "value": "unknown",
@@ -3084,7 +3099,7 @@
    "source": "https://munito.ai/"
   },
   "incidents": [],
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-21",
   "id": "munito",
   "name": "Munito AI",
   "url": "https://munito.ai"
@@ -4653,7 +4668,7 @@
   "id": "prem-ai",
   "name": "Prem AI (Enclave)",
   "url": "https://premai.io",
-  "status": "unclear",
+  "status": "live",
   "kind": "host",
   "operator": {
    "value": "PREM SA (Lugano, Switzerland); EU representative PREM AI S.r.l. (Italy)",
@@ -4665,23 +4680,23 @@
   },
   "api": {
    "openai_compatible": true,
-   "base_url": "unknown",
+   "base_url": "https://gateway.prem.io/openai",
    "public_models_url": null
   },
   "billing": {
-   "value": "unknown",
+   "value": "pay-per-token",
    "minimum_usd": null,
    "crypto": null,
-   "source": "https://premai.io"
+   "source": "https://docs.prem.io/models-and-pricing"
   },
   "signup": {
-   "value": "unknown",
-   "source": "https://premai.io"
+   "value": "account",
+   "source": "https://docs.prem.io/quickstart"
   },
   "retention": {
    "value": "transient",
-   "quote": "immediately wiped from memory upon completion",
-   "source": "https://premai.io/security"
+   "quote": "Prem API does not store your prompts, completions, or audio after it returns the response.",
+   "source": "https://docs.prem.io/data-retention"
   },
   "training": {
    "value": "no",
@@ -4697,10 +4712,10 @@
    "source": "https://premai.io"
   },
   "tee": {
-   "value": "unknown",
+   "value": "some-models",
    "tech": "Intel TDX and AMD SEV-SNP CPUs with NVIDIA Hopper/Blackwell confidential GPUs (declared)",
    "attestation_url": null,
-   "source": "https://premai.io/security"
+   "source": "https://docs.prem.io/attestation"
   },
   "e2ee": {
    "value": "to-model",
@@ -4712,7 +4727,7 @@
    "source": "https://premai.io"
   },
   "incidents": [],
-  "checked_at": "2026-12-07"
+  "checked_at": "2026-12-21"
  },
  {
   "id": "private-inference",
@@ -5566,17 +5581,17 @@
   },
   "signup": {
    "value": "account",
-   "source": "https://docs.together.ai/docs/privacy-and-security"
+   "source": "https://docs.together.ai/docs/administration/privacy"
   },
   "retention": {
    "value": "opt-out",
-   "quote": "New organizations start with zero data retention (ZDR) enabled.",
-   "source": "https://docs.together.ai/docs/privacy-and-security"
+   "quote": "New organizations start with zero data retention (ZDR) on, so Together doesn't store your prompts and model responses.",
+   "source": "https://docs.together.ai/docs/administration/privacy"
   },
   "training": {
    "value": "no",
-   "quote": "Data sharing for training other models is opt-in and not enabled by default.",
-   "source": "https://docs.together.ai/docs/privacy-and-security"
+   "quote": "Using your prompts and responses to train models requires a separate opt-in, which is off by default.",
+   "source": "https://docs.together.ai/docs/administration/privacy"
   },
   "open_source": {
    "value": "unknown",
@@ -5608,7 +5623,7 @@
     "source": "https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026"
    }
   ],
-  "checked_at": "2026-12-07"
+  "checked_at": "2026-12-21"
  },
  {
   "id": "trustedrouter",
