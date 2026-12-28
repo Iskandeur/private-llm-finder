@@ -7014,7 +7014,7 @@
   },
   "retention": {
    "value": "none",
-   "quote": "They are not written to disk, not logged, and not retained in any form.",
+   "quote": "We do not collect, store, log, or access the content of your Inputs or Outputs",
    "source": "https://aoru.ai/privacy"
   },
   "training": {
@@ -7364,8 +7364,8 @@
    "source": null
   },
   "jurisdiction": {
-   "value": "unknown (servers stated to be in the United States)",
-   "source": "https://sableapi.com/privacy"
+   "value": "unknown",
+   "source": null
   },
   "api": {
    "openai_compatible": null,

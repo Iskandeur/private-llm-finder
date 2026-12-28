@@ -40,7 +40,7 @@
   "seen": "2026-12-28"
  },
  "aoru.retention": {
-  "q": "They are not written to disk, not logged, and not retained in any form.",
+  "q": "We do not collect, store, log, or access the content of your Inputs or Outputs",
   "state": "found",
   "seen": "2026-12-28"
  },
