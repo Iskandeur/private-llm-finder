@@ -971,11 +971,11 @@
   "status": "live",
   "kind": "host",
   "operator": {
-   "value": "Genetech Software Solutions LLC, Sacramento, California",
+   "value": "Genetech Software Solutions LLC",
    "source": "https://commentllm.com/legal/privacy"
   },
   "jurisdiction": {
-   "value": "United States (California)",
+   "value": "Sacramento, California, United States (operator address)",
    "source": "https://commentllm.com/legal/privacy"
   },
   "api": {
@@ -995,12 +995,12 @@
   },
   "retention": {
    "value": "none",
-   "quote": "We do not log, store or retain the text of prompts or outputs, and we do not use them to train models.",
-   "source": "https://commentllm.com/legal/privacy"
+   "quote": "CommentLLM does not log, store or retain prompts or model outputs and does not use customer content to train models.",
+   "source": "https://commentllm.com/legal/data-processing"
   },
   "training": {
    "value": "no",
-   "quote": "We do not log, store or retain the text of prompts or outputs, and we do not use them to train models.",
+   "quote": "We do not use prompts or outputs to train models.",
    "source": "https://commentllm.com/legal/privacy"
   },
   "open_source": {
@@ -1077,7 +1077,7 @@
    "source": "https://commentllm.com"
   },
   "incidents": [],
-  "checked_at": "2026-12-14",
+  "checked_at": "2026-12-28",
   "id": "commentllm",
   "name": "CommentLLM",
   "url": "https://commentllm.com"
@@ -6982,5 +6982,448 @@
   "id": "xfield-brutal-ai",
   "name": "XField by Brutal AI",
   "url": "https://xfield.cloud.brutal.ai"
+ },
+ {
+  "id": "aoru",
+  "name": "Aoru",
+  "url": "https://aoru.ai",
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "Aoru (no legal entity or address stated)",
+   "source": "https://aoru.ai/terms"
+  },
+  "jurisdiction": {
+   "value": "Republic of Korea (governing law)",
+   "source": "https://aoru.ai/terms"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://aoru.ai/api/v1",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "unknown",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": null
+  },
+  "signup": {
+   "value": "unknown",
+   "source": null
+  },
+  "retention": {
+   "value": "none",
+   "quote": "They are not written to disk, not logged, and not retained in any form.",
+   "source": "https://aoru.ai/privacy"
+  },
+  "training": {
+   "value": "no",
+   "quote": "We do not use your Inputs or Outputs to train, fine-tune, or evaluate any model",
+   "source": "https://aoru.ai/privacy"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": null
+  },
+  "audit": {
+   "value": "none-found",
+   "source": null
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": null
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": null
+  },
+  "uncensored_models": [],
+  "content_policy": {
+   "value": "unknown",
+   "source": null
+  },
+  "incidents": [],
+  "checked_at": "2026-12-28"
+ },
+ {
+  "id": "aptos",
+  "name": "Aptos Labs",
+  "url": "https://aptoslabs.com",
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "Matonee Inc., doing business as Aptos Labs",
+   "source": "https://aptoslabs.com/dpa"
+  },
+  "jurisdiction": {
+   "value": "unknown",
+   "source": null
+  },
+  "api": {
+   "openai_compatible": null,
+   "base_url": null,
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "unknown",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": null
+  },
+  "signup": {
+   "value": "unknown",
+   "source": null
+  },
+  "retention": {
+   "value": "none",
+   "quote": "Customer Personal Data is Processed only in encrypted memory inside the TEE for the duration of the request, is not written to persistent storage, and is not retained in retrievable form",
+   "source": "https://aptoslabs.com/dpa"
+  },
+  "training": {
+   "value": "no",
+   "quote": "Aptos does not use Inputs or Outputs to train, fine-tune or improve any model",
+   "source": "https://aptoslabs.com/terms"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": null
+  },
+  "audit": {
+   "value": "none-found",
+   "source": null
+  },
+  "tee": {
+   "value": "some-models",
+   "tech": "Confidential computing on Phala Cloud GPUs; the router repository publishes release attestations",
+   "attestation_url": "https://github.com/aptos-labs/confidential-inference-router",
+   "source": "https://aptoslabs.com/dpa"
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": null
+  },
+  "uncensored_models": [],
+  "content_policy": {
+   "value": "unknown",
+   "source": null
+  },
+  "incidents": [],
+  "checked_at": "2026-12-28"
+ },
+ {
+  "id": "arnict",
+  "name": "Arnict",
+  "url": "https://arnict.com",
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "arnict, LLC",
+   "source": "https://arnict.com/terms"
+  },
+  "jurisdiction": {
+   "value": "Delaware, United States",
+   "source": "https://arnict.com/terms"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://api.arnict.com/v1",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "pay-per-token",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": "https://arnict.com"
+  },
+  "signup": {
+   "value": "unknown",
+   "source": null
+  },
+  "retention": {
+   "value": "transient",
+   "quote": "Temporary serving caches may retain prompt content or derived key-value representations only until cache expiry, eviction, or process termination.",
+   "source": "https://arnict.com/privacy"
+  },
+  "training": {
+   "value": "no",
+   "quote": "We do not use your API prompts or outputs to train or improve models",
+   "source": "https://arnict.com/privacy"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": null
+  },
+  "audit": {
+   "value": "none-found",
+   "source": null
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": null
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": null
+  },
+  "uncensored_models": [
+   {
+    "id": "deepseek/deepseek-v4.1-flash-1214-abliterated",
+    "base_model": "DeepSeek V4.1 Flash 1214",
+    "method": "abliterated",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   },
+   {
+    "id": "deepseek/deepseek-v4.1-flash-1017-abliterated",
+    "base_model": "DeepSeek V4.1 Flash 1017",
+    "method": "abliterated",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   }
+  ],
+  "content_policy": {
+   "value": "unknown",
+   "source": null
+  },
+  "incidents": [],
+  "checked_at": "2026-12-28"
+ },
+ {
+  "id": "astorias",
+  "name": "Astorias",
+  "url": "https://astorias.ai",
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "Astorias Research, Inc.",
+   "source": "https://astorias.ai/legal/privacy"
+  },
+  "jurisdiction": {
+   "value": "Delaware, United States (governing law)",
+   "source": "https://astorias.ai/legal/terms"
+  },
+  "api": {
+   "openai_compatible": null,
+   "base_url": null,
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "unknown",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": null
+  },
+  "signup": {
+   "value": "unknown",
+   "source": null
+  },
+  "retention": {
+   "value": "none",
+   "quote": "We do not store LLM data: prompts, completions, uploaded inference payloads, or equivalent User Content, after the request is processed and Output is delivered.",
+   "source": "https://astorias.ai/legal/privacy"
+  },
+  "training": {
+   "value": "no",
+   "quote": "We do not use your Input or Output to train our models, or anyone else’s.",
+   "source": "https://astorias.ai/legal/privacy"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": null
+  },
+  "audit": {
+   "value": "none-found",
+   "source": null
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": null
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": null
+  },
+  "uncensored_models": [
+   {
+    "id": "moonshotai/kimi-k3.1-pro-abliterated",
+    "base_model": "Kimi K3.1 Pro",
+    "method": "abliterated",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   },
+   {
+    "id": "z-ai/glm-5.4-abliterated",
+    "base_model": "GLM 5.4",
+    "method": "abliterated",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   },
+   {
+    "id": "z-ai/glm-5.3-flash-abliterated",
+    "base_model": "GLM 5.3 Flash",
+    "method": "abliterated",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   }
+  ],
+  "content_policy": {
+   "value": "unknown",
+   "source": null
+  },
+  "incidents": [],
+  "checked_at": "2026-12-28"
+ },
+ {
+  "id": "creekside",
+  "name": "Creekside Compute",
+  "url": "https://creeksidecompute.ai",
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "Creekside Compute Inc.",
+   "source": "https://creeksidecompute.ai/privacy"
+  },
+  "jurisdiction": {
+   "value": "Ontario, Canada",
+   "source": "https://creeksidecompute.ai/privacy"
+  },
+  "api": {
+   "openai_compatible": true,
+   "base_url": "https://api.creeksidecompute.ai/v1",
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "pay-per-token",
+   "minimum_usd": null,
+   "crypto": null,
+   "source": "https://creeksidecompute.ai/terms"
+  },
+  "signup": {
+   "value": "unknown",
+   "source": null
+  },
+  "retention": {
+   "value": "transient",
+   "quote": "We do not retain your prompts, responses or input files as conversation records, application logs, backups or training datasets.",
+   "source": "https://creeksidecompute.ai/privacy"
+  },
+  "training": {
+   "value": "no",
+   "quote": "We do not use this content for model training, sale or licensing.",
+   "source": "https://creeksidecompute.ai/privacy"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": null
+  },
+  "audit": {
+   "value": "none-found",
+   "source": null
+  },
+  "tee": {
+   "value": "none",
+   "tech": "",
+   "attestation_url": null,
+   "source": "https://creeksidecompute.ai/privacy"
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": null
+  },
+  "uncensored_models": [
+   {
+    "id": "Qwen3.8 27B Uncensored",
+    "base_model": "Qwen3.8 27B",
+    "method": "uncensored",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   }
+  ],
+  "content_policy": {
+   "value": "unknown",
+   "source": null
+  },
+  "incidents": [],
+  "checked_at": "2026-12-28"
+ },
+ {
+  "id": "sable",
+  "name": "Sable",
+  "url": "https://sableapi.com",
+  "status": "live",
+  "kind": "host",
+  "operator": {
+   "value": "unknown",
+   "source": null
+  },
+  "jurisdiction": {
+   "value": "unknown (servers stated to be in the United States)",
+   "source": "https://sableapi.com/privacy"
+  },
+  "api": {
+   "openai_compatible": null,
+   "base_url": null,
+   "public_models_url": null
+  },
+  "billing": {
+   "value": "pay-per-token",
+   "minimum_usd": null,
+   "crypto": true,
+   "source": "https://sableapi.com/terms"
+  },
+  "signup": {
+   "value": "unknown",
+   "source": null
+  },
+  "retention": {
+   "value": "none",
+   "quote": "Never logged, stored or used for training: this is zero data retention.",
+   "source": "https://sableapi.com/privacy"
+  },
+  "training": {
+   "value": "no",
+   "quote": "Never logged, stored or used for training: this is zero data retention.",
+   "source": "https://sableapi.com/privacy"
+  },
+  "open_source": {
+   "value": "unknown",
+   "source": null
+  },
+  "audit": {
+   "value": "none-found",
+   "source": null
+  },
+  "tee": {
+   "value": "unknown",
+   "tech": "",
+   "attestation_url": null,
+   "source": null
+  },
+  "e2ee": {
+   "value": "unknown",
+   "source": null
+  },
+  "uncensored_models": [
+   {
+    "id": "deepseek-v4.1-flash-1214-uncensored",
+    "base_model": "DeepSeek V4.1 Flash 1214",
+    "method": "uncensored",
+    "in_usd_per_m": null,
+    "out_usd_per_m": null
+   }
+  ],
+  "content_policy": {
+   "value": "unknown",
+   "source": null
+  },
+  "incidents": [],
+  "checked_at": "2026-12-28"
  }
 ]
