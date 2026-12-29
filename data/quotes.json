@@ -39,6 +39,26 @@
   "state": "found",
   "seen": "2026-12-28"
  },
+ "aoru.retention": {
+  "q": "We do not collect, store, log, or access the content of your Inputs or Outputs",
+  "state": "found",
+  "seen": "2026-12-28"
+ },
+ "aoru.training": {
+  "q": "We do not use your Inputs or Outputs to train, fine-tune, or evaluate any model",
+  "state": "found",
+  "seen": "2026-12-28"
+ },
+ "aptos.retention": {
+  "q": "Customer Personal Data is Processed only in encrypted memory inside the TEE for the duration of the request, is not written to persistent storage, and is not retained in retrievable form",
+  "state": "found",
+  "seen": "2026-12-28"
+ },
+ "aptos.training": {
+  "q": "Aptos does not use Inputs or Outputs to train, fine-tune or improve any model",
+  "state": "found",
+  "seen": "2026-12-28"
+ },
  "arli-ai.retention": {
   "q": "we do not store, retain, or have access to your prompts, inputs, or generated outputs at any time.",
   "state": "found",
@@ -48,6 +68,26 @@
   "q": "personal information and usage data 'will be used solely for the purpose of providing the Services to you'; training not mentioned.",
   "state": "missing",
   "seen": null
+ },
+ "arnict.retention": {
+  "q": "Temporary serving caches may retain prompt content or derived key-value representations only until cache expiry, eviction, or process termination.",
+  "state": "found",
+  "seen": "2026-12-28"
+ },
+ "arnict.training": {
+  "q": "We do not use your API prompts or outputs to train or improve models",
+  "state": "found",
+  "seen": "2026-12-28"
+ },
+ "astorias.retention": {
+  "q": "We do not store LLM data: prompts, completions, uploaded inference payloads, or equivalent User Content, after the request is processed and Output is delivered.",
+  "state": "found",
+  "seen": "2026-12-28"
+ },
+ "astorias.training": {
+  "q": "We do not use your Input or Output to train our models, or anyone else’s.",
+  "state": "found",
+  "seen": "2026-12-28"
  },
  "bitcoin-com-ai.retention": {
   "q": "Standard routing ... the provider, which may keep prompts under its own terms. A few routes allow training.",
@@ -80,14 +120,14 @@
   "seen": null
  },
  "commentllm.retention": {
-  "q": "We do not log, store or retain the text of prompts or outputs, and we do not use them to train models.",
-  "state": "missing",
-  "seen": "2026-12-27"
+  "q": "CommentLLM does not log, store or retain prompts or model outputs and does not use customer content to train models.",
+  "state": "found",
+  "seen": "2026-12-28"
  },
  "commentllm.training": {
-  "q": "We do not log, store or retain the text of prompts or outputs, and we do not use them to train models.",
-  "state": "missing",
-  "seen": "2026-12-27"
+  "q": "We do not use prompts or outputs to train models.",
+  "state": "found",
+  "seen": "2026-12-28"
  },
  "confidential-ai.retention": {
   "q": "We do not log, store, or retain prompts or completions.",
@@ -106,6 +146,16 @@
  },
  "coralbricks.training": {
   "q": "Customer Content is not used to train or improve machine-learning models.",
+  "state": "found",
+  "seen": "2026-12-28"
+ },
+ "creekside.retention": {
+  "q": "We do not retain your prompts, responses or input files as conversation records, application logs, backups or training datasets.",
+  "state": "found",
+  "seen": "2026-12-28"
+ },
+ "creekside.training": {
+  "q": "We do not use this content for model training, sale or licensing.",
   "state": "found",
   "seen": "2026-12-28"
  },
@@ -481,6 +531,16 @@
  },
  "routerhub.training": {
   "q": "We will never use your Inputs, Outputs, Derived Feature Metadata, or any other customer content to train",
+  "state": "found",
+  "seen": "2026-12-28"
+ },
+ "sable.retention": {
+  "q": "Never logged, stored or used for training: this is zero data retention.",
+  "state": "found",
+  "seen": "2026-12-28"
+ },
+ "sable.training": {
+  "q": "Never logged, stored or used for training: this is zero data retention.",
   "state": "found",
   "seen": "2026-12-28"
  },
